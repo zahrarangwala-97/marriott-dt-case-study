@@ -102,7 +102,6 @@ As Marriott approached the end of 2026, it said its deployment waves had reached
 
 Capuano had said the company was "quite pleased" with the pace. Whether that pace is right for the hotels that remain is the question.
 
-
 <div class="pagebreak"></div>
 
 ## Discussion Questions
@@ -114,7 +113,6 @@ Capuano had said the company was "quite pleased" with the pace. Whether that pac
 5. Which alternative would you choose, and how would your choice change if a high-profile cutover caused a service failure or a security incident?
 
 ---
-
 
 <div class="pagebreak"></div>
 

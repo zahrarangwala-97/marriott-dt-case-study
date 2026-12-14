@@ -86,7 +86,6 @@ These systems must exchange data; Marriott's 2024 StudioRes franchise disclosure
 
 ---
 
-
 <div class="pagebreak"></div>
 
 ## About This Case

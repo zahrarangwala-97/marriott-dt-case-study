@@ -109,7 +109,6 @@ Saved copy (`sources/reports/NIST_API_Glossary.pdf`). Used for the Supplement's 
 
 ---
 
-
 ## Part 2. Key verified quotations by strategic theme
 
 ### Theme 1: Scale and ambition of the transformation
@@ -274,7 +273,6 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 
 ---
 
-
 <div class="pagebreak"></div>
 
 ## Part 3. Data points
@@ -317,7 +315,6 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 
 ---
 
-
 <div class="pagebreak"></div>
 
 ## Part 4. Timeline
@@ -344,7 +341,6 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 | Year-end 2027 | End of the transition window in the 2024 franchise disclosure document | S-12 |
 
 ---
-
 
 <div class="pagebreak"></div>
 
@@ -395,7 +391,6 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 | Uncertain returns | S-06 "may not achieve the benefits"; S-13 "anecdotal" | That is the finding itself |
 
 ---
-
 
 ## AI Development Methodology Note
 
