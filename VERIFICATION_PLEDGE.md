@@ -67,14 +67,14 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-| 1. Global market size (S-14, Skift Research) | Saved 2026-12-14; claim narrowed | The saved page carries only the heading "a $1 Trillion Industry"; the $1.2T, $1.3T, and 37% figures used earlier are not in it and were removed. The full report is paywalled |
+| 1. Global market size (S-14, Skift Research) | Saved 2026-12-14; claim narrowed | The saved page carries only the heading "a $1 Trillion Industry"; the $1.2T, $1.3T, and 37% figures used earlier are not in it and were removed. The full report is paywalled. Author decision (2026-12-14): keep the characterization, attributed to the report heading |
 | 2. NIST cloud and API definitions (S-15, S-16) | Saved 2026-12-14; supported | Paraphrased, not quoted; the S-15 file is the publication page and abstract, not the full text |
 | 3. Supplement general explanations (loyalty platform, data-flow example, mainframe, four implementation risks) and five glossary terms | Unverified, labelled in the text | General knowledge; no saved source |
 | 4. Vendor names in Additional Sources Part 5 | Disclosed | Appear only as an unconfirmed reporter's sentence, marked not to be used |
 | 5. "$1B" in the S-02 headline | Disclosed | Kept only as the exact citation title; marked as not a Marriott disclosure |
 | 6. Stakeholder incentives marked *Analysis*; three strategic alternatives | Disclosed by design | No owner, associate, or guest voice exists in the sources |
 | 7. Edited and sponsored sources (S-02, S-13, S-03) | Disclosed | Quotations reproduce the published text, which is not verbatim speech |
-| 8. Final correction rounds | Checked by fresh AI agents, except the last two small edits | Two fresh agents checked the recent edits, the shortening, and the fixes (`reviews/Final_Shortening_Check_2026-12-14.md`). The last two wording fixes were checked by script only. One suggested addition (S-12 "will not exceed the cost" context) was not made |
+| 8. Final correction rounds | Checked by fresh AI agents, except the last two small edits | Two fresh agents checked the recent edits, the shortening, and the fixes (`reviews/Final_Shortening_Check_2026-12-14.md`). The last two wording fixes were checked by script only. One suggested addition (S-12 "will not exceed the cost" context) was not made; the author approved the omission on 2026-12-14 |
 | 9. Human verification | Five key claims checked by the author on 2026-12-14 | The rest of the package has been checked by AI only |
 
 ## Attachments

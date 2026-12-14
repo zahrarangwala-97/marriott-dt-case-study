@@ -46,6 +46,8 @@ Measured as `pandoc FILE -t plain --wrap=none | wc -w`, which counts all visible
 |----------|-------|--------|
 | Main Case | 2,942 | 2,850–2,950 |
 | Additional Sources | 4,852 | 4,800–4,900 |
-| Technical Supplement | 1,462 | 1,400–1,475 |
+| Technical Supplement | 1,466 | 1,400–1,475 |
 
 Raw `wc -w` on the Markdown files gives higher numbers because it counts table pipes, link URLs, and formatting marks.
+
+After this report, the author asked for the market-size sentence to name the report heading explicitly ("A section heading in Skift Research's 2025 market estimate…"), which brought the Supplement to 1,466 words. The author also approved omitting the StudioRes cost context.

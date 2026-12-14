@@ -6,7 +6,7 @@ The three PDFs here were generated on December 14, 2026 from the copies of `case
 |-----|-------|----------------------|
 | `Marriott_Case.pdf` | 9 | 2,942 |
 | `Marriott_Additional_Sources.pdf` | 20 | 4,852 |
-| `Marriott_Supplement.pdf` | 6 | 1,462 |
+| `Marriott_Supplement.pdf` | 6 | 1,466 |
 
 Word counts are `pandoc FILE -t plain --wrap=none | wc -w` on the `case-study/` files: all visible text, including the title block, disclaimers, references, and table cells.
 
