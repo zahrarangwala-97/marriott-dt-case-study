@@ -7,7 +7,7 @@ Assessor: Claude (Claude Code). The same session registered the sources. No docu
 
 ---
 
-## Overall readiness: 🔴 RED. Not ready to draft.
+## Overall readiness: 🔴 RED (not ready to draft)
 
 **Why:** there are **no original sources in the repository.** All six files in `sources/` are AI-generated Perplexity outputs (AI-1 to AI-6). They are good finding aids, but by the kit's rules none of them is citable evidence. Every gate that counts originals therefore fails:
 
