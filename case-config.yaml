@@ -36,7 +36,8 @@ case:
   topic: "Multi-year modernization of Marriott's property management, central reservation, and loyalty platforms to enable a more integrated and personalized guest experience"
 
   # Central strategic dilemma the case poses
-  dilemma: "How can Marriott scale a digitally enabled guest experience across its global hotel portfolio while preserving human hospitality, protecting customer privacy, and delivering value to hotel owners and franchisees?"
+  # Refined 2026-12-14 (author decision)
+  dilemma: "How aggressively should Marriott roll out its new reservation, property management, and loyalty platforms across its global portfolio, balancing investment costs, hotel owner adoption, operational disruption, employee readiness, and uncertain returns?"
 
   # Primary decision-maker the case follows
   protagonist_name: "Drew Pinto"            # Title/role confirmed: Marriott press release 2023-02-24; IR release 2026-02-25
