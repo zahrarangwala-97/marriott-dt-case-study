@@ -23,17 +23,24 @@
 # -----------------------------------------------------------------------------
 case:
   # Full company name as it appears in formal documents
-  company_name: "Company Name"           # e.g., "CompanyXYZ, Inc."
+  company_name: "Marriott International, Inc."
 
   # Short name for file naming and casual references
-  company_short: "Company"               # e.g., "CompanyXYZ"
+  company_short: "Marriott"
+
+  # Working case title and industry
+  title: "Beyond the Check-In Desk: Marriott International's Digital Transformation"
+  industry: "Hospitality and Travel"
 
   # Brief description of the case topic
-  topic: "Topic Description"             # e.g., "Enterprise AI Transformation"
+  topic: "Multi-year modernization of Marriott's property management, central reservation, and loyalty platforms to enable a more integrated and personalized guest experience"
+
+  # Central strategic dilemma the case poses
+  dilemma: "How can Marriott scale a digitally enabled guest experience across its global hotel portfolio while preserving human hospitality, protecting customer privacy, and delivering value to hotel owners and franchisees?"
 
   # Primary decision-maker the case follows
-  protagonist_name: "Protagonist Name"   # e.g., "Jane Doe"
-  protagonist_title: "Title"             # e.g., "Chief Operating Officer"
+  protagonist_name: "Drew Pinto"            # Title/role confirmed: Marriott press release 2023-02-24; IR release 2026-02-25
+  protagonist_title: "Executive Vice President and Chief Revenue & Technology Officer"
 
   # Case type: "business" or "public_policy"
   case_type: "business"                  # For public policy cases, set to "public_policy"
@@ -65,7 +72,7 @@ documents:
     - additional_sources
     - main_case
     - supplement
-    - teaching_note
+    # teaching_note: optional for this assignment; not being completed
 
   # Target word counts, in words. At roughly 250 words per page:
   #   main_case          2,000-3,000  ( 8-12 pp.)   default 2,500 (10 pp.)
@@ -87,10 +94,12 @@ documents:
   # Raise them if your authors have the time and the case genuinely needs the room --
   # /setup-case asks, and you can edit these at any point without redoing anything.
   target_word_counts:
+    # Assignment ranges: main case 1,500-3,000; supplement 1,500 max (500-1,500);
+    # additional sources 3,000-5,000. Targets below sit inside each range.
     main_case: 2500
-    supplement: 1500
-    teaching_note: 1500
-    additional_sources: 3000
+    supplement: 1200
+    teaching_note: 1500        # unused: not in documents.required
+    additional_sources: 4000
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80

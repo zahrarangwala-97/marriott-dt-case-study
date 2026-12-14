@@ -1,0 +1,165 @@
+Research digital transformation in the global
+hospitality industry, comparing Marriott
+International with Hilton, Hyatt, and IHG.
+Examine mobile check-in, digital room keys,
+loyalty ecosystems, AI personalization, cloud-
+based hotel management systems, direct booking
+strategies, and competition from online travel
+agencies. Include hospitality industry economics,
+market size, competitive trends, and credible
+independent industry reports. Provide publication
+dates and direct URLs.
+Marriott and Hilton are the two chains furthest along on loyalty scale and AI-assisted booking.
+IHG built its cloud platform (Concerto) earlier and now emphasizes its own AI search. Hyatt is
+the smallest of the four, and my sources on it are thin, mostly older digital-key coverage. Most
+hard numbers below come from company disclosures. The Hilton app and digital key statistics
+come from low-rigor marketing blogs, so I treat them as unverified.
+
+Chain Comparison
+     Area             Marriott                 Hilton                       IHG                 Hyatt
+
+                                      243M (Q4 2025) per                                  Four tiers; partner
+                                                                 Over 130M members,
+                Nearly 271M           coverage of its                                     network through
+  Loyalty                                                        per a 2025-dated
+                members at year-      earnings [2] ; more                                 Small Luxury
+  scale                                                          academic comparison
+                end 2025 [1]          than 270M by               [4]
+                                                                                          Hotels of the
+                                      December 2026 [3]                                   World [4]
+
+                                                                 Digital check-in
+                                      App handles check-in,                               Digital key at
+                                                                 across 3,000+ U.S.
+  Mobile        Bonvoy app brought    room selection and                                  600+ hotels via
+                                                                 and Canada hotels
+  and digital   22% more room         Digital Key; Digital Key                            app, and Apple
+                                                                 (Dec 2021), but
+  key           nights in 2023 [5]    Share allows multiple                               Wallet room keys
+                                                                 guests may still visit
+                                      guests [6] [2]                                      (Dec 2021) [9]
+                                                                 the front desk [7] [8]
+
+                Replacing CRS,
+                PMS and loyalty                                  Cloud-based
+                                      Navan will connect
+                platform; partners                               Concerto platform;
+  Core                                directly to Hilton's CRS                            Not established in
+                include AWS,                                     cloud booking flow
+  systems                             through Hilton-built                                my sources
+                Amadeus, Agilisys                                launched Sept 2023
+                                      APIs (July 2026) [10]      [11] [7]
+                and Oracle (earlier
+                answers)
+    Area            Marriott                Hilton                    IHG                   Hyatt
+
+                                    AI Planner, Google AI    Natural-language
+               Ask Bonvoy on
+                                    Mode with Honors         search on its own site
+               Amazon Bedrock;
+  AI and                            points, ChatGPT, and a   and app (Aug 2026),      Not established in
+               Google AI Mode and
+  discovery                         Claude Connector in      framed as keeping        my sources
+               OpenAI work
+                                    development (28 Aug      data on proprietary
+               (earlier answers)
+                                    2026) [6]                platforms [12]
+
+
+Direct Booking and OTAs
+    Chains frame loyalty and apps as direct-channel tools. The Hilton press language says
+    members "who book directly" get benefits. Marriott reports that members booked 68% of
+    global room nights in 2025. Member bookings aren't all direct bookings, so this isn't a
+    direct-share figure. [1] [13]
+    IHG's direct digital channels were just over a quarter of its room revenue, according to a
+    2026 stats compilation. I couldn't confirm the primary source. [14]
+    In Europe, HOTREC's 2026 study (covering 2025 and 2,713 hotels) found 51.3% of hotel
+    bookings direct and 29.9% via OTAs. Booking Holdings and Expedia handle over 85% of
+    OTA bookings there, and the direct share fell 6 percentage points over the same period.
+    Details are at https://hotel.report/management/booking-holdings-and-expedia-group-con
+    trol-85-of-european-ota-market-study-finds (2026-09-18). [15]
+    Cloudbeds' 2026 report says OTAs supplied 63.4% of independent hotel bookings in 2025.
+    Independents depend on OTAs far more than chains do. [16]
+    For the OTAs, Statista estimates the online travel market at over $700B in 2025. Booking
+    Holdings had revenue of about $26.9B and Expedia about $14.7B. Statista's page is at http
+    s://www.statista.com/topics/2704/online-travel-market/ (2026-05-11). Expedia spent
+    $7.35B on direct selling and marketing in 2025, 49.9% of its revenue, per a 2026
+    compilation. [17] [14]
+    Skift Research projected that by 2030, direct digital channels will generate $409B in hotel
+    bookings against $333B for OTAs. That is a projection. [18]
+    On AI, Booking Holdings put AI referrals at "significantly less than 1%" of room nights on 3
+    Nov 2026. OTAs are already integrated into ChatGPT and Google's AI Mode, so chains are
+    racing for a place in AI booking flows. The article is at https://www.hospitalitynet.org/opin
+    ion/4135909/hotel-commerce-in-2027-five-things-to-watch (2026-12-08). [19]
+
+Market Size
+Market-size figures vary with definition, and I found no independent hotel-industry-only
+estimate. ResearchAndMarkets (2026-12-07) values global travel and tourism at about $10
+trillion in 2025, counting direct, indirect and induced contribution. It estimates OTAs at 28% of
+channel share in 2025, rising to about 37% by 2031. That is a paid-report press release, so it's a
+projection. The URL is https://www.globenewswire.com/en/news-release/2026/12/07/341645
+8/0/en/global-travel-and-tourism-market-size-share-trends-and-strategic-forecast-report-20
+26-2031.html. Mordor Intelligence projects an OTA market of $596.6B in 2027 and $803.7B in
+2032. [20] [21]
+Industry Economics
+The chains run asset-light, fee-based models. Marriott's net fee revenues were $5.3B in 2025,
+and about 79% of its properties are franchised or licensed (see my previous answer). Chains
+defend the 15–30% OTA commissions cited by one marketing blog with loyalty programs. That
+commission range is not from a primary source. [22]
+
+Source Limits
+    The Hilton app figures (130M downloads, 100M digital key opens, 5% engagement lifts)
+    come from marketing blogs. I haven't matched them to Hilton filings, so I wouldn't cite
+    them in academic work. [23] [22]
+    I did not find recent Hyatt or IHG primary-source updates, or an independent Hyatt
+    PMS/CRS source.
+    For rigorous work, the best sources are the SEC filings and earnings releases of each chain,
+    plus HOTREC and Phocuswright's U.S. OTA report. The Phocuswright report is paywalled,
+    and I only saw its headline figures second-hand.
+
+                                                    ⁂
+
+
+  1. https://marriott.gcs-web.com/node/36796/pdf
+  2. https://infotechlead.com/cio/hilton-accelerates-ai-powered-hospitality-strategy-with-record-digital-g
+     rowth-and-2030-tech-roadmap-93654
+  3. https://www.stockwatch.com/News/Item/U-z9892436-U!HLT-20261209/U/HLT
+  4. https://journals.flvc.org/aimlrb/article/download/141010/146086
+  5. https://www.sec.gov/Archives/edgar/data/1048286/000114036124015469/ny20015439x3_ars.pdf
+  6. https://stories.hilton.com/innovation/new-extensions-of-hiltons-industry-leading-technology-platfor
+     m-connecting-the-journey-from-search-to-stay
+  7. https://hospitalitytech.com/ihg-hotels-resorts-announces-digital-check-available-across-us-canada
+  8. https://loyaltylobby.com/2021/04/14/ihgs-digital-check-in-with-manual-process/
+  9. https://www.gourmetontheroad.com/2021/12/your-hotel-room-key-is-now-on-your-phone.html
+ 10. https://investors.navan.com/news-releases/news-release-details/navan-and-hilton-co-create-hotel-t
+     mc-direct-connect
+ 11. https://lodgingmagazine.com/ihg-hotels-resorts-updates-digital-booking-experience/
+ 12. https://larevuedeshotels.com/en/ihg-launches-natural-language-search-on-its-website-and-the-ihg-o
+     ne
+ 13. https://www.sttinfo.fi/tiedote/71894841/hilton-announces-exclusive-agreement-with-yotel-to-expan
+     d-global-footprint-in-lifestyle-segment?publisherId=58763726&lang=en
+ 14. https://tom-riley.co.uk/blog/travel-and-hotel-marketing-statistics/
+ 15. https://hotel.report/management/booking-holdings-and-expedia-group-control-85-of-european-ota-
+     market-study-finds
+ 16. https://www.conduit.ai/blog/ota-vs-direct-hotel-bookings-data
+ 17. https://www.statista.com/topics/2704/online-travel-market/
+18. https://whiteskyhospitality.com/distribution-darwinism-can-hotel-wholesalers-survive-the-age-of-ai/
+19. https://www.hospitalitynet.org/opinion/4135909/hotel-commerce-in-2027-five-things-to-watch
+20. https://www.globenewswire.com/en/news-release/2026/12/07/3416458/0/en/global-travel-and-touri
+    sm-market-size-share-trends-and-strategic-forecast-report-2026-2031.html
+21. https://www.mordorintelligence.com/industry-reports/online-travel-agency-market
+22. https://growthleadersnews.com/hilton-s-app-roi-2026-cx-metrics-revealed/
+23. https://cmonewsdesk.com/hilton-app-redefining-guest-cx-in-2026/
+24. https://www.breakingtravelnews.com/news/article/ihg-launches-all-new-ihg-one-rewards-app/
+25. https://screensdesign.com/showcase/ihg-hotels-rewards
+26. https://www.hyatt.com/en-US/group-booking/PDXRP/G-AGC1
+27. https://paycloudinnovations.com/blog-articles/one-touch-world-hospitality-access
+28. https://thehotelblueprint.com/hotel-market-intel/distribution/ota-market-snapshot-2025-strategic-sh
+    ifts-trends/
+29. https://www.mylighthouse.com/resources/blog/independent-hotels-guide-major-otas
+30. https://growthleadersnews.com/hilton-s-tech-drive-2026-guest-service-revolution/
+31. https://www.sttinfo.fi/tiedote/71417101/hilton-and-small-luxury-hotels-of-the-world-tm-celebrate-on
+    e-year-anniversary-of-exclusive-partnership-now-with-more-than-450-hotels?publisherId=58763726
+    &lang=en
+32. https://paidmediastudio.com/hotel-tech-2026-cdp-investment-drives-guest-loyalty/
+
