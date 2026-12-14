@@ -12,7 +12,7 @@ On the morning of November 2, 2026, Marriott International's President and Chief
 
 Capuano answered with a milestone. "As of yesterday, we had successfully moved more than 3,000 of our hotels to the new technology ecosystem," he said. "Full waves will continue throughout 2027." Marriott had begun with what he called "simpler hotels," and had largely finished many U.S. select-service properties. "Now, as we move into full service and luxury, there will be some additional layers of complexity, but our teams are well-prepared to do that." On results, he was careful. The on-property impact was encouraging, he said, but "it is anecdotal as opposed to particularly statistically valid."[^s13]
 
-More than 3,000 hotels is roughly three in ten of the 9,805 properties Marriott reported at year-end 2025.[^s06] The hotels still waiting included, by Capuano's own description, the harder ones: full-service and luxury properties, nearly all of them, like the rest of the system, owned by someone other than Marriott.
+Capuano did not say what share of the system that represented. Marriott's most recent full count, 9,805 properties at year-end 2025, is from a different date and includes timeshare and other lodging, so this case does not convert the 3,000 into a percentage.[^s06] The hotels still waiting included, by Capuano's own description, the harder ones: full-service and luxury properties, nearly all of them, like the rest of the system, owned by someone other than Marriott.
 
 The executive most publicly associated with the program is Drew Pinto, Executive Vice President and Chief Revenue & Technology Officer. In 2024 he had described the effort as "one of the biggest technology transformations ever done in our industry, certainly in the history of our company," and explained the company's posture plainly: "We decided to go pretty ambitious here and I'm okay with that because we can see what it's [going] to unlock for our company and for our customers. We've just got to manage the complexity."[^s01] By late 2026 the question was no longer whether to transform, but how fast to push the remaining waves across a global portfolio whose owners, associates, and guests would all feel the change.
 
@@ -48,7 +48,7 @@ Pinto has presented the cutover as a foundation rather than a finish line: "Not 
 
 ## The Economics
 
-What the transformation costs is harder to state than it appears. Marriott has never disclosed a total program cost. Business Travel News described the effort as costing "roughly $1 billion" over three years, but that figure is the publication's characterization, not a Marriott disclosure.[^s02]
+What the transformation costs is harder to state than it appears. Marriott has never disclosed a total program cost.
 
 What Marriott has disclosed are company-wide figures, and those must be read carefully. Its "capital and technology expenditures" line rose from $332 million in 2022 to $452 million in 2023, an increase the company attributed "primarily" to the technology transformation. It reached $750 million in 2024, a year that also included about $200 million related to the Sheraton Grand Chicago, and was $604 million in 2025.[^s04][^s06] These totals include renovations and other projects, so they show that the program raised spending, not what it costs.
 

@@ -22,8 +22,8 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Documents** (Marriott case, required: Additional Sources, Main Case, Supplement):
 - [x] Additional Sources - drafted 2026-12-14, merged (PR 4)
-- [x] Main Case - drafted 2026-12-14, in review
-- [ ] Supplement - not started
+- [x] Main Case - drafted 2026-12-14, merged (PR 5); final revisions in review
+- [x] Supplement - drafted 2026-12-14, in review
 - [ ] Teaching Note - not required for this course
 
 ## Source Quality
