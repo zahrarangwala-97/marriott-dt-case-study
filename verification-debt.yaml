@@ -13,5 +13,92 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-02-23"
-items: []
+last_updated: "2026-12-14"
+# Pre-draft items: claims from the Perplexity research (AI-1 to AI-6) that are
+# likely to be used in the case. None may enter a document until verified.
+items:
+  - claim: "2026 investment guidance 'rose to $1.25-1.35B' on the Q3 2026 call"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Q3 2026 transcript says 'still expected' and 'has not changed'. Find the Q1 or Q2 2026 call where guidance actually rose"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "Marriott had 'more than 8,500 properties' (HTN)"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Q4 2025 earnings release reports 9,805 properties at year-end 2025"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "About 79% of properties franchised/licensed (7,644 franchised vs 2,017 company-operated, YE2025)"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "FY2025 10-K property table; quoted counts don't sum to the reported 9,805 properties / 1,779,936 rooms"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "Marriott works with 'Amadeus, Agilisys and Oracle' on CRS/PMS replacement"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "PhocusWire 2024-05-21 (spot-checked: original says 'Agilisys'; likely means Agilysys). Confirm with a Marriott or vendor release"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "Agilysys Stay is the PMS in U.S./Canada; OPERA Cloud elsewhere (or OPERA Cloud selected Jan 2024)"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Marriott, Agilysys or Oracle primary release; current sources are a vendor blog and an owner guide"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "About 3,300 hotels on the AWS-powered platform (Dec 2026)"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "AWS re:Invent or Marriott release; currently bizbahrain.com and an MSN repost"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "'$1B tech revamp' (BTN headline)"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "No disclosed total program cost; treat as a headline only unless Marriott discloses a total"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "Capital and technology expenditures 2025 = $604M"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "FY2025 10-K cash flow statement (currently cited to stocktitan)"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "2022 total revenue $20,773M and net income $2,358M"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "FY2022 or FY2023 10-K (currently from a stock aggregator)"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Pinto began his career at Accenture; ~22 years at Marriott"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Official bio or a Pinto statement; currently a podcast host's introduction plus arithmetic from 'nearly 20-year veteran' (2023)"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Pinto: 'deploy to all hotels globally over the next year to 18 months'"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "PhocusWire 2026-07-07 republication; check against BTN 2026-07-01 original for edits"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Owner transition costs ~$5,020-$12,205 per hotel plus per-room fees; $7,000-$20,000 missed-milestone fees; cloud migration cost 'not yet known'"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "2026 Series by Marriott FDD (2026-03-31)"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "FTC: 3 breaches 2014-2020, >344M customers, 5.25M unencrypted passport numbers; 20-year order"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "FTC press release and decision/order (2024-10-09)"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Multistate settlement $52M with 49 states + D.C.; Starwood integration language; MFA for Bonvoy"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Settlement text (state AG); currently Louisiana AG page and ColoradoBiz"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Owners of 1,000 Marriott hotels fighting over card revenue; AAHOA cut ties over fair franchising"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Primary source (AAHOA statement, court filing, or independent trade press); currently a LinkedIn post and a white paper"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "Hilton: 130M app downloads, 100M digital key opens, 5% engagement lifts"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Hilton filings or releases; currently marketing blogs"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "OTA commissions are 15-30%"
+    document: "Pre-draft (Perplexity research, AI-1 to AI-6)"
+    source_needed: "Independent industry source; currently a marketing blog"
+    status: flagged
+    date_added: "2026-12-14"

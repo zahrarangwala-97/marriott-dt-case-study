@@ -1,0 +1,645 @@
+Summary
+Marriott is replacing its reservations, property management and loyalty systems in one
+program. As of the Q3 2026 call, more than 3,000 hotels had moved to the new platform. By
+early December 2026 the figure was about 3,300. Marriott says waves will continue through
+2027. I could not find Marriott's original announcement of the program or a single total
+program cost.
+
+Origins
+    Marriott's 10-K describes a "multi-year transformation of our reservations, property
+    management, and loyalty systems." It frames the work as foundational to frictionless direct
+    digital channels, with more choices for guests, new capabilities for associates and new
+    revenue opportunities for hotels. It appears in the FY2024 10-K filed 2025-02-11 and the
+    FY2025 10-K filed 2026-02-10. The FY2025 filing is at https://www.sec.gov/Archives/edga
+    r/data/1048286/000104828626000007/mar-20251231.htm and the FY2024 filing is at ht
+    tps://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-2024123
+    1.htm. [1] [2]
+    A Marriott executive described the aim as connecting systems and data built through
+    decades of acquisitions that were never designed to work together. The work happens
+    while the hotels stay open. [3]
+    A May 2024 PhocusWire interview with Marriott's revenue and technology chief placed
+    the program as a replacement of the three core platforms (PMS, CRS and loyalty). The
+    article is at https://www.phocuswire.com/marriott-technology-transformation-ai-develop
+    ments. [4]
+
+Investment
+Confirmed figures:
+
+    Capital and technology expenditures were $452M in 2023 and $750M in 2024. The 2024
+    increase of $298M was partly due to about $200M for Sheraton Grand Chicago capitalized
+    assets and partly to "higher than typical" transformation spending. [1]
+    Capital and technology expenditures were $604M in 2025. [5]
+    Marriott says the "overwhelming portion" of the transformation spending is expected to be
+    reimbursed over time. Reimbursement is a stated expectation, not a confirmed outcome. [2]
+    For 2023, the CFO cited full-year investment spending of $1.0–1.2B. This is total
+    investment spending, not technology-only spending. [4]
+Projections for 2026:
+   The FY2025 10-K guided to about $1.0–1.1B of 2026 capital and other investments. [2]
+   On the Q4 2025 call (2026-02-10), management said more than one-third of that spending
+   would go to digital and technology transformation. CEO Capuano said the bulk of the
+   technology investment is replatforming the three systems. [6] [7]
+   On the Q3 2026 call, guidance rose to $1.25–1.35B. Digital technology transformation is 25–
+   30% of that, and key money is 40–45%. That works out to roughly $310–405M for
+   technology, my arithmetic from the guided range. [8]
+   Trade coverage and a Hospitality Technology article (2026-11-10) repeat these figures. The
+   article is at https://hospitalitytech.com/marriott-spending-hundreds-millions-gut-its-legac
+   y-tech-stack. [9]
+
+Timeline and Deployment
+       Date                                                 Milestone
+
+ 2023–2024           Program under way, with the PMS and CRS being replaced [4]
+
+ Feb 2026 (Q4 2025   All three systems "moved from development into deployment." Rollout to "a meaningful
+ call)               number" of hotels in 2026 [7]
+
+ 2 Nov 2026 (Q3      More than 3,000 hotels moved "as of yesterday." Capuano: "Full waves will continue
+ call)               throughout 2027" [10]
+
+                     About 3,300 hotels on the AWS-powered platform, per an AWS re:Invent-related
+ Early Dec 2026
+                     disclosure [11] [3]
+
+   Marriott has more than 8,500 properties and a mostly franchised model, so each rollout
+   needs coordination with owners. HTN reports that executives call it a multiyear effort in
+   which early deployments inform later waves. [12]
+   Management said integration is improving with each wave and early effects at hotels have
+   been encouraging. That is qualitative, not measured. [8]
+   Q3 call transcripts are at https://www.fool.com/earnings/call-transcripts/2026/11/02/marr
+   iott-mar-q3-2026-earnings-call-transcript/ and https://www.benzinga.com/news/26/11/6
+   2778458/marriott-intl-q3-2026-earnings-call-transcript. The Q4 2025 transcript is at http
+   s://stockanalysis.com/stocks/mar/transcripts/395118-q4-2025/. [7] [10] [13]
+   CIO Dive covered the Q4 2025 call at https://www.ciodive.com/news/marriott-internationa
+   l-AI-investment-migration/812025/. [6]
+
+Technology Partners
+   Amazon Web Services is the cloud partner. Nearly 3,300 hotels run on the AWS-powered
+   platform, and Marriott built Ask Bonvoy on Amazon Bedrock. The sources are https://ww
+   w.bizbahrain.com/marriott-is-using-ai-to-bring-hospitality-into-its-next-century/ (2026-
+   12-08) and the MSN report of 2026-12-13. [11] [3]
+   Per PhocusWire (2024-05-21), Marriott worked with Amadeus, Agilisys and Oracle on the
+   CRS and PMS replacement. The article does not say which vendor supplies which system,
+   so I can't map them. [4]
+    For AI, Marriott is working with Google on AI Mode travel and with OpenAI on its Ad Pilot
+    program. [7]
+    CIO Naveen Manga leads the program, according to a secondary source. [14]
+
+Business Outcomes
+    Management says the transformation supports direct bookings, owner value, guest
+    experience and operational efficiency. It has not published quantified results such as cost
+    savings or conversion lifts that are attributable to it. [15]
+    Bonvoy grew from 271M members at the Q4 2025 call to about 309M at the Q3 2026 call.
+    The 2026 co-brand card fee expectation of roughly 35% growth is a projection. These are
+    loyalty program metrics. Marriott does not attribute them to the replatforming. [10] [16]
+    An in-app complimentary upgrade list was built on the proprietary platform and is in beta.
+    Ask Bonvoy and natural-language search are also new capabilities. [10] [7]
+
+Source Caveats
+    SEC filings and the call transcripts are the strongest evidence. Several outlets cite the
+    transcripts, including HTN, The Index Times and Globe and Mail summaries. These are
+    secondary summaries. [16] [12] [14] [15] [8]
+    I did not find an official Marriott press release or investor deck for this program. Check
+    news.marriott.com and the investor relations site for the original Q3 2026 release.
+
+                                               ⁂
+
+
+
+Summary
+Drew Pinto is Marriott's EVP and Chief Revenue and Technology Officer. He has about 22 years
+at the company and has held the combined role for roughly three years. The quotations below
+come from published interviews. I found no source that shows private executive deliberations,
+so I haven't included any.
+
+Background and Responsibilities
+    Metis Strategy's Technovation page says he oversees digital commerce, revenue
+    management, global sales channels, distribution, IT, data analytics and AI. Earlier in his
+    Marriott career he led call centers, distribution channels and revenue strategy. The page
+    was published 2026-03-02 at https://www.metisstrategy.com/interview/drew-pinto/. [25]
+    The CMO Confidential host says Pinto began his career at Accenture. That is the host's
+    introduction, not a résumé. I could not find a full official biography. [26]
+    He leads the program that replaces Marriott's three core systems: the PMS, the CRS and
+    the loyalty platform. [27]
+Interviews and Appearances
+   Date                       Venue                                           URL
+
+  2024-                                                https://www.phocuswire.com/marriott-technology-t
+             PhocusWire
+  05-21                                                ransformation-ai-developments
+
+  2026-                                                https://www.metisstrategy.com/interview/drew-pint
+             Technovation with Peter High (35 min)
+  03-02                                                o/
+
+             CMO Confidential with Mike Linton,
+  2026-                                                https://podcasts.apple.com/podcast/id166822656
+             "Time to Think About Architecture" (34
+  06-23                                                7?i=1000773885412
+             min)
+
+                                                       https://www.businesstravelnews.com/Interviews/A
+  2026-      Business Travel News Q&A with Julie
+                                                       mid-1B-Tech-Revamp-Marriott-Readies-Next-Steps-i
+  07-01      Sickel
+                                                       n-Distribution
+
+                                                       https://www.phocuswire.com/interviews/technolog
+  2026-
+             PhocusWire (BTN Q&A republished)          y/amid-tech-revamp-marriott-readies-next-steps-di
+  07-07
+                                                       stribution
+
+                                                       https://www.traveldailymedia.com/what-will-it-take
+  2026-      TravelDaily Hotel Marketing Conference,
+                                                       -for-global-hotel-groups-to-win-in-the-next-decad
+  10-19      in conversation with Charlie Li
+                                                       e/
+
+    The Technovation description says Marriott merged revenue and IT under one executive
+    mandate. It also covers disciplined capital allocation for AI investments, a shift away from
+    "tech for tech's sake" toward measurable business impact, and a new product operating
+    model meant to break down silos. That is the host's summary. I did not retrieve the
+    transcript, so I can't quote him from it. [28]
+    The CMO Confidential description says he discusses architecture and data as a means to
+    an end, how to assess legacy systems, and why technology matters to customer experience.
+    [26]
+
+    At the TravelDaily conference he said core brand values and quality must stay consistent
+    while delivery can be localized. He summed up Marriott's technology philosophy as
+    "Human-centered, tech-enabled." Since 2025 Marriott has launched a China-specific app
+    and built a local technology and digital team in China. [29]
+
+Statements on the Transformation
+Rationale (PhocusWire, 2024-05-21). Pinto described the investment as a recognition that
+Marriott would put more time, focus, energy and money into digital capability. In his words:
+"We have been in a position to deliver on some of those things, but not everything and certainly
+not at speed and at scale that we want." He also said the expectation is that guests will have
+"similar capabilities that assist them in their daily lives". [27]
+
+Platform standard. He said the plan is for platforms "up to a standard that's modern, scalable,
+cloud-based." The article names Amadeus, Agilisys and Oracle as providers. [27]
+
+Loyalty challenge. He said: "Underneath it all, our loyalty platform runs on a system that's on a
+mainframe. It's many years old, it's not cloud-based, it's very inflexible." He added that "we're
+running into those limitations of just what an old mainframe can and can't do." At the time he
+said it was "really early days" and "we don't have vendors all figured out". [27]
+
+Complexity and governance. He called the program "one of the biggest technology
+transformations ever done in our industry, certainly in the history of our company." He named
+program management, vendor relationships, scope and prioritization as the discipline needed.
+He said the board is "very involved, supportive" and that the task is to "manage the complexity".
+[27]
+
+
+Experimentation. On AI he said "we want to experiment." Where Marriott can accept risk, it
+will "let the customer and our associates tell us what's good and bad" and adjust as it goes. [27]
+
+Deployment status (BTN, 2026-07-01). He said: "We moved into deployment phase this year,
+and we're up to 1,700 hotels in the U.S. and Canada." The PhocusWire republication adds: "Our
+goal is to deploy to all hotels globally over the next year to 18 months". That target is a
+projection. Marriott's Q3 call figure of more than 3,000 hotels is in my earlier answer. [30] [31]
+
+Distribution and corporate travel. He tied the Business Access program, built with Spotnana
+for small and midsize enterprises, to reaching customers who are otherwise hard to reach. He
+said a "small but mighty" distribution and technology team scans for emerging developments.
+The articles describe the interview as covering technology investment, the corporate market
+and AI's impact on distribution. [31] [30]
+
+Competing Priorities
+These are the tensions he has described himself:
+
+       Executing a very large replatforming at the same time as AI experimentation, which he
+       said requires scope and prioritization discipline. [27]
+       Legacy constraints, such as the mainframe loyalty system, that limit personalization ideas
+       Marriott already has "on the shelf". [27]
+       Balancing a consistent global brand with local delivery, as in China. [29]
+I could not retrieve full transcripts of the 2026 podcasts or the BTN interview beyond excerpts.
+Other statements in them may exist that I haven't seen.
+
+                                                   ⁂
+Analyze Marriott International's financial reports,
+SEC filings, investor presentations, and earnings
+calls from 2022 through 2026. Identify verified
+metrics relevant to its digital transformation,
+including technology investments, Marriott
+Bonvoy membership, direct bookings, hotel
+portfolio size, franchise business model, digital
+adoption, revenue, and operating efficiencies.
+Provide a data table with reporting periods,
+definitions, and direct source URLs. Do not
+attribute financial improvements to digital
+transformation without supporting evidence.
+Marriott's filings give hard figures for rooms, members, fees, revenue and capital spending.
+They don't give a figure that isolates the benefit of the replatforming. Management describes
+the technology program as foundational, but I found no filed metric that ties any revenue,
+margin or direct-booking change to it. I also did not find a reported direct-booking share or
+digital-adoption rate beyond the Bonvoy app figure below.
+
+Verified Metrics
+      Metric            Period                Value                    Definition or note       Source
+
+                                                                 Investing cash flow line. It
+  Capital and        FY2023 /                                    includes non-technology
+                                                                                                FY2025
+  technology         FY2024 /       $452M / $750M / $604M        capital, such as about
+                                                                                                10-K
+  expenditures       FY2025                                      $200M for the Sheraton
+                                                                 Grand Chicago in 2024 [36] .
+
+  2026 capital and                                                                              Q3
+                                    $1.25–1.35B, with 25–
+  other              FY2026                                      Raised on the Q3 2026 call,    2026
+                                    30% for digital technology
+  investment         (projection)                                per call coverage.             transcri
+                                    transformation
+  guidance                                                                                      pt
+
+                                                                                                2023
+  Bonvoy             Year-end
+                                    Over 196M                    Annual report letter [37] .    annual
+  members            2023
+                                                                                                report
+
+                                                                                                Q4
+  Bonvoy             Year-end                                    CEO statement in the
+                                    Nearly 228M                                                 2024
+  members            2024                                        earnings release [38] .
+                                                                                                release
+
+                                                                                                Q4
+  Bonvoy             Year-end                                    About 43M added in 2025
+                                    Nearly 271M                  [39] .                         2025
+  members            2025
+                                                                                                release
+     Metric         Period                Value                    Definition or note        Source
+
+                                                                                             Q3
+Bonvoy                                                       Reported on the earnings        2026
+                  Q3 2026       About 309M
+members                                                      call (see my first answer).     transcri
+                                                                                             pt
+
+                                                                                             2023
+Member share of                 61% global, 68% U.S. &       Room nights booked by
+                  2023                                                                       annual
+room nights                     Canada                       loyalty members [37] .
+                                                                                             report
+
+                                                             The 10-K says "booked by
+Member share of                 68% global, 75% U.S. &                                       FY2025
+                  2025                                       Loyalty Program members"
+room nights                     Canada                       [36] .                          10-K
+
+                                                             Growth in app-contributed       2023
+Bonvoy app
+                  2023          22% more than 2022           room nights, not an adoption    annual
+room nights
+                                                             rate [37] .                     report
+
+                                                                                             2023
+Properties and    Year-end
+                                Nearly 8,800 properties      Annual report [37] .            annual
+rooms             2023
+                                                                                             report
+
+                                                                                             Q4
+Properties and    Year-end      9,361 properties;
+                                                             Net rooms up 6.8% [38] [40] .   2024
+rooms             2024          1,706,331 rooms
+                                                                                             release
+
+                                                             Net rooms up over 4.3%.
+                                                                                             Q4
+Properties and    Year-end      9,805 properties;            Pipeline about 4,100
+                                                                                             2025
+rooms             2025          1,779,936 rooms              properties and nearly
+                                                                                             release
+                                                             610,000 rooms [39] [40] .
+
+                                7,644 franchised, licensed
+                                and other properties
+                                                             By my arithmetic, franchised
+                                (1,183,513 rooms and
+                  Year-end                                   and licensed are about 79%      FY2025
+Franchise model                 timeshare units); 2,017
+                  2025                                       of those properties and         10-K
+                                company-operated
+                                                             about 67% of those rooms.
+                                properties (580,170
+                                rooms)
+
+                                                             Fees from franchised hotels.
+                                                             The 10-K attributes the
+                  FY2023 /                                   2025 increase to higher co-
+                                $2,831M / $3,113M /                                          FY2025
+Franchise fees    FY2024 /                                   brand credit card and other
+                                $3,325M                                                      10-K
+                  FY2025                                     brand-related fees ($105M)
+                                                             and rooms growth ($94M)
+                                                             [36]
+                                                                  .
+
+                  FY2023 /                                   Franchise, base
+Gross fee                       $4,824M / $5,170M /                                          FY2025
+                  FY2024 /                                   management and incentive
+revenues                        $5,438M                                                      10-K
+                  FY2025                                     management fees [36] .
+
+                                                             Includes cost
+                                                             reimbursement revenue
+                  FY2022 /                                   ($17,413M / $18,482M /
+                                $20,773M / $23,713M /                                        FY2025
+Total revenues    2023 / 2024                                $19,204M in 2023 / 2024 /
+                                $25,100M / $26,186M                                          10-K
+                  / 2025                                     2025). The 2022 figure is
+                                                             from a third-party
+                                                             aggregator [41] .
+       Metric         Period               Value                  Definition or note        Source
+
+                    FY2023 /
+  Operating                       $3,864M / $3,767M /                                       FY2025
+                    FY2024 /                                 GAAP.
+  income                          $4,141M                                                   10-K
+                    FY2025
+
+                    FY2022 /                                 2023 includes a lower tax
+                                  $2,358M / $3,083M /                                       FY2025
+  Net income        2023 / 2024                              charge ($295M, against
+                                  $2,375M / $2,601M                                         10-K
+                    / 2025                                   $776M in 2024) [36] .
+
+                                                                                            2023
+                    FY2023 /                                 Non-GAAP. 2023 was up
+  Adjusted EBITDA                 Over $4.6B / $5.38B                                       annual
+                    FY2025                                   21% over 2022 [37] [40] .
+                                                                                            report
+
+  General and       FY2023 /                                 The 2024 figure includes
+                                                                                            FY2025
+  administrative    FY2024 /      $867M / $945M / $870M      restructuring-related items
+                                                             [36] .                         10-K
+  expense           FY2025
+
+                                                                                            See the
+                    FY2023 /
+                                                             Global revenue per available   three
+  RevPAR growth     FY2024 /      Nearly 15% / 4.3% / 2.0%
+                                                             room [37] [38] [39] .          links
+                    FY2025
+                                                                                            above
+
+                    FY2023 /
+  Operating cash                  $3,170M / $2,749M /        Cash provided by operating     FY2025
+                    FY2024 /
+  flow                            $3,212M                    activities [36] .              10-K
+                    FY2025
+
+
+What the Data Does and Doesn't Show
+    Franchise fees grew by about 17% from 2023 to 2025. The 10-K attributes the 2025 increase
+    to co-brand card fees and rooms growth, not to technology. [36]
+    Member share of room nights rose from 61% to 68% globally between 2023 and 2025. This
+    coincides with the period of technology investment, but Marriott doesn't state a causal
+    link. Co-brand cards, partnerships and rooms growth also affect it.
+    G&A fell from $945M in 2024 to $870M in 2025. The 2024 figure included restructuring
+    charges ($77M) that reversed in 2025. The filings don't present this as a technology
+    efficiency. [36]
+    Operating cash flow and net income moved with travel demand and tax effects. Those
+    swings don't reflect the program.
+    The 10-K says the "overwhelming portion" of the transformation spending is expected to be
+    reimbursed over time. That is a projection, so the net cost to Marriott is not yet
+    established. [36]
+
+Gaps
+I did not retrieve the 2022 year-end member and capital spending figures, and Marriott does
+not appear to report direct-booking share or a digital adoption rate. I used the aggregator
+source only for 2022 revenue and net income. The 2026 guidance and member count come
+from call coverage rather than a filing.
+
+                                                ⁂
+Research digital transformation in the global
+hospitality industry, comparing Marriott
+International with Hilton, Hyatt, and IHG.
+Examine mobile check-in, digital room keys,
+loyalty ecosystems, AI personalization, cloud-
+based hotel management systems, direct booking
+strategies, and competition from online travel
+agencies. Include hospitality industry economics,
+market size, competitive trends, and credible
+independent industry reports. Provide publication
+dates and direct URLs.
+Marriott and Hilton are the two chains furthest along on loyalty scale and AI-assisted booking.
+IHG built its cloud platform (Concerto) earlier and now emphasizes its own AI search. Hyatt is
+the smallest of the four, and my sources on it are thin, mostly older digital-key coverage. Most
+hard numbers below come from company disclosures. The Hilton app and digital key statistics
+come from low-rigor marketing blogs, so I treat them as unverified.
+
+Chain Comparison
+     Area             Marriott                 Hilton                        IHG                Hyatt
+
+                                      243M (Q4 2025) per                                  Four tiers; partner
+                                                                 Over 130M members,
+                Nearly 271M           coverage of its                                     network through
+  Loyalty                                                        per a 2025-dated
+                members at year-      earnings [48] ; more                                Small Luxury
+  scale                                                          academic comparison
+                end 2025 [47]         than 270M by               [50]                     Hotels of the
+                                      December 2026 [49]                                  World [50]
+
+                                                                 Digital check-in
+                                      App handles check-in,      across 3,000+ U.S.       Digital key at
+  Mobile        Bonvoy app brought    room selection and         and Canada hotels        600+ hotels via
+  and digital   22% more room         Digital Key; Digital Key   (Dec 2021), but          app, and Apple
+  key           nights in 2023 [51]   Share allows multiple      guests may still visit   Wallet room keys
+                                      guests [52] [48]           the front desk [53]      (Dec 2021) [55]
+                                                                 [54]
+
+
+                Replacing CRS,
+                PMS and loyalty                                  Cloud-based
+                                      Navan will connect
+                platform; partners                               Concerto platform;
+  Core                                directly to Hilton's CRS                            Not established in
+                include AWS,                                     cloud booking flow
+  systems                             through Hilton-built                                my sources
+                Amadeus, Agilisys                                launched Sept 2023
+                                      APIs (July 2026) [56]      [57] [53]
+                and Oracle (earlier
+                answers)
+    Area            Marriott                Hilton                    IHG                   Hyatt
+
+                                    AI Planner, Google AI    Natural-language
+               Ask Bonvoy on
+                                    Mode with Honors         search on its own site
+               Amazon Bedrock;
+  AI and                            points, ChatGPT, and a   and app (Aug 2026),      Not established in
+               Google AI Mode and
+  discovery                         Claude Connector in      framed as keeping        my sources
+               OpenAI work
+                                    development (28 Aug      data on proprietary
+               (earlier answers)
+                                    2026) [52]               platforms [58]
+
+
+Direct Booking and OTAs
+    Chains frame loyalty and apps as direct-channel tools. The Hilton press language says
+    members "who book directly" get benefits. Marriott reports that members booked 68% of
+    global room nights in 2025. Member bookings aren't all direct bookings, so this isn't a
+    direct-share figure. [47] [59]
+    IHG's direct digital channels were just over a quarter of its room revenue, according to a
+    2026 stats compilation. I couldn't confirm the primary source. [60]
+    In Europe, HOTREC's 2026 study (covering 2025 and 2,713 hotels) found 51.3% of hotel
+    bookings direct and 29.9% via OTAs. Booking Holdings and Expedia handle over 85% of
+    OTA bookings there, and the direct share fell 6 percentage points over the same period.
+    Details are at https://hotel.report/management/booking-holdings-and-expedia-group-con
+    trol-85-of-european-ota-market-study-finds (2026-09-18). [61]
+    Cloudbeds' 2026 report says OTAs supplied 63.4% of independent hotel bookings in 2025.
+    Independents depend on OTAs far more than chains do. [62]
+    For the OTAs, Statista estimates the online travel market at over $700B in 2025. Booking
+    Holdings had revenue of about $26.9B and Expedia about $14.7B. Statista's page is at http
+    s://www.statista.com/topics/2704/online-travel-market/ (2026-05-11). Expedia spent
+    $7.35B on direct selling and marketing in 2025, 49.9% of its revenue, per a 2026
+    compilation. [63] [60]
+    Skift Research projected that by 2030, direct digital channels will generate $409B in hotel
+    bookings against $333B for OTAs. That is a projection. [64]
+    On AI, Booking Holdings put AI referrals at "significantly less than 1%" of room nights on 3
+    Nov 2026. OTAs are already integrated into ChatGPT and Google's AI Mode, so chains are
+    racing for a place in AI booking flows. The article is at https://www.hospitalitynet.org/opin
+    ion/4135909/hotel-commerce-in-2027-five-things-to-watch (2026-12-08). [65]
+
+Market Size
+Market-size figures vary with definition, and I found no independent hotel-industry-only
+estimate. ResearchAndMarkets (2026-12-07) values global travel and tourism at about $10
+trillion in 2025, counting direct, indirect and induced contribution. It estimates OTAs at 28% of
+channel share in 2025, rising to about 37% by 2031. That is a paid-report press release, so it's a
+projection. The URL is https://www.globenewswire.com/en/news-release/2026/12/07/341645
+8/0/en/global-travel-and-tourism-market-size-share-trends-and-strategic-forecast-report-20
+26-2031.html. Mordor Intelligence projects an OTA market of $596.6B in 2027 and $803.7B in
+2032. [66] [67]
+Industry Economics
+The chains run asset-light, fee-based models. Marriott's net fee revenues were $5.3B in 2025,
+and about 79% of its properties are franchised or licensed (see my previous answer). Chains
+defend the 15–30% OTA commissions cited by one marketing blog with loyalty programs. That
+commission range is not from a primary source. [68]
+
+Source Limits
+    The Hilton app figures (130M downloads, 100M digital key opens, 5% engagement lifts)
+    come from marketing blogs. I haven't matched them to Hilton filings, so I wouldn't cite
+    them in academic work. [69] [68]
+    I did not find recent Hyatt or IHG primary-source updates, or an independent Hyatt
+    PMS/CRS source.
+    For rigorous work, the best sources are the SEC filings and earnings releases of each chain,
+    plus HOTREC and Phocuswright's U.S. OTA report. The Phocuswright report is paywalled,
+    and I only saw its headline figures second-hand.
+
+                                                   ⁂
+
+
+  1. https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-20241231.htm
+  2. https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm
+  3. https://www.bizbahrain.com/marriott-is-using-ai-to-bring-hospitality-into-its-next-century/
+  4. https://www.phocuswire.com/marriott-technology-transformation-ai-developments
+  5. https://www.stocktitan.net/sec-filings/MAR/10-k-marriott-international-inc-md-files-annual-report-2
+     b4de4cf2102.html
+  6. https://www.ciodive.com/news/marriott-international-AI-investment-migration/812025/
+  7. https://stockanalysis.com/stocks/mar/transcripts/395118-q4-2025/
+  8. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/8634196/marriott-e
+     arnings-call-signals-strong-growth-ahead/
+  9. https://hospitalitytech.com/marriott-spending-hundreds-millions-gut-its-legacy-tech-stack
+ 10. https://www.fool.com/earnings/call-transcripts/2026/11/02/marriott-mar-q3-2026-earnings-call-tran
+     script/
+ 11. https://www.msn.com/zh-hk/技術/人工智慧/marriott-integrates-hotel-systems-as-ai-deployment-acc
+     elerates/ar-AA2j57rb
+ 12. https://hoteltechnologynews.com/2026/02/marriott-advances-technology-migration-as-ai-strategy-
+     moves-into-deployment/
+ 13. https://www.benzinga.com/news/26/11/62778458/marriott-intl-q3-2026-earnings-call-transcript
+ 14. https://www.theindextimes.com/post/mar-marriott-s-1-1b-tech-bet-inside-the-ai-chassis-powering
+ 15. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/8608530/mar-q3-d
+     eep-dive-leisure-travel-conversions-and-tech-investment-drive-guidance-boost/
+ 16. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/170222/marriott-ea
+     rnings-call-highlights-pipeline-profits-payouts/
+17. https://marriott.gcs-web.com/static-files/2ee3bee4-3f6a-40d0-8e6a-11c26c802be3
+18. https://www.linkedin.com/posts/the-tech-move_marriott-advances-technology-migration-as-activity-
+    7429358939504463872-UmBQ
+19. https://finance.yahoo.com/news/marriott-expansion-tech-overhaul-reshape-132035010.html
+20. https://mag.hospitalityupgrade.com/articles/pipeline-section?article_id=4534354&i=785800
+21. https://www.northstarmeetingsgroup.com/News/Hotels-and-Resorts/marriott-international-technolo
+    gy
+22. https://news.marriott.com/news/2016/11/21/marriott-hotels-announces-winning-tech-start-ups-set-t
+    o-transform-the-future-of-hotels
+23. https://www.travelpulse.com/news/hotels-and-resorts/marriott-highlights-accelerated-portfolio-grow
+    th-in-2022
+24. https://sabrinawunysi.substack.com/p/marriott-international-capital-deployment-f00
+25. https://www.metisstrategy.com/interview/drew-pinto/
+26. https://podcasts.apple.com/podcast/id1668226567?i=1000773885412
+27. https://www.phocuswire.com/marriott-technology-transformation-ai-developments
+28. https://music.amazon.com/podcasts/ecd8d8b8-83cf-48fc-adb2-6d0a91e50dca/episodes/4c401a83
+    -a39f-46d4-aa8a-928c20c224a8/technovation-with-peter-high-cio-cto-cdo-cxo-interviews-how-ma
+    rriott’s-chief-revenue-technology-officer-is-turning-it-into-a-growth-engine
+29. https://www.traveldailymedia.com/what-will-it-take-for-global-hotel-groups-to-win-in-the-next-deca
+    de/
+30. https://www.businesstravelnews.com/Interviews/Amid-1B-Tech-Revamp-Marriott-Readies-Next-Step
+    s-in-Distribution
+31. https://www.phocuswire.com/interviews/technology/amid-tech-revamp-marriott-readies-next-steps-
+    distribution
+32. https://podscan.fm/podcasts/cmo-confidential/episodes/drew-pinto-time-to-think-about-architecture
+33. https://www.iheart.com/podcast/269-cmo-confidential-140657236/episode/drew-pinto-time-to-thin
+    k-337356655/
+34. https://podcast.show/metis_strategy/episodes/?page=3
+35. https://www.listennotes.com/fr/podcasts/technovation-with/how-marriotts-chief-revenue-QiP8q_Em
+    DH7/
+36. https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm
+37. https://www.sec.gov/Archives/edgar/data/1048286/000114036124015469/ny20015439x3_ars.pdf
+38. https://marriott.gcs-web.com/node/35736/pdf
+39. https://marriott.gcs-web.com/node/36796/pdf
+40. https://www.scribd.com/document/1023344726/Marriott-2025-Annual-Report
+41. https://stockanalysis.com/stocks/mar/financials/
+42. https://finance.yahoo.com/quote/MAR/financials/
+43. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/170222/marriott-ea
+    rnings-call-highlights-pipeline-profits-payouts/
+44. https://www.publicnow.com/view/FFC26D56FABCE44A231139F022B608942D22CD6C
+45. https://www.marketbeat.com/stocks/NASDAQ/MAR/financials/
+46. https://upstox.com/us-stocks/mar-share-price/
+47. https://marriott.gcs-web.com/node/36796/pdf
+48. https://infotechlead.com/cio/hilton-accelerates-ai-powered-hospitality-strategy-with-record-digital-g
+    rowth-and-2030-tech-roadmap-93654
+49. https://www.stockwatch.com/News/Item/U-z9892436-U!HLT-20261209/U/HLT
+50. https://journals.flvc.org/aimlrb/article/download/141010/146086
+51. https://www.sec.gov/Archives/edgar/data/1048286/000114036124015469/ny20015439x3_ars.pdf
+52. https://stories.hilton.com/innovation/new-extensions-of-hiltons-industry-leading-technology-platfor
+    m-connecting-the-journey-from-search-to-stay
+53. https://hospitalitytech.com/ihg-hotels-resorts-announces-digital-check-available-across-us-canada
+54. https://loyaltylobby.com/2021/04/14/ihgs-digital-check-in-with-manual-process/
+55. https://www.gourmetontheroad.com/2021/12/your-hotel-room-key-is-now-on-your-phone.html
+56. https://investors.navan.com/news-releases/news-release-details/navan-and-hilton-co-create-hotel-t
+    mc-direct-connect
+57. https://lodgingmagazine.com/ihg-hotels-resorts-updates-digital-booking-experience/
+58. https://larevuedeshotels.com/en/ihg-launches-natural-language-search-on-its-website-and-the-ihg-o
+    ne
+59. https://www.sttinfo.fi/tiedote/71894841/hilton-announces-exclusive-agreement-with-yotel-to-expan
+    d-global-footprint-in-lifestyle-segment?publisherId=58763726&lang=en
+60. https://tom-riley.co.uk/blog/travel-and-hotel-marketing-statistics/
+61. https://hotel.report/management/booking-holdings-and-expedia-group-control-85-of-european-ota-
+    market-study-finds
+62. https://www.conduit.ai/blog/ota-vs-direct-hotel-bookings-data
+63. https://www.statista.com/topics/2704/online-travel-market/
+64. https://whiteskyhospitality.com/distribution-darwinism-can-hotel-wholesalers-survive-the-age-of-ai/
+65. https://www.hospitalitynet.org/opinion/4135909/hotel-commerce-in-2027-five-things-to-watch
+66. https://www.globenewswire.com/en/news-release/2026/12/07/3416458/0/en/global-travel-and-touri
+    sm-market-size-share-trends-and-strategic-forecast-report-2026-2031.html
+67. https://www.mordorintelligence.com/industry-reports/online-travel-agency-market
+68. https://growthleadersnews.com/hilton-s-app-roi-2026-cx-metrics-revealed/
+69. https://cmonewsdesk.com/hilton-app-redefining-guest-cx-in-2026/
+70. https://www.breakingtravelnews.com/news/article/ihg-launches-all-new-ihg-one-rewards-app/
+71. https://screensdesign.com/showcase/ihg-hotels-rewards
+72. https://www.hyatt.com/en-US/group-booking/PDXRP/G-AGC1
+73. https://paycloudinnovations.com/blog-articles/one-touch-world-hospitality-access
+74. https://thehotelblueprint.com/hotel-market-intel/distribution/ota-market-snapshot-2025-strategic-sh
+    ifts-trends/
+75. https://www.mylighthouse.com/resources/blog/independent-hotels-guide-major-otas
+76. https://growthleadersnews.com/hilton-s-tech-drive-2026-guest-service-revolution/
+77. https://www.sttinfo.fi/tiedote/71417101/hilton-and-small-luxury-hotels-of-the-world-tm-celebrate-on
+    e-year-anniversary-of-exclusive-partnership-now-with-more-than-450-hotels?publisherId=58763726
+    &lang=en
+78. https://paidmediastudio.com/hotel-tech-2026-cdp-investment-drives-guest-loyalty/
+

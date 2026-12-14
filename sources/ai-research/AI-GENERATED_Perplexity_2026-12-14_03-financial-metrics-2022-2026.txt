@@ -1,0 +1,215 @@
+Analyze Marriott International's financial reports,
+SEC filings, investor presentations, and earnings
+calls from 2022 through 2026. Identify verified
+metrics relevant to its digital transformation,
+including technology investments, Marriott
+Bonvoy membership, direct bookings, hotel
+portfolio size, franchise business model, digital
+adoption, revenue, and operating efficiencies.
+Provide a data table with reporting periods,
+definitions, and direct source URLs. Do not
+attribute financial improvements to digital
+transformation without supporting evidence.
+Marriott's filings give hard figures for rooms, members, fees, revenue and capital spending.
+They don't give a figure that isolates the benefit of the replatforming. Management describes
+the technology program as foundational, but I found no filed metric that ties any revenue,
+margin or direct-booking change to it. I also did not find a reported direct-booking share or
+digital-adoption rate beyond the Bonvoy app figure below.
+
+Verified Metrics
+      Metric            Period                Value                    Definition or note       Source
+
+                                                                 Investing cash flow line. It
+  Capital and        FY2023 /                                    includes non-technology
+                                                                                                FY2025
+  technology         FY2024 /       $452M / $750M / $604M        capital, such as about
+                                                                                                10-K
+  expenditures       FY2025                                      $200M for the Sheraton
+                                                                 Grand Chicago in 2024 [1] .
+
+  2026 capital and                                                                              Q3
+                                    $1.25–1.35B, with 25–
+  other              FY2026                                      Raised on the Q3 2026 call,    2026
+                                    30% for digital technology
+  investment         (projection)                                per call coverage.             transcri
+                                    transformation
+  guidance                                                                                      pt
+
+                                                                                                2023
+  Bonvoy             Year-end
+                                    Over 196M                    Annual report letter [2] .     annual
+  members            2023
+                                                                                                report
+
+                                                                                                Q4
+  Bonvoy             Year-end                                    CEO statement in the
+                                    Nearly 228M                                                 2024
+  members            2024                                        earnings release [3] .
+                                                                                                release
+     Metric         Period             Value                    Definition or note       Source
+
+                                                                                         Q4
+Bonvoy            Year-end                                About 43M added in 2025
+                             Nearly 271M                  [4] .                          2025
+members           2025
+                                                                                         release
+
+                                                                                         Q3
+Bonvoy                                                    Reported on the earnings       2026
+                  Q3 2026    About 309M
+members                                                   call (see my first answer).    transcri
+                                                                                         pt
+
+                                                                                         2023
+Member share of              61% global, 68% U.S. &       Room nights booked by
+                  2023                                                                   annual
+room nights                  Canada                       loyalty members [2] .
+                                                                                         report
+
+                                                          The 10-K says "booked by
+Member share of              68% global, 75% U.S. &                                      FY2025
+                  2025                                    Loyalty Program members"
+room nights                  Canada                       [1]                            10-K
+                                                              .
+
+                                                          Growth in app-contributed      2023
+Bonvoy app
+                  2023       22% more than 2022           room nights, not an adoption   annual
+room nights
+                                                          rate [2] .                     report
+
+                                                                                         2023
+Properties and    Year-end
+                             Nearly 8,800 properties      Annual report [2] .            annual
+rooms             2023
+                                                                                         report
+
+                                                                                         Q4
+Properties and    Year-end   9,361 properties;
+                                                          Net rooms up 6.8% [3] [5] .    2024
+rooms             2024       1,706,331 rooms
+                                                                                         release
+
+                                                          Net rooms up over 4.3%.
+                                                                                         Q4
+Properties and    Year-end   9,805 properties;            Pipeline about 4,100
+                                                                                         2025
+rooms             2025       1,779,936 rooms              properties and nearly
+                                                                                         release
+                                                          610,000 rooms [4] [5] .
+
+                             7,644 franchised, licensed
+                             and other properties
+                                                          By my arithmetic, franchised
+                             (1,183,513 rooms and
+                  Year-end                                and licensed are about 79%     FY2025
+Franchise model              timeshare units); 2,017
+                  2025                                    of those properties and        10-K
+                             company-operated
+                                                          about 67% of those rooms.
+                             properties (580,170
+                             rooms)
+
+                                                          Fees from franchised hotels.
+                                                          The 10-K attributes the
+                  FY2023 /                                2025 increase to higher co-
+                             $2,831M / $3,113M /                                         FY2025
+Franchise fees    FY2024 /                                brand credit card and other
+                             $3,325M                                                     10-K
+                  FY2025                                  brand-related fees ($105M)
+                                                          and rooms growth ($94M)
+                                                          [1] .
+
+
+                  FY2023 /                                Franchise, base
+Gross fee                    $4,824M / $5,170M /                                         FY2025
+                  FY2024 /                                management and incentive
+revenues                     $5,438M                                                     10-K
+                  FY2025                                  management fees [1] .
+      Metric         Period               Value                  Definition or note        Source
+
+                                                            Includes cost
+                                                            reimbursement revenue
+                   FY2022 /                                 ($17,413M / $18,482M /
+                                 $20,773M / $23,713M /                                     FY2025
+ Total revenues    2023 / 2024                              $19,204M in 2023 / 2024 /
+                                 $25,100M / $26,186M                                       10-K
+                   / 2025                                   2025). The 2022 figure is
+                                                            from a third-party
+                                                            aggregator [6] .
+
+                   FY2023 /
+ Operating                       $3,864M / $3,767M /                                       FY2025
+                   FY2024 /                                 GAAP.
+ income                          $4,141M                                                   10-K
+                   FY2025
+
+                   FY2022 /                                 2023 includes a lower tax
+                                 $2,358M / $3,083M /                                       FY2025
+ Net income        2023 / 2024                              charge ($295M, against
+                                 $2,375M / $2,601M                                         10-K
+                   / 2025                                   $776M in 2024) [1] .
+
+                                                                                           2023
+                   FY2023 /                                 Non-GAAP. 2023 was up
+ Adjusted EBITDA                 Over $4.6B / $5.38B                                       annual
+                   FY2025                                   21% over 2022 [2] [5] .
+                                                                                           report
+
+ General and       FY2023 /                                 The 2024 figure includes
+                                                                                           FY2025
+ administrative    FY2024 /      $867M / $945M / $870M      restructuring-related items
+                                                            [1]                            10-K
+ expense           FY2025                                       .
+
+                                                                                           See the
+                   FY2023 /
+                                                            Global revenue per available   three
+ RevPAR growth     FY2024 /      Nearly 15% / 4.3% / 2.0%
+                                                            room [2] [3] [4] .             links
+                   FY2025
+                                                                                           above
+
+                   FY2023 /
+ Operating cash                  $3,170M / $2,749M /        Cash provided by operating     FY2025
+                   FY2024 /
+ flow                            $3,212M                    activities [1] .               10-K
+                   FY2025
+
+
+What the Data Does and Doesn't Show
+   Franchise fees grew by about 17% from 2023 to 2025. The 10-K attributes the 2025 increase
+   to co-brand card fees and rooms growth, not to technology. [1]
+   Member share of room nights rose from 61% to 68% globally between 2023 and 2025. This
+   coincides with the period of technology investment, but Marriott doesn't state a causal
+   link. Co-brand cards, partnerships and rooms growth also affect it.
+   G&A fell from $945M in 2024 to $870M in 2025. The 2024 figure included restructuring
+   charges ($77M) that reversed in 2025. The filings don't present this as a technology
+   efficiency. [1]
+   Operating cash flow and net income moved with travel demand and tax effects. Those
+   swings don't reflect the program.
+   The 10-K says the "overwhelming portion" of the transformation spending is expected to be
+   reimbursed over time. That is a projection, so the net cost to Marriott is not yet
+   established. [1]
+Gaps
+I did not retrieve the 2022 year-end member and capital spending figures, and Marriott does
+not appear to report direct-booking share or a digital adoption rate. I used the aggregator
+source only for 2022 revenue and net income. The 2026 guidance and member count come
+from call coverage rather than a filing.
+
+                                                   ⁂
+
+
+  1. https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm
+  2. https://www.sec.gov/Archives/edgar/data/1048286/000114036124015469/ny20015439x3_ars.pdf
+  3. https://marriott.gcs-web.com/node/35736/pdf
+  4. https://marriott.gcs-web.com/node/36796/pdf
+  5. https://www.scribd.com/document/1023344726/Marriott-2025-Annual-Report
+  6. https://stockanalysis.com/stocks/mar/financials/
+  7. https://finance.yahoo.com/quote/MAR/financials/
+  8. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/170222/marriott-ea
+     rnings-call-highlights-pipeline-profits-payouts/
+  9. https://www.publicnow.com/view/FFC26D56FABCE44A231139F022B608942D22CD6C
+ 10. https://www.marketbeat.com/stocks/NASDAQ/MAR/financials/
+ 11. https://upstox.com/us-stocks/mar-share-price/
+

@@ -1,0 +1,142 @@
+Summary
+Marriott is replacing its reservations, property management and loyalty systems in one
+program. As of the Q3 2026 call, more than 3,000 hotels had moved to the new platform. By
+early December 2026 the figure was about 3,300. Marriott says waves will continue through
+2027. I could not find Marriott's original announcement of the program or a single total
+program cost.
+
+Origins
+    Marriott's 10-K describes a "multi-year transformation of our reservations, property
+    management, and loyalty systems." It frames the work as foundational to frictionless direct
+    digital channels, with more choices for guests, new capabilities for associates and new
+    revenue opportunities for hotels. It appears in the FY2024 10-K filed 2025-02-11 and the
+    FY2025 10-K filed 2026-02-10. The FY2025 filing is at https://www.sec.gov/Archives/edga
+    r/data/1048286/000104828626000007/mar-20251231.htm and the FY2024 filing is at ht
+    tps://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-2024123
+    1.htm. [1] [2]
+    A Marriott executive described the aim as connecting systems and data built through
+    decades of acquisitions that were never designed to work together. The work happens
+    while the hotels stay open. [3]
+    A May 2024 PhocusWire interview with Marriott's revenue and technology chief placed
+    the program as a replacement of the three core platforms (PMS, CRS and loyalty). The
+    article is at https://www.phocuswire.com/marriott-technology-transformation-ai-develop
+    ments. [4]
+
+Investment
+Confirmed figures:
+
+    Capital and technology expenditures were $452M in 2023 and $750M in 2024. The 2024
+    increase of $298M was partly due to about $200M for Sheraton Grand Chicago capitalized
+    assets and partly to "higher than typical" transformation spending. [1]
+    Capital and technology expenditures were $604M in 2025. [5]
+    Marriott says the "overwhelming portion" of the transformation spending is expected to be
+    reimbursed over time. Reimbursement is a stated expectation, not a confirmed outcome. [2]
+    For 2023, the CFO cited full-year investment spending of $1.0–1.2B. This is total
+    investment spending, not technology-only spending. [4]
+Projections for 2026:
+   The FY2025 10-K guided to about $1.0–1.1B of 2026 capital and other investments. [2]
+   On the Q4 2025 call (2026-02-10), management said more than one-third of that spending
+   would go to digital and technology transformation. CEO Capuano said the bulk of the
+   technology investment is replatforming the three systems. [6] [7]
+   On the Q3 2026 call, guidance rose to $1.25–1.35B. Digital technology transformation is 25–
+   30% of that, and key money is 40–45%. That works out to roughly $310–405M for
+   technology, my arithmetic from the guided range. [8]
+   Trade coverage and a Hospitality Technology article (2026-11-10) repeat these figures. The
+   article is at https://hospitalitytech.com/marriott-spending-hundreds-millions-gut-its-legac
+   y-tech-stack. [9]
+
+Timeline and Deployment
+       Date                                                 Milestone
+
+ 2023–2024           Program under way, with the PMS and CRS being replaced [4]
+
+ Feb 2026 (Q4 2025   All three systems "moved from development into deployment." Rollout to "a meaningful
+ call)               number" of hotels in 2026 [7]
+
+ 2 Nov 2026 (Q3      More than 3,000 hotels moved "as of yesterday." Capuano: "Full waves will continue
+ call)               throughout 2027" [10]
+
+                     About 3,300 hotels on the AWS-powered platform, per an AWS re:Invent-related
+ Early Dec 2026
+                     disclosure [11] [3]
+
+   Marriott has more than 8,500 properties and a mostly franchised model, so each rollout
+   needs coordination with owners. HTN reports that executives call it a multiyear effort in
+   which early deployments inform later waves. [12]
+   Management said integration is improving with each wave and early effects at hotels have
+   been encouraging. That is qualitative, not measured. [8]
+   Q3 call transcripts are at https://www.fool.com/earnings/call-transcripts/2026/11/02/marr
+   iott-mar-q3-2026-earnings-call-transcript/ and https://www.benzinga.com/news/26/11/6
+   2778458/marriott-intl-q3-2026-earnings-call-transcript. The Q4 2025 transcript is at http
+   s://stockanalysis.com/stocks/mar/transcripts/395118-q4-2025/. [7] [10] [13]
+   CIO Dive covered the Q4 2025 call at https://www.ciodive.com/news/marriott-internationa
+   l-AI-investment-migration/812025/. [6]
+
+Technology Partners
+   Amazon Web Services is the cloud partner. Nearly 3,300 hotels run on the AWS-powered
+   platform, and Marriott built Ask Bonvoy on Amazon Bedrock. The sources are https://ww
+   w.bizbahrain.com/marriott-is-using-ai-to-bring-hospitality-into-its-next-century/ (2026-
+   12-08) and the MSN report of 2026-12-13. [11] [3]
+   Per PhocusWire (2024-05-21), Marriott worked with Amadeus, Agilisys and Oracle on the
+   CRS and PMS replacement. The article does not say which vendor supplies which system,
+   so I can't map them. [4]
+   For AI, Marriott is working with Google on AI Mode travel and with OpenAI on its Ad Pilot
+   program. [7]
+   CIO Naveen Manga leads the program, according to a secondary source. [14]
+
+Business Outcomes
+   Management says the transformation supports direct bookings, owner value, guest
+   experience and operational efficiency. It has not published quantified results such as cost
+   savings or conversion lifts that are attributable to it. [15]
+   Bonvoy grew from 271M members at the Q4 2025 call to about 309M at the Q3 2026 call.
+   The 2026 co-brand card fee expectation of roughly 35% growth is a projection. These are
+   loyalty program metrics. Marriott does not attribute them to the replatforming. [10] [16]
+   An in-app complimentary upgrade list was built on the proprietary platform and is in beta.
+   Ask Bonvoy and natural-language search are also new capabilities. [10] [7]
+
+Source Caveats
+   SEC filings and the call transcripts are the strongest evidence. Several outlets cite the
+   transcripts, including HTN, The Index Times and Globe and Mail summaries. These are
+   secondary summaries. [16] [12] [14] [15] [8]
+   I did not find an official Marriott press release or investor deck for this program. Check
+   news.marriott.com and the investor relations site for the original Q3 2026 release.
+
+                                                  ⁂
+
+
+ 1. https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-20241231.htm
+ 2. https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm
+ 3. https://www.bizbahrain.com/marriott-is-using-ai-to-bring-hospitality-into-its-next-century/
+ 4. https://www.phocuswire.com/marriott-technology-transformation-ai-developments
+ 5. https://www.stocktitan.net/sec-filings/MAR/10-k-marriott-international-inc-md-files-annual-report-2
+    b4de4cf2102.html
+ 6. https://www.ciodive.com/news/marriott-international-AI-investment-migration/812025/
+ 7. https://stockanalysis.com/stocks/mar/transcripts/395118-q4-2025/
+ 8. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/8634196/marriott-e
+    arnings-call-signals-strong-growth-ahead/
+ 9. https://hospitalitytech.com/marriott-spending-hundreds-millions-gut-its-legacy-tech-stack
+10. https://www.fool.com/earnings/call-transcripts/2026/11/02/marriott-mar-q3-2026-earnings-call-tran
+    script/
+11. https://www.msn.com/zh-hk/技術/人工智慧/marriott-integrates-hotel-systems-as-ai-deployment-acc
+    elerates/ar-AA2j57rb
+12. https://hoteltechnologynews.com/2026/02/marriott-advances-technology-migration-as-ai-strategy-
+    moves-into-deployment/
+13. https://www.benzinga.com/news/26/11/62778458/marriott-intl-q3-2026-earnings-call-transcript
+14. https://www.theindextimes.com/post/mar-marriott-s-1-1b-tech-bet-inside-the-ai-chassis-powering
+15. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/8608530/mar-q3-d
+    eep-dive-leisure-travel-conversions-and-tech-investment-drive-guidance-boost/
+16. https://www.theglobeandmail.com/investing/markets/stocks/MAR/pressreleases/170222/marriott-ea
+    rnings-call-highlights-pipeline-profits-payouts/
+17. https://marriott.gcs-web.com/static-files/2ee3bee4-3f6a-40d0-8e6a-11c26c802be3
+18. https://www.linkedin.com/posts/the-tech-move_marriott-advances-technology-migration-as-activity-
+    7429358939504463872-UmBQ
+19. https://finance.yahoo.com/news/marriott-expansion-tech-overhaul-reshape-132035010.html
+20. https://mag.hospitalityupgrade.com/articles/pipeline-section?article_id=4534354&i=785800
+21. https://www.northstarmeetingsgroup.com/News/Hotels-and-Resorts/marriott-international-technolo
+    gy
+22. https://news.marriott.com/news/2016/11/21/marriott-hotels-announces-winning-tech-start-ups-set-t
+    o-transform-the-future-of-hotels
+23. https://www.travelpulse.com/news/hotels-and-resorts/marriott-highlights-accelerated-portfolio-grow
+    th-in-2022
+24. https://sabrinawunysi.substack.com/p/marriott-international-capital-deployment-f00
+

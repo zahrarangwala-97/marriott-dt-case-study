@@ -1,0 +1,133 @@
+Summary
+Drew Pinto is Marriott's EVP and Chief Revenue and Technology Officer. He has about 22 years
+at the company and has held the combined role for roughly three years. The quotations below
+come from published interviews. I found no source that shows private executive deliberations,
+so I haven't included any.
+
+Background and Responsibilities
+    Metis Strategy's Technovation page says he oversees digital commerce, revenue
+    management, global sales channels, distribution, IT, data analytics and AI. Earlier in his
+    Marriott career he led call centers, distribution channels and revenue strategy. The page
+    was published 2026-03-02 at https://www.metisstrategy.com/interview/drew-pinto/. [1]
+    The CMO Confidential host says Pinto began his career at Accenture. That is the host's
+    introduction, not a résumé. I could not find a full official biography. [2]
+    He leads the program that replaces Marriott's three core systems: the PMS, the CRS and
+    the loyalty platform. [3]
+
+Interviews and Appearances
+   Date                       Venue                                           URL
+
+  2024-                                                https://www.phocuswire.com/marriott-technology-t
+             PhocusWire
+  05-21                                                ransformation-ai-developments
+
+  2026-                                                https://www.metisstrategy.com/interview/drew-pint
+             Technovation with Peter High (35 min)
+  03-02                                                o/
+
+             CMO Confidential with Mike Linton,
+  2026-                                                https://podcasts.apple.com/podcast/id166822656
+             "Time to Think About Architecture" (34
+  06-23                                                7?i=1000773885412
+             min)
+
+                                                       https://www.businesstravelnews.com/Interviews/A
+  2026-      Business Travel News Q&A with Julie
+                                                       mid-1B-Tech-Revamp-Marriott-Readies-Next-Steps-i
+  07-01      Sickel
+                                                       n-Distribution
+
+                                                       https://www.phocuswire.com/interviews/technolog
+  2026-
+             PhocusWire (BTN Q&A republished)          y/amid-tech-revamp-marriott-readies-next-steps-di
+  07-07
+                                                       stribution
+
+                                                       https://www.traveldailymedia.com/what-will-it-take
+  2026-      TravelDaily Hotel Marketing Conference,
+                                                       -for-global-hotel-groups-to-win-in-the-next-decad
+  10-19      in conversation with Charlie Li
+                                                       e/
+
+    The Technovation description says Marriott merged revenue and IT under one executive
+    mandate. It also covers disciplined capital allocation for AI investments, a shift away from
+    "tech for tech's sake" toward measurable business impact, and a new product operating
+      model meant to break down silos. That is the host's summary. I did not retrieve the
+      transcript, so I can't quote him from it. [4]
+      The CMO Confidential description says he discusses architecture and data as a means to
+      an end, how to assess legacy systems, and why technology matters to customer experience.
+      [2]
+
+      At the TravelDaily conference he said core brand values and quality must stay consistent
+      while delivery can be localized. He summed up Marriott's technology philosophy as
+      "Human-centered, tech-enabled." Since 2025 Marriott has launched a China-specific app
+      and built a local technology and digital team in China. [5]
+
+Statements on the Transformation
+Rationale (PhocusWire, 2024-05-21). Pinto described the investment as a recognition that
+Marriott would put more time, focus, energy and money into digital capability. In his words:
+"We have been in a position to deliver on some of those things, but not everything and certainly
+not at speed and at scale that we want." He also said the expectation is that guests will have
+"similar capabilities that assist them in their daily lives". [3]
+
+Platform standard. He said the plan is for platforms "up to a standard that's modern, scalable,
+cloud-based." The article names Amadeus, Agilisys and Oracle as providers. [3]
+
+Loyalty challenge. He said: "Underneath it all, our loyalty platform runs on a system that's on a
+mainframe. It's many years old, it's not cloud-based, it's very inflexible." He added that "we're
+running into those limitations of just what an old mainframe can and can't do." At the time he
+said it was "really early days" and "we don't have vendors all figured out". [3]
+
+Complexity and governance. He called the program "one of the biggest technology
+transformations ever done in our industry, certainly in the history of our company." He named
+program management, vendor relationships, scope and prioritization as the discipline needed.
+He said the board is "very involved, supportive" and that the task is to "manage the complexity".
+[3]
+
+
+Experimentation. On AI he said "we want to experiment." Where Marriott can accept risk, it
+will "let the customer and our associates tell us what's good and bad" and adjust as it goes. [3]
+
+Deployment status (BTN, 2026-07-01). He said: "We moved into deployment phase this year,
+and we're up to 1,700 hotels in the U.S. and Canada." The PhocusWire republication adds: "Our
+goal is to deploy to all hotels globally over the next year to 18 months". That target is a
+projection. Marriott's Q3 call figure of more than 3,000 hotels is in my earlier answer. [6] [7]
+
+Distribution and corporate travel. He tied the Business Access program, built with Spotnana
+for small and midsize enterprises, to reaching customers who are otherwise hard to reach. He
+said a "small but mighty" distribution and technology team scans for emerging developments.
+The articles describe the interview as covering technology investment, the corporate market
+and AI's impact on distribution. [7] [6]
+Competing Priorities
+These are the tensions he has described himself:
+
+    Executing a very large replatforming at the same time as AI experimentation, which he
+    said requires scope and prioritization discipline. [3]
+    Legacy constraints, such as the mainframe loyalty system, that limit personalization ideas
+    Marriott already has "on the shelf". [3]
+    Balancing a consistent global brand with local delivery, as in China. [5]
+I could not retrieve full transcripts of the 2026 podcasts or the BTN interview beyond excerpts.
+Other statements in them may exist that I haven't seen.
+
+                                                  ⁂
+
+
+  1. https://www.metisstrategy.com/interview/drew-pinto/
+  2. https://podcasts.apple.com/podcast/id1668226567?i=1000773885412
+  3. https://www.phocuswire.com/marriott-technology-transformation-ai-developments
+  4. https://music.amazon.com/podcasts/ecd8d8b8-83cf-48fc-adb2-6d0a91e50dca/episodes/4c401a83
+     -a39f-46d4-aa8a-928c20c224a8/technovation-with-peter-high-cio-cto-cdo-cxo-interviews-how-ma
+     rriott’s-chief-revenue-technology-officer-is-turning-it-into-a-growth-engine
+  5. https://www.traveldailymedia.com/what-will-it-take-for-global-hotel-groups-to-win-in-the-next-deca
+     de/
+  6. https://www.businesstravelnews.com/Interviews/Amid-1B-Tech-Revamp-Marriott-Readies-Next-Step
+     s-in-Distribution
+  7. https://www.phocuswire.com/interviews/technology/amid-tech-revamp-marriott-readies-next-steps-
+     distribution
+  8. https://podscan.fm/podcasts/cmo-confidential/episodes/drew-pinto-time-to-think-about-architecture
+  9. https://www.iheart.com/podcast/269-cmo-confidential-140657236/episode/drew-pinto-time-to-thin
+     k-337356655/
+ 10. https://podcast.show/metis_strategy/episodes/?page=3
+ 11. https://www.listennotes.com/fr/podcasts/technovation-with/how-marriotts-chief-revenue-QiP8q_Em
+     DH7/
+
