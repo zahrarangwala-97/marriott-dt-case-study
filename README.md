@@ -13,12 +13,12 @@ A starter kit for creating Harvard Business School (HBS)-style MBA case studies 
 
 | Document | File | Status |
 |---|---|---|
-| Main Case | `case-study/Marriott_Case.md` | Final text; author verification pending |
-| Additional Sources | `case-study/Marriott_Additional_Sources.md` | Final text; author verification pending |
-| Technical Supplement | `case-study/Marriott_Supplement.md` | Final text; author verification pending |
+| Main Case | `case-study/Marriott_Case.md` | Final text, 2,942 words; PDF in `exports/` |
+| Additional Sources | `case-study/Marriott_Additional_Sources.md` | Final text, 4,852 words; PDF in `exports/` |
+| Technical Supplement | `case-study/Marriott_Supplement.md` | Final text, 1,462 words; PDF in `exports/` |
 | Teaching Note | n/a | Optional; not submitted |
 
-Supporting records: `ai-usage-log.md`, `sources/Source_Registry.md`, `verification-debt.yaml`, `reviews/`, and `VERIFICATION_PLEDGE.md` (to be completed and signed by the author).
+Supporting records: `ai-usage-log.md`, `sources/Source_Registry.md`, `verification-debt.yaml`, `reviews/`, and `VERIFICATION_PLEDGE.md` (to be completed and signed by the author). Word counts cover all visible text, including references and disclaimers. The author has personally verified five key claims; the rest has been checked by AI only.
 
 > **Start here:** The **Assignment Instructions PDF** on Canvas defines what you must produce and how it is graded. If anything in this repository conflicts with it, the PDF governs. This README orients you to the repository and helps you choose a tool path; your quickstart covers the step-by-step mechanics.
 

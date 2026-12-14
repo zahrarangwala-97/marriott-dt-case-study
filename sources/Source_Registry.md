@@ -12,11 +12,11 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 13 | Full-text source in `sources/` folder (4 SEC filings incl. Hilton, 1 earnings call transcript, 1 franchise disclosure document, 3 PhocusWire articles, 1 FTC release, 1 Skift report, 1 HOTREC release, 1 Deloitte paper) |
-| T2 — Partial | 3 | Read online through a page-text tool on 2026-12-14, not saved: S-14 Skift Research market-size summary (paywalled report), S-15 NIST SP 800-145, S-16 NIST glossary entry. Used only in the Technical Supplement |
+| T1 — Primary | 16 | Full-text source in `sources/` folder (4 SEC filings incl. Hilton, 1 earnings call transcript, 1 franchise disclosure document, 3 PhocusWire articles, 1 FTC release, 1 Skift report, 1 HOTREC release, 1 Deloitte paper, 1 Skift Research report page, 2 NIST documents) |
+| T2 — Partial | 0 | S-14 to S-16 were read online first and saved by the author on 2026-12-14; now T1 |
 | T3 — Referenced | 24 | Listed as possible downloads during research. **None is cited in the final documents**; the list is kept as a research record |
 | AI-generated research | 6 | Perplexity outputs in `sources/ai-research/`, kept to document the AI research process. The five duplicate copies (`01_` to `05_`) were deleted on 2026-12-14 after a text comparison confirmed they were identical. **Not evidence**: finding aids only. |
-| **Total in repo** | **19 files** | 13 originals, 6 AI-generated |
+| **Total in repo** | **22 files** | 16 originals, 6 AI-generated |
 
 > **Assessment:** see `sources/Source_Assessment_2026-12-14.md` (fourth run, 6:00 PM ET).
 >
@@ -102,13 +102,13 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-## References Read Online (T2, Technical Supplement only)
+## Technical and Market References (Technical Supplement only)
 
-| # | Source | Tier | Date | Publisher | Independence | URL | Used for |
+| # | Source | Tier | Date | Publisher | Independence | Local File / URL | Used for |
 |---|--------|------|------|-----------|--------------|-----|----------|
-| S-14 | Skift Research (Saniya Zanpure), "Global Accommodation Sector Market Estimates 2025" | T2 · public summary of a paywalled report · read through a page-text tool, not saved | 2025-03-04 | Skift Research | INDEPENDENT (travel research firm; sells the full report) | <https://research.skift.com/reports/global-accommodation-sector-market-estimates-2025/> | Global accommodation revenue $1.2T (2024), $1.3T projected (2026), Americas 37%. **Save the page as PDF to `sources/reports/` and confirm the wording** |
-| S-15 | Peter Mell and Timothy Grance, *The NIST Definition of Cloud Computing*, NIST SP 800-145 | T2 · read through a page-text tool, not saved | 2011-09 | NIST | INDEPENDENT (federal standards body) | <https://csrc.nist.gov/pubs/sp/800/145/final> (PDF: <https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf>) | Definition of cloud computing (paraphrased, not quoted) |
-| S-16 | NIST CSRC glossary, "application programming interface" | T2 · read through a page-text tool, not saved | n.d. | NIST | INDEPENDENT (federal standards body) | <https://csrc.nist.gov/glossary/term/application_programming_interface> | Definition of API (paraphrased, not quoted) |
+| S-14 | Skift Research (Saniya Zanpure), "Global Accommodation Sector Market Estimates 2025" | T1 for the public page · EXTRACTED (browser PDF, 6 pp.) · the report itself is paywalled | 2025-03-04 | Skift Research | INDEPENDENT (travel research firm; sells the full report) | `sources/reports/Skift_Global_Accommodation_2025.pdf` · <https://research.skift.com/reports/global-accommodation-sector-market-estimates-2025/> | Only the section heading "The Global Accommodation Sector Is a $1 Trillion Industry." **The saved page does not contain the $1.2T (2024), $1.3T (2026) or Americas 37% figures** that a web tool reported on 2026-12-14; those were removed from the documents |
+| S-15 | Peter Mell and Timothy Grance, *The NIST Definition of Cloud Computing*, NIST SP 800-145 | T1 · EXTRACTED (1-page publication record with abstract) | 2011-09 | NIST | INDEPENDENT (federal standards body) | `sources/reports/NIST_SP_800-145.pdf` · <https://csrc.nist.gov/pubs/sp/800/145/final> | Abstract: "Cloud computing is a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources… that can be rapidly provisioned and released…" Paraphrased in the Supplement |
+| S-16 | NIST CSRC glossary, "application programming interface" | T1 · EXTRACTED (1 p.) | n.d. | NIST | INDEPENDENT (federal standards body) | `sources/reports/NIST_API_Glossary.pdf` · <https://csrc.nist.gov/glossary/term/application_programming_interface> | "A system access point or library function that has a well-defined syntax and is accessible from application programs or user code to provide well-defined functionality." Paraphrased in the Supplement |
 
 ---
 

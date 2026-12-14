@@ -12,7 +12,7 @@
 
 This file is the evidence base for the Main Case and the Technical Supplement. It covers Marriott International's multi-year replacement of its reservation, property management, and loyalty systems, and the question the case poses: **how aggressively should Marriott roll out the new platforms across its global portfolio, balancing investment costs, hotel owner adoption, operational disruption, employee readiness, and uncertain returns?**
 
-**Original evidence vs. AI-generated research.** Only the sources in Part 1 are cited: thirteen originals saved in the repository (S-01 to S-13) and three references read online for the Technical Supplement (S-14 to S-16). During research, the author also used Perplexity to produce six AI-generated summaries (AI-1 to AI-6, kept in `sources/ai-research/` as a record of the research process). Those summaries pointed toward several of the originals below, but **nothing in this document is cited to them**, and several of their claims were found to be wrong or unsupported (see Part 5).
+**Original evidence vs. AI-generated research.** Only the sources in Part 1 are cited: sixteen sources saved in the repository (S-01 to S-16). During research, the author also used Perplexity to produce six AI-generated summaries (AI-1 to AI-6, kept in `sources/ai-research/` as a record of the research process). Those summaries pointed toward several of the originals below, but **nothing in this document is cited to them**, and several of their claims were found to be wrong or unsupported (see Part 5).
 
 **Quotation conventions.**
 
@@ -92,26 +92,22 @@ Survey data on direct versus OTA booking shares. *Reliability: Medium. Survey of
 **S-11. Deloitte, "Frontline Human Capital Trends in Hospitality."** 2025. <https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/industries/consumer/2025/frontline-human-capital-trends-in-hospitality.pdf>
 Workforce context on technology adoption by frontline hotel staff, drawing on Deloitte's 2025 Global Human Capital Trends survey. *Reliability: Medium. A consultancy publication. **Industry-wide**, with nothing specific to Marriott.*
 
-### E. References read online, not saved (Technical Supplement only)
-
-These three were read on December 14, 2026 through a web tool that returns page text, not saved to `sources/`. Save a copy of each before relying on them.
+### E. Technical and market references (Technical Supplement only)
 
 **S-14. Skift Research (Saniya Zanpure), "Global Accommodation Sector Market Estimates 2025."** March 4, 2025. <https://research.skift.com/reports/global-accommodation-sector-market-estimates-2025/>
-Public summary of a paid report. Used only for global market size: $1.2 trillion in accommodation revenue in 2024, projected $1.3 trillion by 2026, Americas 37 percent. *Reliability: Medium. An independent travel research firm's estimate, not an audited figure; covers all accommodation, not hotels alone.*
+Saved copy of the public report page (`sources/reports/Skift_Global_Accommodation_2025.pdf`). Used only for its section heading "The Global Accommodation Sector Is a $1 Trillion Industry." The figures behind it sit in the paid report. *Reliability: Medium. An independent research firm's estimate; covers all accommodation, not hotels alone.*
 
 **S-15. Peter Mell and Timothy Grance, *The NIST Definition of Cloud Computing*, NIST Special Publication 800-145.** September 2011. <https://csrc.nist.gov/pubs/sp/800/145/final>
-Standard U.S. government definition, used for the Supplement's explanation of cloud computing. *Reliability: High (federal standards body).*
+Saved copy of the publication page and abstract (`sources/reports/NIST_SP_800-145.pdf`). Used for the Supplement's definition of cloud computing. *Reliability: High (federal standards body).*
 
 **S-16. NIST Computer Security Resource Center, glossary entry "application programming interface."** <https://csrc.nist.gov/glossary/term/application_programming_interface>
-Used for the Supplement's definition of an API. *Reliability: High (federal standards body).*
+Saved copy (`sources/reports/NIST_API_Glossary.pdf`). Used for the Supplement's definition of an API. *Reliability: High (federal standards body).*
 
 ### F. AI-generated research (not cited)
 
 **AI-1 to AI-6. Perplexity research summaries,** generated December 14, 2026, in `sources/ai-research/`. Five topic summaries plus one combined export. *Reliability: not evidence.* They were used to locate originals. Their claims are reproduced in this document only where an original source confirmed them.
 
 ---
-
-<!-- pagebreak -->
 
 ## Part 2. Key verified quotations by strategic theme
 
@@ -231,7 +227,7 @@ Source: Anthony Capuano, S-13 *[edited]*
 
 > "The other challenge is change management. We're asking people to work differently, and there's a lot of resistance to change when you're used to doing things one way."
 
-Source: Drew Pinto, Skift Data and AI Summit report (S-03) *[edited; sponsored]*. *The report's layout makes it unclear which printed question this answers.*
+Source: Drew Pinto, Skift Data and AI Summit report (S-03) *[edited; sponsored]*. *In the report's two-column layout this answer sits under the question on new technology in a legacy environment.*
 
 > "I think we're going to be very cautious about doing anything where a human's not in the loop—I think that's the No. 1 governor on this."
 
@@ -277,7 +273,7 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 
 ---
 
-<!-- pagebreak -->
+<div class="pagebreak"></div>
 
 ## Part 3. Data points
 
@@ -315,11 +311,11 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 | D30 | European hotels using AI | 26% | 2025 | S-10 | |
 | D31 | Employees rating senior leaders highly capable at managing change | 25% | 2025 | S-11 | All industries surveyed, not Marriott |
 | D32 | Customers affected by Marriott/Starwood breaches | more than 344 million | Settled Dec. 2024 | S-08 | Starwood incident disclosed Nov. 2018 (S-06) |
-| D33 | Global accommodation market revenue | $1.2 trillion (2024); $1.3 trillion projected (2026); Americas 37% | 2024, 2026 projection | S-14 | Skift Research estimate from a public summary; all accommodation, not hotels alone; read online, not saved |
+| D33 | Global accommodation sector size | "a $1 Trillion Industry" | 2025 report | S-14 | Skift section heading; all accommodation, not hotels alone; detailed figures paywalled |
 
 ---
 
-<!-- pagebreak -->
+<div class="pagebreak"></div>
 
 ## Part 4. Timeline
 
@@ -346,7 +342,7 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 
 ---
 
-<!-- pagebreak -->
+<div class="pagebreak"></div>
 
 ## Part 5. Conflicts, gaps, and limitations
 
@@ -380,7 +376,7 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 - **Employee experience:** no associate voice. Marriott-specific evidence on training and resistance comes only from Pinto, in edited sources. Deloitte (S-11) is industry-wide.
 - **Actual disruption:** none documented. The 10-K risk factor describes possibilities.
 - **Internal deliberation:** no source shows how Marriott's leaders weighed rollout speed. The case should pose the pace decision to students, not attribute options to executives.
-- **Market size:** one estimate only (S-14), for all accommodation, from the public summary of a paid report. No hotel-only global figure is in the sources.
+- **Market size:** only Skift's "$1 Trillion" characterization of all accommodation (S-14). The detailed figures are in a paid report not available to the author, and no hotel-only global figure is in the sources.
 - **Competitors:** IHG and Hyatt are not covered. Competitive comparison rests on Hilton (S-09) and European survey data (S-10).
 - **Recent statements by Pinto:** none later than July 2026 is in the repository.
 
@@ -396,25 +392,18 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 
 ---
 
-<!-- pagebreak -->
-
 ## AI Development Methodology Note
 
 This package was developed with the Agentic AI Case Study Development Starter Kit (v4.5.0), which pairs the author's research judgment with AI-assisted writing and checking.
 
 1. **Source collection.** The author chose the topic and protagonist, downloaded the original sources, and saved them in the repository. Perplexity summaries (AI-1 to AI-6) were used only to find those originals.
 2. **AI-assisted analysis and writing.** Claude Code assessed the sources, extracted quotations and figures, and drafted the three documents under the author's instructions, which ruled out invented outcomes, vendors, quotations, and deliberations.
-3. **AI checks on December 14, 2026.** Quoted passages were traced by script and by hand to text extracted from the saved sources, figures were checked against the filings, the transcript, and the reports, and cross-document consistency was reviewed. A second Claude session that did not draft the documents repeated these checks and corrected what it found. A fresh AI agent, which neither drafted nor corrected the documents, then found no altered quotations or wrong numbers but 13 problems, including one misstated trend (HOTREC's direct-booking share was described as holding when it fell). A second fresh agent confirmed the fixes and found three further minor wording issues. Those, and three editorial changes the ChatGPT review suggested, were made without another independent AI check. Separately, the author had ChatGPT review a copy of the repository; it confirmed five key claims and the $312.5 million to $405 million calculation. Reports are in `reviews/`.
+3. **AI checks on December 14, 2026.** Quotations were traced by script and by hand to the saved sources, and figures and cross-document consistency were checked. Fresh AI agents that had not drafted the documents then made three passes, finding 13, 4, and 12 problems; none found an altered quotation, and each finding was corrected or recorded as open. A ChatGPT review commissioned by the author confirmed five key claims and one calculation and suggested three edits. Reports are in `reviews/`.
 4. **Author verification.** The author personally checked five key claims against the original PDFs: the 3,000-hotel milestone and 2027 waves (S-13), the 25 to 30 percent transformation share (S-13), the loyalty mainframe quotation (S-01), the owner-disagreement risk factor (S-06), and the franchisee-expense requirement (S-12). Any wider verification by the author is to be recorded in the Verification Pledge.
-5. **Verification debt.** Open items are listed in `verification-debt.yaml`. Sources S-14 to S-16 were read online and are not yet saved.
+5. **Verification debt.** Open items are listed in `verification-debt.yaml`.
 
 **Limitations.** All sources are public; no Marriott employee, owner, or guest was interviewed. Two key sources are edited transcripts (S-02, S-13) and one is a sponsored, condensed report (S-03). The AI checks show that quoted words appear in the sources; they do not replace the author's own reading. Forward-looking figures reflect guidance as of November 2, 2026.
 
 ## About This Case
 
-- **Prepared for**: ITEC-617 Information and Technology at American University, Kogod School of Business, Fall 2026
-- **Author**: Zahra Rangwala
-- **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
-- **AI tools used**: ChatGPT (topic brainstorming); Perplexity (research summaries, used only to locate original sources and never cited); Claude Code (source assessment, drafting, and verification)
-- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is to be recorded in the Verification Pledge.
-- **Date completed**: December 14, 2026
+Prepared with the Agentic AI Case Study Development Starter Kit v4.5.0. AI tools: ChatGPT (topic brainstorming and a review), Perplexity (finding sources; never cited), and Claude Code (drafting and verification). The author's verification is recorded in the Verification Pledge. Completed December 14, 2026.
