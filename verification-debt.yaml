@@ -422,13 +422,13 @@ items:
   source_needed: S-06, S-13
   status: removed
   date_added: '2026-12-14'
-  resolution: Raised by the ChatGPT review. All three corrected 2026-12-14; the owner passage now quotes the 10-K qualification in full. Checked by the review session's scripts only.
+  resolution: Raised by the ChatGPT review. All three corrected 2026-12-14; the owner passage now quotes the 10-K qualification in full. Later confirmed by the final fresh agent (reviews/Final_Shortening_Check_2026-12-14.md).
 - claim: 'Re-check findings: ''largely independent hotels'' (S-10) in two places; S-03 question said to include AI; ''two kinds of contract'' omits licenses; methodology note overstated checks'
   document: Additional Sources, Main Case, Technical Supplement
   source_needed: S-03, S-06, S-10
   status: removed
   date_added: '2026-12-14'
-  resolution: Raised by the second fresh agent. All corrected 2026-12-14; checked by the review session's scripts only, not by a further independent agent.
+  resolution: Raised by the second fresh agent. All corrected 2026-12-14; later confirmed by the final fresh agent (reviews/Final_Shortening_Check_2026-12-14.md).
 - claim: Independent pass findings (13), including Supplement 'direct bookings held at 51.3 percent' when HOTREC says the share fell 6 points
   document: Main Case, Additional Sources, Technical Supplement
   source_needed: See reviews/Independent_Verification_2026-12-14.md
@@ -440,4 +440,22 @@ items:
   source_needed: None (editorial)
   status: verified
   date_added: '2026-12-14'
-  resolution: 'Counts measured on rendered visible text (pandoc plain): 2,942 / 4,888 / 1,451. No new factual claims added; see reviews/Final_Shortening_Check_2026-12-14.md for the fresh-agent check.'
+  resolution: 'Counts measured on rendered visible text (pandoc plain), after the final correction round: Main Case 2,942 / Additional Sources 4,852 / Supplement 1,462. A fresh agent found no new factual claims and no altered quotations; see reviews/Final_Shortening_Check_2026-12-14.md.'
+- claim: 'Final fresh-agent pass (12 findings: 3 medium, 9 low) on the seven recent edits and the shortening, and the 4 findings of the check on that correction round'
+  document: All three
+  source_needed: See reviews/Final_Shortening_Check_2026-12-14.md
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 10 of 12 corrected and the correction round checked by a further independent agent, whose 4 findings were then applied (the last two edits checked by script only). Two left open, listed below.
+- claim: 'Main Case calls the StudioRes disclosure "blunter" without its next sentence: the cost to implement the new systems "will not exceed the cost to implement the current approved systems" (S-12)'
+  document: Main Case
+  source_needed: S-12
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Not applied (would push the Main Case past its word limit). Author to decide whether to add the context.
+- claim: Supplement market size rests only on a table-of-contents heading in the saved Skift page ("a $1 Trillion Industry"); no year attached to the figure
+  document: Technical Supplement, Additional Sources
+  source_needed: S-14 full report (paywalled)
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Disclosed in the text. Author decision whether this is sufficient.
