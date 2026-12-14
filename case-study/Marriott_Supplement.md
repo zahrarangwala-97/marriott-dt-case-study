@@ -24,7 +24,7 @@ Technology cost is therefore contentious: a new reservation or property system i
 
 **Industry trends.** HOTREC, a European trade association that campaigns on OTA regulation, found that OTAs' share of hotel bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, while direct bookings fell by 6 percentage points to 51.3 percent (S-10). The study covers European hotels only, mostly individual hotel responses, and does not describe the U.S. market or Marriott.
 
-**Market size.** Skift Research's 2025 market estimate describes the global accommodation sector as "a $1 Trillion Industry" (S-14). The figure covers all accommodation, not hotels alone, and the full report is paywalled.
+**Market size.** A section heading in Skift Research's 2025 market estimate describes the global accommodation sector as "a $1 Trillion Industry" (S-14). The figure covers all accommodation, not hotels alone, and the full report is paywalled.
 
 ## 2. Competitive Landscape
 

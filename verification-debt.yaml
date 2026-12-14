@@ -440,7 +440,7 @@ items:
   source_needed: None (editorial)
   status: verified
   date_added: '2026-12-14'
-  resolution: 'Counts measured on rendered visible text (pandoc plain), after the final correction round: Main Case 2,942 / Additional Sources 4,852 / Supplement 1,462. A fresh agent found no new factual claims and no altered quotations; see reviews/Final_Shortening_Check_2026-12-14.md.'
+  resolution: 'Counts measured on rendered visible text (pandoc plain), after the final correction round: Main Case 2,942 / Additional Sources 4,852 / Supplement 1,466 (after the heading attribution was made explicit). A fresh agent found no new factual claims and no altered quotations; see reviews/Final_Shortening_Check_2026-12-14.md.'
 - claim: 'Final fresh-agent pass (12 findings: 3 medium, 9 low) on the seven recent edits and the shortening, and the 4 findings of the check on that correction round'
   document: All three
   source_needed: See reviews/Final_Shortening_Check_2026-12-14.md
@@ -450,12 +450,12 @@ items:
 - claim: 'Main Case calls the StudioRes disclosure "blunter" without its next sentence: the cost to implement the new systems "will not exceed the cost to implement the current approved systems" (S-12)'
   document: Main Case
   source_needed: S-12
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: Not applied (would push the Main Case past its word limit). Author to decide whether to add the context.
+  resolution: 'Author decision 2026-12-14: omission approved; the additional StudioRes cost statement is not added.'
 - claim: Supplement market size rests only on a table-of-contents heading in the saved Skift page ("a $1 Trillion Industry"); no year attached to the figure
   document: Technical Supplement, Additional Sources
   source_needed: S-14 full report (paywalled)
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Disclosed in the text. Author decision whether this is sufficient.
+  resolution: 'Author decision 2026-12-14: keep the "$1 Trillion Industry" characterization, attributed explicitly to the report section heading; the $1.2T and $1.3T figures stay out. Supplement wording updated to "A section heading in Skift Research''s 2025 market estimate...".'
