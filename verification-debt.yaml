@@ -256,9 +256,10 @@ items:
 - claim: 'Main Case: ''roughly three in ten'' of the 9,805 properties have converted'
   document: Main Case
   source_needed: 'Calculation: 3,000 / 9,805 (S-13, S-06)'
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: Derived figure, 30.6%. The denominator is year-end 2025; the system has grown since, so the true share is slightly lower. Labelled as a comparison to the year-end 2025 count.
+  resolution: 'REMOVED (author decision, 2026-12-14). The author asked for ''30%'' only if numerator and denominator were comparable. They are not: 3,000 is hotels converted as of Nov 1, 2026 (S-13); 9,805 is all properties at Dec 31, 2025, including timeshare and other lodging (S-06). The case now uses ''more than 3,000 hotels'' and explains why no percentage is given.'
+  date_updated: '2026-12-14'
 - claim: 'Main Case: ''roughly two-thirds'' of associates Marriott manages are employed by owners'
   document: Main Case
   source_needed: 'Calculation: 266,000 / 414,000 (S-06)'
@@ -280,9 +281,10 @@ items:
 - claim: 'Main Case: BTN described the program as costing ''roughly $1 billion'' over three years'
   document: Main Case
   source_needed: S-02
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: Quoted as the publication's characterization, explicitly not a Marriott disclosure. Author may prefer to drop it.
+  resolution: REMOVED (author decision, 2026-12-14). The economics section now relies only on Marriott's investment guidance and the CFO's 25-30% digital transformation allocation (S-13). S-02 is still cited for Pinto's statements; its headline contains '$1B' only in the footnoted title.
+  date_updated: '2026-12-14'
 - claim: 'Main Case: ''Deployment began in 2026'''
   document: Main Case
   source_needed: S-02 ('We moved into deployment phase this year')
@@ -307,3 +309,39 @@ items:
   status: verified
   date_added: '2026-12-14'
   resolution: 10-K lists 'Hilton, IHG Hotels & Resorts, Hyatt...'.
+- claim: 'Supplement: ''General explanation'' paragraphs on PMS, CRS, loyalty platform, APIs, cloud, mainframe, and the four standard implementation risks'
+  document: Technical Supplement
+  source_needed: 'None in sources/: AI general knowledge'
+  status: unverified
+  date_added: '2026-12-14'
+  resolution: Labelled 'General explanation' in the text. Needs a textbook or industry reference (e.g., an HTNG or hospitality IS text) before publication, or author acceptance as background.
+- claim: 'Supplement: glossary definitions (12 terms)'
+  document: Technical Supplement
+  source_needed: 'None for most terms: AI general knowledge'
+  status: unverified
+  date_added: '2026-12-14'
+  resolution: RevPAR, ADR and occupancy definitions match the FY2025 10-K wording in substance (S-06). The other nine are general definitions.
+- claim: 'Supplement: every quotation (19 spans) matches its source'
+  document: Technical Supplement
+  source_needed: S-01, S-02, S-06, S-08, S-10, S-11, S-12, S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: Script matched 18. The 19th, 'modern, scalable, cloud-based', is split across a sidebar in the S-01 PDF text layer; checked by reading page 4. Self-check by the drafting session.
+- claim: 'Supplement: Marriott vs Hilton comparison table'
+  document: Technical Supplement
+  source_needed: S-06, S-09, S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: 'All counts from the Additional Sources data table (D1-D3, D19, D25-D27). Categories differ between the companies, so no ratios are derived. Hilton revenue and fees were not compared: the saved PDF is unreadable and the hosted copy''s financial pages could not be retrieved in full.'
+- claim: 'Supplement: global hotel market size'
+  document: Technical Supplement
+  source_needed: Industry market-size source (not in sources/)
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Not included. The author asked for market size 'where available'; no saved source provides it. Acknowledged as a gap in the text.
+- claim: 'Supplement: HOTREC sample composition (1,882 individual hotel responses, 831 chain properties)'
+  document: Technical Supplement
+  source_needed: S-10
+  status: verified
+  date_added: '2026-12-14'
+  resolution: From HOTREC's Background paragraph; supports the 'Europe only, mostly individual hotels' limitation.
