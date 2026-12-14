@@ -135,14 +135,14 @@ items:
   source_needed: Q4 2025 earnings release; Q3 2026 call transcript (not in repo; 10-K does not state member count)
   status: flagged
   date_added: '2026-12-14'
-  resolution: '271M: 2025 Annual Report letter (''nearly 271 million''), read online, not saved. 309M: official Q3 2026 transcript, read online, not saved. Save the transcript.'
+  resolution: 309M verified in S-13 (saved Q3 transcript, edited). 271M (YE2025) still not in a saved source; not used in Additional Sources.
   date_updated: '2026-12-14'
 - claim: More than 3,000 hotels migrated (Nov 2026); 'Full waves will continue throughout 2027'
   document: Pre-draft
   source_needed: Q3 2026 earnings call transcript (checked online 2026-12-14 but not saved)
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Confirmed in the official Q3 2026 transcript (read online). Not saved in repo; the files named Q3/Q4 are an IR index page. Transcript is 'not a verbatim transcript' (EDITED).
+  resolution: 'S-13 (official Q3 2026 transcript, saved). EDITED transcript: quote with note.'
   date_updated: '2026-12-14'
 - claim: 'Pinto: change management, ''a lot of resistance to change'''
   document: Pre-draft
@@ -158,9 +158,10 @@ items:
 - claim: Q3 2026 earnings call transcript is verbatim
   document: Pre-draft
   source_needed: Marriott's official transcript
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: 'CORRECTED: Marriott labels it ''not a verbatim transcript''. Treat as EDITED: indirect speech, or quote with a note.'
+  resolution: S-13 states 'Not a verbatim transcript; extraneous material omitted and edited for clarity and misstatements.' All S-13 quotes marked [edited] in Additional Sources.
+  date_updated: '2026-12-14'
 - claim: HOTREC study published 2026-09-18
   document: Pre-draft
   source_needed: HOTREC release (S-10)
@@ -182,9 +183,10 @@ items:
 - claim: 2026 technology share of investment = 25-30% of $1.25-1.35B (~$312.5-405M)
   document: Pre-draft
   source_needed: Official Q3 2026 transcript
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Read online, not saved. Guidance, not actual; 'technology' not defined as the transformation alone.
+  resolution: 'S-13 Q&A: ''25 percent to 30 percent of that is for the digital technology transformation''. ~$312.5-405M is calculated; guidance, not actual.'
+  date_updated: '2026-12-14'
 - claim: Franchisees must implement new PMS/reservation systems 'at your expense'; transition mid-late 2025 to year-end 2027
   document: Pre-draft
   source_needed: Marriott FDD (S-12)
@@ -209,3 +211,39 @@ items:
   status: flagged
   date_added: '2026-12-14'
   resolution: 'Author instruction: do not name vendors unless documented. Only source is a PhocusWire reporter sentence (S-01). Omit or attribute with caveat.'
+- claim: 'Run-3 assessment: 2026 technology share may not be transformation-specific'
+  document: Additional Sources
+  source_needed: S-13 Q&A
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 'CORRECTED (Claude''s own error): CFO attributes the 25-30% to ''the digital technology transformation''.'
+- claim: 2023 loyalty member share of room nights = 61% global (Perplexity)
+  document: Additional Sources
+  source_needed: FY2023 10-K (S-04)
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 'CORRECTED: S-04 says ''over 60%''. Used as ''over 60%'' in Additional Sources.'
+- claim: DTT and technology spend expected to 'come down a bit' in 2027
+  document: Additional Sources
+  source_needed: S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-13, CFO Jen Mason, edited transcript.
+- claim: Marriott started with 'simpler hotels'; full service and luxury add 'additional layers of complexity'
+  document: Additional Sources
+  source_needed: S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-13, Capuano, edited transcript.
+- claim: On-property impact of cutover is 'anecdotal as opposed to particularly statistically valid'
+  document: Additional Sources
+  source_needed: S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-13, Capuano, edited transcript. Supports 'no measured outcomes'.
+- claim: Pinto quote 'what it's gong to unlock'
+  document: Additional Sources
+  source_needed: S-01
+  status: verified
+  date_added: '2026-12-14'
+  resolution: Original article prints 'gong'. Additional Sources renders it as [going] with a note (bracket convention).
