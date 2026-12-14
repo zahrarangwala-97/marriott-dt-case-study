@@ -14,8 +14,8 @@
 #     status: unverified
 #     date_added: "2026-02-23"
 last_updated: "2026-12-14"
-# Pre-draft items: claims from the Perplexity research (AI-1 to AI-6) and the
-# originals (S-01 to S-08). Nothing may enter a document until verified.
+# Items 1-31 are pre-draft claims from the Perplexity research (AI-1 to AI-6)
+# and the originals; later items come from drafting and the final reviews.
 items:
 - claim: 2026 investment guidance 'rose to $1.25-1.35B' on the Q3 2026 call
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
@@ -34,32 +34,38 @@ items:
 - claim: About 79% of properties franchised/licensed (7,644 franchised vs 2,017 company-operated, YE2025)
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: FY2025 10-K property table; quoted counts don't sum to the reported 9,805 properties / 1,779,936 rooms
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: Counts verified in FY2025 10-K (S-06), but categories sum to 9,661, not 9,805. 7,644/9,805 = 78%. Use the 10-K's wording, not a derived %.
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them. The documents give the 10-K''s category counts without a derived percentage.'
   date_updated: '2026-12-14'
 - claim: Marriott works with 'Amadeus, Agilisys and Oracle' on CRS/PMS replacement
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: 'PhocusWire 2024-05-21 (spot-checked: original says ''Agilisys''; likely means Agilysys). Confirm with a Marriott or vendor release'
   status: flagged
   date_added: '2026-12-14'
-  resolution: Saved original S-01 confirms the article says 'Agilisys'. Likely an article error for Agilysys. Still needs a Marriott or vendor release.
+  resolution: Disclosed, not closed. Appears only in Additional Sources Part 5 as a PhocusWire reporter's sentence, explicitly marked unconfirmed and not to be used. No document names a vendor as fact.
   date_updated: '2026-12-14'
 - claim: Agilysys Stay is the PMS in U.S./Canada; OPERA Cloud elsewhere (or OPERA Cloud selected Jan 2024)
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Marriott, Agilysys or Oracle primary release; current sources are a vendor blog and an owner guide
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them.'
+  date_updated: '2026-12-14'
 - claim: About 3,300 hotels on the AWS-powered platform (Dec 2026)
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: AWS re:Invent or Marriott release; currently bizbahrain.com and an MSN repost
-  status: unverified
+  status: removed
   date_added: '2026-12-14'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them.'
+  date_updated: '2026-12-14'
 - claim: '''$1B tech revamp'' (BTN headline)'
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: No disclosed total program cost; treat as a headline only unless Marriott discloses a total
   status: flagged
   date_added: '2026-12-14'
+  resolution: Disclosed, not closed. '$1B' survives only inside S-02's exact headline in citations; Additional Sources states it is the publication's figure, not a Marriott disclosure. No document asserts a total program cost.
+  date_updated: '2026-12-14'
 - claim: Capital and technology expenditures 2025 = $604M
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: FY2025 10-K cash flow statement (currently cited to stocktitan)
@@ -70,59 +76,65 @@ items:
 - claim: 2022 total revenue $20,773M and net income $2,358M
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: FY2022 or FY2023 10-K (currently from a stock aggregator)
-  status: unverified
+  status: removed
   date_added: '2026-12-14'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them.'
+  date_updated: '2026-12-14'
 - claim: Pinto began his career at Accenture; ~22 years at Marriott
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Official bio or a Pinto statement; currently a podcast host's introduction plus arithmetic from 'nearly 20-year veteran' (2023)
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: 'Marriott tenure consistent: ''20 years that I''ve been here'' (S-01, 2024). Accenture still sourced only to a podcast host.'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them. The Main Case uses only Pinto''s own ''20 years that I''ve been here'' (S-01), which is verified.'
   date_updated: '2026-12-14'
 - claim: 'Pinto: ''deploy to all hotels globally over the next year to 18 months'''
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: PhocusWire 2026-07-07 republication; check against BTN 2026-07-01 original for edits
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Present in S-02, but S-02 is EDITED ('edited for clarity and brevity'). Use indirect speech or quote with an explicit edited-transcript note.
+  resolution: Quoted in Main Case and Additional Sources; text matches S-02. Both documents state that S-02 is edited for clarity and brevity.
   date_updated: '2026-12-14'
 - claim: Owner transition costs ~$5,020-$12,205 per hotel plus per-room fees; $7,000-$20,000 missed-milestone fees; cloud migration cost 'not yet known'
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: 2026 Series by Marriott FDD (2026-03-31)
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: NOT VERIFIED. Saved FDD (S-12) is the 2024 StudioRes FDD, not the 2026 Series by Marriott FDD. It gives no new-system cost and contradicts itself ('will not exceed' vs 'not yet known… may meet or exceed'). Do not use the Perplexity figures.
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them. The only owner-cost figures used come from the 2024 StudioRes FDD (S-12), labelled as one brand and historical.'
   date_updated: '2026-12-14'
 - claim: 'FTC: 3 breaches 2014-2020, >344M customers, 5.25M unencrypted passport numbers; 20-year order'
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: FTC press release and decision/order (2024-10-09)
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: S-08 (FTC final order release, 2024-12-20) confirms 3 breaches and >344M customers. The 5.25M passports and 20-year term are not in S-08. Needs the Oct 2024 release or the order text.
+  resolution: 'Used parts verified in S-08: three breaches, more than 344 million customers, December 2024 final order. The 5.25M passport figure and 20-year term do not appear in any final document.'
   date_updated: '2026-12-14'
 - claim: Multistate settlement $52M with 49 states + D.C.; Starwood integration language; MFA for Bonvoy
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Settlement text (state AG); currently Louisiana AG page and ColoradoBiz
-  status: unverified
+  status: removed
   date_added: '2026-12-14'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them. The Additional Sources timeline mentions resolutions with the FTC and 49 states plus D.C., which is verified in the FY2025 10-K (S-06); no dollar amount or MFA claim is used.'
+  date_updated: '2026-12-14'
 - claim: Owners of 1,000 Marriott hotels fighting over card revenue; AAHOA cut ties over fair franchising
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Primary source (AAHOA statement, court filing, or independent trade press); currently a LinkedIn post and a white paper
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them.'
+  date_updated: '2026-12-14'
 - claim: 'Hilton: 130M app downloads, 100M digital key opens, 5% engagement lifts'
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Hilton filings or releases; currently marketing blogs
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: 'Still unverified (marketing blogs). Use Hilton 10-K figures (S-09) instead: 243M Honors members, 9,158 properties.'
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them. Hilton figures used come from the Hilton 10-K (S-09), read by OCR.'
   date_updated: '2026-12-14'
 - claim: OTA commissions are 15-30%
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Independent industry source; currently a marketing blog
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
-  resolution: Still unverified. Not in HOTREC release (S-10). Omit.
+  resolution: 'Final review 2026-12-14: searched all three final documents; the claim does not appear in any of them. The glossary says only that OTAs sell rooms for a commission, with no rate.'
   date_updated: '2026-12-14'
 - claim: Capex $332M (2022), $452M (2023), $750M (2024); 2026 capital and other investments ~$1.0-1.1B; 'overwhelming portion' reimbursed
   document: Pre-draft
@@ -133,9 +145,9 @@ items:
 - claim: Bonvoy members ~271M (YE2025) and ~309M (Q3 2026)
   document: Pre-draft
   source_needed: Q4 2025 earnings release; Q3 2026 call transcript (not in repo; 10-K does not state member count)
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: 309M verified in S-13 (saved Q3 transcript, edited). 271M (YE2025) still not in a saved source; not used in Additional Sources.
+  resolution: 309 million is in S-13 and is the only membership figure used. The 271M figure does not appear in any final document.
   date_updated: '2026-12-14'
 - claim: More than 3,000 hotels migrated (Nov 2026); 'Full waves will continue throughout 2027'
   document: Pre-draft
@@ -147,8 +159,10 @@ items:
 - claim: 'Pinto: change management, ''a lot of resistance to change'''
   document: Pre-draft
   source_needed: S-03 (Skift + Publicis Sapient). Sponsored and EDITED; Q&A layout ambiguous. Confirm which question this answers before using
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
+  resolution: Quoted in the Main Case and Additional Sources; text matches S-03. Both say the source is condensed and sponsored, and Additional Sources notes the ambiguous Q&A layout.
+  date_updated: '2026-12-14'
 - claim: Capex ($452M/$750M/$604M) represents transformation spending
   document: Pre-draft
   source_needed: Distinguish company-wide capex from transformation-specific cost
@@ -210,7 +224,8 @@ items:
   source_needed: Marriott or vendor primary release
   status: flagged
   date_added: '2026-12-14'
-  resolution: 'Author instruction: do not name vendors unless documented. Only source is a PhocusWire reporter sentence (S-01). Omit or attribute with caveat.'
+  resolution: 'Disclosed, not closed. Same as the Amadeus/Agilisys item: vendor names appear only in Additional Sources Part 5 as an unconfirmed reporter claim.'
+  date_updated: '2026-12-14'
 - claim: 'Run-3 assessment: 2026 technology share may not be transformation-specific'
   document: Additional Sources
   source_needed: S-13 Q&A
@@ -269,15 +284,17 @@ items:
 - claim: 'Main Case: 2026 transformation spending of roughly $312.5M to $405M'
   document: Main Case
   source_needed: Calculation from S-13 guidance
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: 25-30% x $1.25-1.35B. Guidance, not actual spend; stated as such in the case.
+  resolution: 'Arithmetic checked: 25% x $1.25B = $312.5M; 30% x $1.35B = $405M. Labelled as the case''s calculation and as guidance in all documents.'
+  date_updated: '2026-12-14'
 - claim: 'Main Case: Pinto''s role was ''created in early 2023'''
   document: Main Case
   source_needed: S-01 ('14 months into a newly created role' on May 21, 2024)
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Inferred from S-01. Marriott's Feb 24, 2023 release (seen online during setup, not saved in sources/) is consistent.
+  resolution: S-01 (May 21, 2024) says Pinto is '14 months into a newly created role', which places the start in early 2023. Derived, not stated directly.
+  date_updated: '2026-12-14'
 - claim: 'Main Case: BTN described the program as costing ''roughly $1 billion'' over three years'
   document: Main Case
   source_needed: S-02
@@ -288,21 +305,24 @@ items:
 - claim: 'Main Case: ''Deployment began in 2026'''
   document: Main Case
   source_needed: S-02 ('We moved into deployment phase this year')
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Edited interview. No source says whether any hotel converted in 2025, inside the FDD window.
+  resolution: 'Main Case reworded (2026-12-14) to Pinto''s own words: Marriott had moved ''into deployment phase'' in 2026 (S-02, edited).'
+  date_updated: '2026-12-14'
 - claim: 'Main Case: passages marked Analysis (owner, associate, guest, investor incentives)'
   document: Main Case
   source_needed: 'None: author''s analytical interpretation'
   status: flagged
   date_added: '2026-12-14'
-  resolution: Labelled in the text as inferences, not documented views. No owner, associate, or guest voice exists in the sources.
+  resolution: Disclosed, not closed, by design. Owner, associate, guest and investor incentives are labelled Analysis in the Main Case because no such voice exists in the sources.
+  date_updated: '2026-12-14'
 - claim: 'Main Case: three strategic alternatives'
   document: Main Case
   source_needed: 'None: analytical framing for students'
   status: flagged
   date_added: '2026-12-14'
-  resolution: Labelled in the text as not drawn from Marriott's internal deliberations.
+  resolution: Disclosed, not closed, by design. The three alternatives are labelled as analytical framing, not Marriott's deliberations.
+  date_updated: '2026-12-14'
 - claim: 'Main Case: Hilton is the competitor ''Marriott''s 10-K names first'''
   document: Main Case
   source_needed: S-06 competitor list
@@ -314,13 +334,15 @@ items:
   source_needed: 'None in sources/: AI general knowledge'
   status: unverified
   date_added: '2026-12-14'
-  resolution: Labelled 'General explanation' in the text. Needs a textbook or industry reference before publication, or author acceptance as background. Candidate references identified in the final review (2026-12-14), not yet saved or read in full by the author. NIST SP 800-145, The NIST Definition of Cloud Computing (https://csrc.nist.gov/pubs/sp/800/145/final) for cloud; NIST CSRC glossary entry for application programming interface (https://csrc.nist.gov/glossary/term/application_programming_interface) for APIs; Kasavana, Managing Technology in the Hospitality Industry (American Hotel & Lodging Educational Institute) for PMS, CRS, loyalty and system interfaces.
+  resolution: 'Narrowed 2026-12-14. Now cited: PMS (S-12 FDD), CRS (S-09 Hilton 10-K), system interfaces (S-12), APIs (S-16 NIST glossary), cloud (S-15 NIST SP 800-145; S-09 for Hilton''s migration), system interruption and data loss risks (S-09). Still general explanation, labelled as such: the loyalty platform description, the OTA-to-checkout data-flow example, mainframe, and the four implementation-risk bullets. S-15 and S-16 were read online and are not saved.'
+  date_updated: '2026-12-14'
 - claim: 'Supplement: glossary definitions (12 terms)'
   document: Technical Supplement
   source_needed: 'None for most terms: AI general knowledge'
   status: unverified
   date_added: '2026-12-14'
-  resolution: RevPAR, ADR and incentive management fee are now footnoted to the FY2025 10-K (S-06), which defines them (final review, 2026-12-14). The other nine are general definitions; the references listed under the 'General explanation' item cover cloud, API, PMS and CRS.
+  resolution: 'Narrowed 2026-12-14. Seven of twelve terms now cited: ADR, RevPAR, incentive management fee (S-06), PMS (S-12), CRS (S-09), cloud computing (S-15), API (S-16). Five remain general definitions: asset-light, cutover, direct booking, mainframe, OTA.'
+  date_updated: '2026-12-14'
 - claim: 'Supplement: every quotation (19 spans) matches its source'
   document: Technical Supplement
   source_needed: S-01, S-02, S-06, S-08, S-10, S-11, S-12, S-13
@@ -338,8 +360,8 @@ items:
   source_needed: Industry market-size source (not in sources/)
   status: flagged
   date_added: '2026-12-14'
-  resolution: 'Final review (2026-12-14): the assignment PDF is not in the repository, so whether a global market-size figure is explicitly required could not be confirmed. If it is, IBISWorld Global Hotels & Resorts (industry report 1460, market size page https://www.ibisworld.com/global/market-size/global-hotels-resorts/1460/) is the suggested single source, usually available through a university library. Save the page and cite its revenue figure and year; it is a commercial estimate, so label it as such.'
-  resolution: Not included. The author asked for market size 'where available'; no saved source provides it. Acknowledged as a gap in the text.
+  resolution: 'Added 2026-12-14 from S-14 (Skift Research public summary: $1.2T accommodation revenue 2024, $1.3T projected 2026, Americas 37%). Read online through a page-text tool, not saved. Stays open until the author saves the page and confirms the wording.'
+  date_updated: '2026-12-14'
 - claim: 'Supplement: HOTREC sample composition (1,882 individual hotel responses, 831 chain properties)'
   document: Technical Supplement
   source_needed: S-10
@@ -357,10 +379,34 @@ items:
   source_needed: S-13 p.14
   status: removed
   date_added: '2026-12-14'
-  resolution: 'Transcript says ''achieved scale for our deployment wave size'' and ''largely finished deployment in a lot of our U.S. select service hotels''. Reworded to match; added that full-service cutovers had started.'
+  resolution: Transcript says 'achieved scale for our deployment wave size' and 'largely finished deployment in a lot of our U.S. select service hotels'. Reworded to match; added that full-service cutovers had started.
 - claim: 'Final review: Additional Sources D15 described $52,500-79,000 as the current PMS implementation cost'
   document: Additional Sources
   source_needed: S-12 Item 11
   status: removed
   date_added: '2026-12-14'
-  resolution: 'FDD says the range is for preopening technology planning and installation services for the required property management, reservation and yield management systems, excluding hardware, software and third-party costs. Row corrected.'
+  resolution: FDD says the range is for preopening technology planning and installation services for the required property management, reservation and yield management systems, excluding hardware, software and third-party costs. Row corrected.
+- claim: Hilton figures (9,158 properties, 1,351,351 rooms, 243M members, 8,239 franchised/licensed with 1,071,304 rooms, 873 managed with 264,760 rooms)
+  document: Additional Sources, Main Case, Technical Supplement
+  source_needed: S-09 Hilton FY2025 10-K
+  status: verified
+  date_added: '2026-12-14'
+  resolution: Read from the saved PDF by optical character recognition (printed pp. 3, 7, 9). All figures match. Replaces the earlier check against Hilton's hosted copy.
+- claim: 'Supplement: Hilton 10-K passages on its reservation system, cloud migration, and interruption/data-loss risk'
+  document: Technical Supplement
+  source_needed: S-09
+  status: verified
+  date_added: '2026-12-14'
+  resolution: OCR of saved PDF, printed pp. 19, 20, 23. Quoted words match.
+- claim: S-15 NIST SP 800-145 and S-16 NIST API glossary definitions (paraphrased in the Supplement)
+  document: Technical Supplement
+  source_needed: Saved copies in sources/reports/
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Read online through a page-text tool, not saved. Paraphrased, not quoted. Save copies to close.
+- claim: 'Additional Sources: HOTREC release URL'
+  document: Additional Sources
+  source_needed: hotrec.eu
+  status: verified
+  date_added: '2026-12-14'
+  resolution: Found on hotrec.eu press page and opened on 2026-12-14; page title, date and figures match S-10.

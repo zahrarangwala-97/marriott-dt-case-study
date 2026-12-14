@@ -2,7 +2,11 @@
 
 ## Technical Supplement
 
-*Draft for author review, December 14, 2026. Prepared with AI assistance (Claude). Source identifiers (S-01 to S-13) match the Additional Sources document. Paragraphs marked **General explanation** describe common industry practice in plain terms and are not drawn from a Marriott source; they are logged for verification.*
+**Zahra Rangwala** | ITEC-617 Information and Technology | American University, Kogod School of Business | Fall 2026 | December 14, 2026
+
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotations and data points are drawn from publicly available materials listed in the Additional Sources document and below. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Marriott International or of any individual named in it.
+
+*Source identifiers (S-01 to S-16) match the Additional Sources document. Text labelled as a general explanation describes common practice and is not drawn from a cited source.*
 
 ---
 
@@ -18,7 +22,9 @@ This structure explains why technology cost is contentious. A new reservation or
 
 **Distribution costs.** A hotel can sell a room through its own website and app (direct), through an online travel agency (OTA), or through other intermediaries. Marriott's 10-K states that OTA bookings "are more costly to hotels in our system than bookings through our direct digital channels."[^s06] Loyalty programs are the main tool for keeping guests direct: Bonvoy members booked about 68 percent of Marriott's global room nights in 2025.[^s06]
 
-**Industry trends.** The best independent evidence in the sources is HOTREC's 2026 study, which found that OTAs' share of hotel bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, while direct bookings held at 51.3 percent.[^s10] **Geographic limitation:** the study covers European hotels only, drawn mostly from individual hotel responses (1,882) plus aggregated data for 831 chain properties. It does not describe the U.S. market or Marriott. The sources contain no verified figure for the size of the global hotel market.
+**Industry trends.** The best independent evidence in the sources is HOTREC's 2026 study, which found that OTAs' share of hotel bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, while direct bookings held at 51.3 percent.[^s10] **Geographic limitation:** the study covers European hotels only, drawn mostly from individual hotel responses (1,882) plus aggregated data for 831 chain properties. It does not describe the U.S. market or Marriott.
+
+**Market size.** Skift Research estimated that the global accommodation market generated $1.2 trillion in revenue in 2024 and projected $1.3 trillion by 2026, with the Americas accounting for 37 percent of 2024 revenue.[^s14] The figure covers all accommodation, not hotels alone, and is a research firm's estimate taken from the public summary of a paid report.
 
 ## 2. Competitive Landscape
 
@@ -30,7 +36,7 @@ This structure explains why technology cost is contentious. A new reservation or
 | Franchised or licensed properties | 7,644 (category includes timeshare) | 8,239 |
 | Managed or company-operated properties | 2,017 | 873 |
 
-*Sources: S-06, S-09, S-13.[^s09] The two companies' categories are defined differently, so the rows show reported counts rather than a like-for-like ratio. Marriott's loyalty figure is from November 2026; Hilton's is from year-end 2025. Financial comparisons are omitted because the saved Hilton filing cannot be read reliably.*
+*Sources: S-06, S-09, S-13.[^s09] The two companies' categories are defined differently, so the rows show reported counts rather than a like-for-like ratio. Marriott's loyalty figure is from November 2026; Hilton's is from year-end 2025.*
 
 Both companies run the same asset-light model, depend on loyalty to drive direct bookings, and compete for the same hotel owners. Marriott's 10-K names Hilton first in its list of lodging competitors and separately names Expedia.com, Booking.com, and other OTAs, along with search engines, as competitors to its direct channels.[^s06]
 
@@ -38,13 +44,13 @@ The OTA side is highly concentrated. In Europe, Booking Holdings and Expedia Gro
 
 ## 3. Technology Architecture
 
-**General explanation.** A hotel company's core systems divide the work roughly as follows:
+**How the core systems work.** A hotel company's core systems divide the work roughly as follows:
 
-- **Property management system (PMS):** the hotel's operating system, handling check-in, room assignment, housekeeping status, and the guest bill.
-- **Central reservation system (CRS):** the single record of rates and room availability, which feeds the brand website, app, call centers, and OTAs.
-- **Loyalty platform:** the member database that tracks points, status, preferences, and benefits.
+- **Property management system (PMS):** the software that runs the hotel itself. Marriott's franchise disclosure describes its designated PMS as "used for front office, back-of-the-house, and other hotel operations."[^s12]
+- **Central reservation system (CRS):** the shared record of rates and availability. Hilton's 10-K describes its global reservation system as one that "communicates reservations to our branded and strategic partner hotels," whether guests book directly or "through intermediaries like travel agents, internet travel websites and other distribution channels."[^s09]
+- **Loyalty platform:** the member database that tracks points, status, preferences, and benefits (general explanation).
 
-These must exchange data constantly. A booking made on an OTA enters the CRS, reaches the PMS when the guest arrives, and earns points in the loyalty platform at checkout. Modern systems typically connect through **application programming interfaces (APIs)**, standard software connections that let one system request data from another. They are increasingly hosted in the **cloud**, on rented, scalable computing capacity, rather than on a company's own **mainframe**, a large central computer suited to high-volume transactions but costly to change.
+These systems must exchange data; Marriott's franchise disclosure notes that its reservation and yield systems "interface with your hotel's property management system."[^s12] A booking made on an OTA enters the CRS, reaches the PMS when the guest arrives, and earns points in the loyalty platform at checkout (general explanation). Modern systems typically connect through **application programming interfaces (APIs)**, defined access points through which one program obtains functions or data from another.[^s16] Many are moving to the **cloud**, which NIST defines as on-demand network access to a shared pool of computing resources that can be provisioned and released quickly.[^s15] Hilton's 10-K reports migrating "portions of our operations to cloud-based providers."[^s09] The alternative is a **mainframe**, a large central computer suited to high-volume transactions but costly to change (general explanation).
 
 **Marriott-specific facts.** Marriott is replacing all three core systems at once.[^s01][^s06] Pinto described the old loyalty platform as running on "a mainframe," and said "it's not cloud-based, it's very inflexible."[^s01] He reported that the property management system in the first converted hotels was "42 years old."[^s02] In 2024 he said the target was platforms that are "modern, scalable, cloud-based."[^s01] Marriott has not confirmed which vendors supply which systems.
 
@@ -52,7 +58,7 @@ These must exchange data constantly. A booking made on an OTA enters the CRS, re
 
 ## 4. Implementation and Technology Risks
 
-**General explanation.** Replacing core systems carries several standard risks:
+**Common risks (general explanation).** Replacing core systems carries several standard risks. Hilton's 10-K describes related exposures, including system "interruption" and "operational disruption and data loss."[^s09]
 
 - **Data migration:** moving decades of reservations, guest profiles, and point balances without loss or corruption.
 - **Interoperability:** keeping old and new systems synchronized while hotels convert in waves.
@@ -67,13 +73,13 @@ These must exchange data constantly. A booking made on an OTA enters the CRS, re
 
 **ADR (average daily rate):** room revenue divided by rooms sold.[^s06]
 
-**API:** a standard connection that lets one software system exchange data with another.
+**API:** a defined access point through which one software program uses functions or data from another.[^s16]
 
 **Asset-light:** a model in which the brand company franchises or manages hotels rather than owning them.
 
-**Cloud computing:** computing capacity rented from a provider and scaled up or down as needed.
+**Cloud computing:** on-demand network access to shared computing resources that can be provisioned and released quickly.[^s15]
 
-**CRS (central reservation system):** the central record of a hotel company's rates and availability.
+**CRS (central reservation system):** the central system that records a hotel company's rates and availability and passes reservations to its hotels.[^s09]
 
 **Cutover:** the moment a hotel switches from its old systems to new ones.
 
@@ -85,11 +91,20 @@ These must exchange data constantly. A booking made on an OTA enters the CRS, re
 
 **OTA (online travel agency):** an intermediary website, such as Booking.com or Expedia, that sells hotel rooms for a commission.
 
-**PMS (property management system):** the software a hotel uses to run daily operations, from check-in to billing.
+**PMS (property management system):** the software a hotel uses for front-office and back-of-house operations.[^s12]
 
 **RevPAR (revenue per available room):** room revenue divided by rooms available; equivalently, occupancy multiplied by ADR.[^s06]
 
 ---
+
+## About This Case
+
+- **Prepared for**: ITEC-617 Information and Technology at American University, Kogod School of Business, Fall 2026
+- **Author**: Zahra Rangwala
+- **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: ChatGPT (topic brainstorming); Perplexity (research summaries, used only to locate original sources and never cited); Claude Code (source assessment, drafting, and verification)
+- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is recorded separately in the Verification Pledge.
+- **Date completed**: December 14, 2026
 
 ## Sources
 
@@ -99,8 +114,11 @@ Full annotations are in the Additional Sources document.
 [^s02]: S-02. Business Travel News interview with Drew Pinto, republished by *PhocusWire*, July 7, 2026. Edited for clarity and brevity.
 [^s06]: S-06. Marriott International, Inc., Form 10-K for fiscal year 2025, filed February 10, 2026.
 [^s08]: S-08. U.S. Federal Trade Commission, press release on final order with Marriott and Starwood, December 20, 2024.
-[^s09]: S-09. Hilton Worldwide Holdings Inc., Form 10-K for fiscal year 2025. Figures checked against Hilton's hosted copy.
+[^s09]: S-09. Hilton Worldwide Holdings Inc., Form 10-K for fiscal year 2025. Figures read from the saved filing by optical character recognition.
 [^s10]: S-10. HOTREC, press release on the *European Hotel Distribution Study 2026*, September 15, 2026. Europe only.
 [^s11]: S-11. Deloitte, "Frontline Human Capital Trends in Hospitality," 2025. Industry-wide.
 [^s12]: S-12. MIF, L.L.C. (Marriott), Franchise Disclosure Document, StudioRes brand, issued March 31, 2024. One brand; historical.
 [^s13]: S-13. Marriott International, Third Quarter 2026 Earnings Conference Call Transcript, November 2, 2026. Edited, not verbatim.
+[^s14]: S-14. Skift Research, "Global Accommodation Sector Market Estimates 2025," public report summary, March 4, 2025. Estimate; full report paywalled.
+[^s15]: S-15. Peter Mell and Timothy Grance, *The NIST Definition of Cloud Computing*, NIST Special Publication 800-145, September 2011.
+[^s16]: S-16. NIST Computer Security Resource Center glossary, "application programming interface."

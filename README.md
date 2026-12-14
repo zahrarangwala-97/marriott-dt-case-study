@@ -5,9 +5,20 @@ A starter kit for creating Harvard Business School (HBS)-style MBA case studies 
 [![Template Version](https://img.shields.io/badge/template-v4.5.0-blue)](TEMPLATE_VERSION)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 
-
 ---
 
+## This Case Package
+
+**Beyond the Check-In Desk: Marriott International's Digital Transformation**, by Zahra Rangwala for ITEC-617 Information and Technology, American University, Kogod School of Business, Fall 2026 (submitted December 14, 2026).
+
+| Document | File | Status |
+|---|---|---|
+| Main Case | `case-study/Marriott_Case.md` | Final text; author verification pending |
+| Additional Sources | `case-study/Marriott_Additional_Sources.md` | Final text; author verification pending |
+| Technical Supplement | `case-study/Marriott_Supplement.md` | Final text; author verification pending |
+| Teaching Note | n/a | Optional; not submitted |
+
+Supporting records: `ai-usage-log.md`, `sources/Source_Registry.md`, `verification-debt.yaml`, `reviews/`, and `VERIFICATION_PLEDGE.md` (to be completed and signed by the author).
 
 > **Start here:** The **Assignment Instructions PDF** on Canvas defines what you must produce and how it is graded. If anything in this repository conflicts with it, the PDF governs. This README orients you to the repository and helps you choose a tool path; your quickstart covers the step-by-step mechanics.
 

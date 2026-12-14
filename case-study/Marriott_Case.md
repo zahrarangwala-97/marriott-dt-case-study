@@ -1,6 +1,8 @@
 # Beyond the Check-In Desk: Marriott International's Digital Transformation
 
-*Draft for author review, December 14, 2026. Prepared with AI assistance (Claude) from the original sources listed in the Additional Sources document. This case was written for classroom discussion. It is not intended to illustrate effective or ineffective management, and it does not draw on any information from Marriott beyond what the company has published.*
+**Zahra Rangwala** | ITEC-617 Information and Technology | American University, Kogod School of Business | Fall 2026 | December 14, 2026
+
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotations and data points are drawn from publicly available materials listed in the Additional Sources document. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Marriott International or of any individual named in it.
 
 *A note on quotations: two sources quoted below are edited rather than verbatim. Marriott's transcript of its November 2, 2026 earnings call states that it is "Not a verbatim transcript" and was "edited for clarity and misstatements." Drew Pinto's July 2026 interview with Business Travel News was "edited for clarity and brevity." Quotations from these sources reproduce the published text, which is an editor's arrangement of what was said.*
 
@@ -40,7 +42,7 @@ Pinto's own role, created in early 2023, joined sales, revenue management, and p
 
 Marriott describes the program as a "multi-year transformation of our reservations, property management, and loyalty systems" intended to deliver "more choices for guests, new capabilities for associates, and new revenue opportunities for hotels in our system."[^s06] Marriott has not publicly identified which vendors supply which systems, and this case does not.
 
-The rollout logic is visible in the record. Marriott's 2024 franchise disclosure for its StudioRes brand told prospective franchisees that the transition to new systems was "expected to occur between mid to late 2025 and year-end 2027."[^s12] Deployment began in 2026. By early July, Pinto reported "1,700 hotels in the U.S. and Canada," with a goal "to deploy to all hotels globally over the next year to 18 months."[^s02] Four months later the count stood at more than 3,000.[^s13]
+The rollout logic is visible in the record. Marriott's 2024 franchise disclosure for its StudioRes brand told prospective franchisees that the transition to new systems was "expected to occur between mid to late 2025 and year-end 2027."[^s12] Pinto said Marriott had moved "into deployment phase" in 2026. By early July, Pinto reported "1,700 hotels in the U.S. and Canada," with a goal "to deploy to all hotels globally over the next year to 18 months."[^s02] Four months later the count stood at more than 3,000.[^s13]
 
 Marriott sequenced deliberately. "We were quite deliberate in starting with some of the, I say this in quotes, simpler hotels, so that we could learn along the way," Capuano explained.[^s13] That sequencing left the more complex cutovers for later.
 
@@ -111,6 +113,15 @@ Capuano had said the company was "quite pleased" with the pace. Whether that pac
 5. Which alternative would you choose, and how would your choice change if a high-profile cutover caused a service failure or a security incident?
 
 ---
+
+## About This Case
+
+- **Prepared for**: ITEC-617 Information and Technology at American University, Kogod School of Business, Fall 2026
+- **Author**: Zahra Rangwala
+- **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
+- **AI tools used**: ChatGPT (topic brainstorming); Perplexity (research summaries, used only to locate original sources and never cited); Claude Code (source assessment, drafting, and verification)
+- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is recorded separately in the Verification Pledge.
+- **Date completed**: December 14, 2026
 
 ## Sources
 
