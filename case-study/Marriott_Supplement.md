@@ -4,9 +4,9 @@
 
 **Zahra Rangwala** | ITEC-617 Information and Technology | American University, Kogod School of Business | Fall 2026 | December 14, 2026
 
-> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotations and data points are drawn from publicly available materials listed in the Additional Sources document. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management.
+> **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotations and data points are drawn from publicly available materials listed in the Additional Sources document. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Marriott International or of any individual named in it.
 
-*Text labelled "general explanation" has no cited source.*
+*Text without a source number, including text labelled "general explanation," rests on general knowledge.*
 
 ---
 
@@ -33,7 +33,7 @@ Technology cost is therefore contentious: a new reservation or property system i
 | Properties | 9,805 | 9,158 |
 | Rooms | 1,779,936 | 1,351,351 |
 | Loyalty members | about 309 million (Nov. 2026) | 243 million |
-| Franchised or licensed properties | 7,644 (includes timeshare) | 8,239 |
+| Franchised or licensed properties | 7,644 (includes timeshare) | 8,239 (includes timeshare) |
 | Managed or company-operated properties | 2,017 | 873 |
 
 *Sources: S-06, S-09, S-13. Categories differ between the companies, so the rows are reported counts, not like-for-like ratios.*
@@ -50,20 +50,20 @@ The OTA side is concentrated. In Europe, Booking Holdings and Expedia Group hand
 - **Central reservation system (CRS):** the shared record of rates and availability. Hilton's 10-K describes a system that "communicates reservations to our branded and strategic partner hotels," whether guests book directly or "through intermediaries like travel agents, internet travel websites and other distribution channels" (S-09).
 - **Loyalty platform:** the member database that tracks points, status, preferences, and benefits (general explanation).
 
-These systems must exchange data; Marriott's reservation and yield systems "interface with your hotel's property management system" (S-12). An OTA booking enters the CRS, reaches the PMS at arrival, and earns points at checkout (general explanation). Systems typically connect through **application programming interfaces (APIs)**, defined access points through which one program uses another's functions or data (S-16). Many are moving to the **cloud**, which NIST defines as on-demand network access to a shared pool of computing resources that can be provisioned and released quickly (S-15). Hilton reports migrating "portions of our operations to cloud-based providers" (S-09). The older alternative is a **mainframe**, a large central computer suited to high-volume transactions but costly to change (general explanation).
+These systems must exchange data; Marriott's 2024 franchise disclosure says its reservation and yield systems "interface with your hotel's property management system" (S-12). A direct booking enters the CRS, reaches the PMS at arrival, and earns points at checkout (general explanation). Systems typically connect through **application programming interfaces (APIs)**, defined access points through which one program uses another's functions (S-16). Many are moving to the **cloud**, which NIST defines as on-demand network access to a shared pool of computing resources that can be provisioned and released quickly (S-15). Hilton reports migrating "portions of our operations to cloud-based providers" (S-09). The older alternative is a **mainframe**, a large central computer suited to high-volume transactions but costly to change (general explanation).
 
 **Marriott-specific facts.** Marriott is replacing all three core systems at once (S-01, S-06). Pinto said the old loyalty platform runs on "a mainframe" and that "it's not cloud-based, it's very inflexible" (S-01). He reported that the property management system in the first converted hotels was "42 years old" (S-02). Marriott has not confirmed which vendors supply which systems.
 
-**Potential capabilities, not demonstrated outcomes.** Pinto has described guests choosing specific rooms, non-room products "all in one shopping cart," and personalization based on past stays, and tied AI readiness to the same work: "it's all about data, data quality and data access" (S-02). Capuano called the on-property evidence "anecdotal" (S-13).
+**Potential capabilities, not demonstrated outcomes.** Pinto has described guests choosing specific rooms, non-room products "all in one shopping cart," and more personalized service, and tied AI readiness to the same work: "it's all about data, data quality and data access" (S-02). Capuano called the on-property evidence "anecdotal" (S-13).
 
 ## 4. Implementation and Technology Risks
 
-**Common risks (general explanation).** Hilton's 10-K describes related exposures, including system "interruption" and "operational disruption and data loss" (S-09).
+**Common risks.** Hilton's 10-K describes related exposures, including system "interruption" and "operational disruption and data loss" (S-09).
 
 - **Data migration:** moving reservations, profiles, and points without loss.
 - **Interoperability:** keeping old and new systems synchronized during waves.
 - **Business continuity:** a failed cutover can stop check-in or billing.
-- **Scalability:** systems proven in small hotels may struggle in large ones.
+- **Scalability:** systems proven in small hotels may struggle in large ones (general explanation for all four).
 
 **Marriott-specific evidence.** Marriott's 10-K lists "delays, system interruptions, compromises of data security, or other operational impacts" among deployment risks (S-06). Capuano expected "additional layers of complexity" in full-service and luxury hotels (S-13). Marriott also operates under a December 2024 FTC order following breaches the FTC said affected "more than 344 million customers worldwide" (S-08).
 
@@ -72,7 +72,7 @@ These systems must exchange data; Marriott's reservation and yield systems "inte
 ## 5. Glossary
 
 - **ADR (average daily rate):** room revenue divided by rooms sold (S-06).
-- **API:** a defined access point through which one program uses another's functions or data (S-16).
+- **API:** a defined access point through which one program uses another's functions (S-16).
 - **Asset-light:** a model in which the brand company franchises or manages hotels rather than owning them.
 - **Cloud computing:** on-demand network access to shared computing resources that can be provisioned and released quickly (S-15).
 - **CRS (central reservation system):** the system that records a hotel company's rates and availability and passes reservations to its hotels (S-09).
@@ -88,7 +88,7 @@ These systems must exchange data; Marriott's reservation and yield systems "inte
 
 ## About This Case
 
-Prepared by Zahra Rangwala for ITEC-617 Information and Technology, American University, Kogod School of Business, Fall 2026, using the Agentic AI Case Study Development Starter Kit v4.5.0. AI tools: ChatGPT (topic brainstorming and a review), Perplexity (finding sources; never cited), and Claude Code (drafting and verification). AI checks are described in the Additional Sources methodology note; the author's verification is recorded in the Verification Pledge. Completed December 14, 2026.
+Prepared with the Agentic AI Case Study Development Starter Kit v4.5.0. AI tools: ChatGPT (topic brainstorming and a review), Perplexity (finding sources; never cited), and Claude Code (drafting and verification). AI checks are described in the Additional Sources methodology note; the author's verification is recorded in the Verification Pledge. Completed December 14, 2026.
 
 ## Sources
 
