@@ -410,3 +410,27 @@ items:
   status: verified
   date_added: '2026-12-14'
   resolution: Found on hotrec.eu press page and opened on 2026-12-14; page title, date and figures match S-10.
+- claim: 'Five key claims: 3,000+ hotels and 2027 waves (S-13 p.15); 25-30% transformation share of $1.25-1.35B (S-13 pp.9-10); loyalty mainframe "inflexible" (S-01 p.4); owner disagreements over systems costs (S-06 p.23); new systems at franchisee expense (S-12 p.33)'
+  document: Main Case, Additional Sources, Technical Supplement
+  source_needed: S-01, S-06, S-12, S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: 'Three separate checks, recorded separately. (1) AUTHOR (human): Zahra Rangwala reported on 2026-12-14 that she personally reviewed all five against the original PDFs and confirmed accuracy, wording, context and scope; all five passed. (2) ChatGPT review of a repository ZIP, as reported by the author, confirmed the same five and the $312.5-405M calculation (AI, not human). (3) Claude review sessions and two fresh Claude agents traced the same passages by script (AI, not human). Only (1) is human verification, and it covers these five claims only.'
+- claim: 'Editorial: ''As 2026 closed''; Discussion Question 1 implying all first 3,000 conversions were simplest hotels; owner-disagreement passage dropping the 10-K''s ''seen, and may in the future see'' qualification'
+  document: Main Case
+  source_needed: S-06, S-13
+  status: removed
+  date_added: '2026-12-14'
+  resolution: Raised by the ChatGPT review. All three corrected 2026-12-14; the owner passage now quotes the 10-K qualification in full. Checked by the review session's scripts only.
+- claim: 'Re-check findings: ''largely independent hotels'' (S-10) in two places; S-03 question said to include AI; ''two kinds of contract'' omits licenses; methodology note overstated checks'
+  document: Additional Sources, Main Case, Technical Supplement
+  source_needed: S-03, S-06, S-10
+  status: removed
+  date_added: '2026-12-14'
+  resolution: Raised by the second fresh agent. All corrected 2026-12-14; checked by the review session's scripts only, not by a further independent agent.
+- claim: 'Independent pass findings (13), including Supplement ''direct bookings held at 51.3 percent'' when HOTREC says the share fell 6 points'
+  document: Main Case, Additional Sources, Technical Supplement
+  source_needed: See reviews/Independent_Verification_2026-12-14.md
+  status: removed
+  date_added: '2026-12-14'
+  resolution: All 13 corrected; 12 confirmed fixed by the second fresh agent and the 13th completed afterwards.

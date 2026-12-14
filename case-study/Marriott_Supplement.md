@@ -12,7 +12,7 @@
 
 ## 1. Industry Structure and Economics
 
-Large hotel companies increasingly operate as brand and service businesses rather than property owners. Marriott is an extreme case: it owns or leases less than one percent of its system and earns fees through two kinds of contract, plus reimbursement for centralized services.[^s06]
+Large hotel companies increasingly operate as brand and service businesses rather than property owners. Marriott is an extreme case: it owns or leases less than one percent of its system and earns fees mainly through two kinds of contract, plus reimbursement for centralized services.[^s06]
 
 - **Franchise agreements.** The owner operates the hotel under a Marriott brand and pays an application fee plus continuing royalty fees, which Marriott says "typically range from four to seven percent of room revenues."[^s06]
 - **Management agreements.** Marriott runs the hotel for the owner and earns a base fee, "a percentage of the revenues of the hotel," and an incentive fee "based on the profits of the hotel," often only after the owner earns a specified return.[^s06]

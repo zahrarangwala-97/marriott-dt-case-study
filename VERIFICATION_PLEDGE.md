@@ -1,10 +1,12 @@
 # Verification Pledge
 
+> **Prepared for the author's review, December 14, 2026.** Claude filled in the case details and the open-items table from the repository records. No box is ticked and nothing is signed: each statement below is for Zahra Rangwala to confirm or reject personally.
+
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
+**Case**: Beyond the Check-In Desk: Marriott International's Digital Transformation
+**Author(s)**: Zahra Rangwala (ITEC-617 Information and Technology, American University, Kogod School of Business, Fall 2026)
+**Date of last clean `/verify-all` run**: ______________ *(no full `/verify-all` run is recorded; the AI checks that were run are listed in `reviews/`)*
 **That run was against a frozen package** (no edits during the check): ☐ yes
 **Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
 **Template version**: 4.5.0
@@ -65,11 +67,19 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Global market size (S-14, Skift Research) | Read online, not saved | Save the public summary page to `sources/reports/` and confirm the wording |
+| NIST cloud and API definitions (S-15, S-16) | Read online, not saved | Save copies; paraphrased, not quoted |
+| Supplement general explanations (loyalty platform, data-flow example, mainframe, four implementation risks) and five glossary terms | Unverified, labelled in the text | General knowledge; no saved source |
+| Vendor names in Additional Sources Part 5 | Disclosed | Appear only as an unconfirmed reporter's sentence, marked not to be used |
+| "$1B" in the S-02 headline | Disclosed | Kept only as the exact citation title; marked as not a Marriott disclosure |
+| Stakeholder incentives marked *Analysis*; three strategic alternatives | Disclosed by design | No owner, associate, or guest voice exists in the sources |
+| Last round of corrections (4 re-check fixes, 3 editorial fixes) | Checked by Claude's scripts only | Not re-checked by an independent agent or by the author |
+| Human verification | Five key claims checked by the author on 2026-12-14 | The rest of the package has been checked by AI only |
 
 ## Attachments
 
 - [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
 - [ ] Source Registry (`sources/Source_Registry.md`)
+- [ ] AI review reports (`reviews/`)
 
 **Signature**: ______________________________________

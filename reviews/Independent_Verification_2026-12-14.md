@@ -34,4 +34,19 @@
 | 12 | Main Case | Corner rooms put inside the "one shopping cart" | Minor | Sentence split to match S-02 |
 | 13 | Several | S-13 rated Medium-High against the document's own scale; S-07 missing from verbatim list; "Another says" (two passages); "three kinds of contract"; RevPAR identity not in 10-K; "mostly independents"; "most technology spending" | Minor | All seven corrected |
 
-The corrections were made by the review session and then re-checked by a separate fresh agent; see the re-check section added below.
+The corrections were made by the review session and then re-checked by a separate fresh agent; see below.
+
+## Re-check of the corrections (commit 5fc90c9)
+
+**Verifier:** a second fresh AI agent that neither drafted nor corrected the documents. No files edited; word counts unchanged during the check.
+
+- **Examined:** 21 changed hunks (9 Additional Sources, 7 Main Case, 5 Supplement). Every quoted word and factual claim in new text traced to the source.
+- **Fixed:** 12 of 13 findings fully. The "mostly independents" item was fixed in the Main Case body only.
+- **New errors:** 0 quote-word, 0 numeric, 0 em dashes.
+- **Problems found:**
+  1. "Largely independent hotels" remained in Additional Sources (S-10 entry) and the Main Case S-10 footnote, and the Main Case still compared Marriott with "an independent hotel's". S-10 says "individual hotel responses". **Corrected:** all three now say "mostly individual hotel responses" or "the hotels surveyed".
+  2. The S-03 fix said the question was about "new technology, including AI"; the printed question does not mention AI. **Corrected:** now "the challenges of new technology in a legacy environment (his answer also cited the cost of large language models)".
+  3. "Two kinds of contract" omits license agreements. **Corrected:** "mainly through two kinds of contract".
+  4. Methodology note overstated the checks (called the HOTREC error a wording issue; cited a re-check report not yet filed). **Corrected:** the note now names the misstated trend and says the last corrections were not independently re-checked.
+
+These four corrections, and three editorial changes from the ChatGPT review (see `ChatGPT_Review_2026-12-14.md`), were made by the review session and checked only by its own scripts, not by another independent agent.
