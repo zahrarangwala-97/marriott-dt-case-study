@@ -82,4 +82,4 @@ the result.
 - [ ] Source Registry (`sources/Source_Registry.md`)
 - [ ] AI review reports (`reviews/`)
 
-**Signature**: ______________________________________
+**Signature**: Zahra Rangwala
