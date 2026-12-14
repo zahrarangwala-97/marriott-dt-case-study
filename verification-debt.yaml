@@ -334,7 +334,7 @@ items:
   source_needed: 'None in sources/: AI general knowledge'
   status: unverified
   date_added: '2026-12-14'
-  resolution: 'Narrowed 2026-12-14. Now cited: PMS (S-12 FDD), CRS (S-09 Hilton 10-K), system interfaces (S-12), APIs (S-16 NIST glossary), cloud (S-15 NIST SP 800-145; S-09 for Hilton''s migration), system interruption and data loss risks (S-09). Still general explanation, labelled as such: the loyalty platform description, the OTA-to-checkout data-flow example, mainframe, and the four implementation-risk bullets. S-15 and S-16 were read online and are not saved.'
+  resolution: 'Narrowed 2026-12-14. Now cited: PMS (S-12 FDD), CRS (S-09 Hilton 10-K), system interfaces (S-12), APIs (S-16 NIST glossary), cloud (S-15 NIST SP 800-145; S-09 for Hilton''s migration), system interruption and data loss risks (S-09). Still general explanation, labelled as such: the loyalty platform description, the OTA-to-checkout data-flow example, mainframe, and the four implementation-risk bullets. S-15 and S-16 are now saved.'
   date_updated: '2026-12-14'
 - claim: 'Supplement: glossary definitions (12 terms)'
   document: Technical Supplement
@@ -358,9 +358,9 @@ items:
 - claim: 'Supplement: global hotel market size'
   document: Technical Supplement
   source_needed: Industry market-size source (not in sources/)
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: 'Added 2026-12-14 from S-14 (Skift Research public summary: $1.2T accommodation revenue 2024, $1.3T projected 2026, Americas 37%). Read online through a page-text tool, not saved. Stays open until the author saves the page and confirms the wording.'
+  resolution: Author saved the Skift page (S-14) on 2026-12-14. The saved page supports only the section heading 'The Global Accommodation Sector Is a $1 Trillion Industry'; it does NOT contain the $1.2T (2024), $1.3T (2026) or Americas 37% figures that a web tool had reported. Those figures were removed from the Supplement and Additional Sources; the market-size paragraph now quotes the heading only. Detailed figures remain behind Skift's paywall (disclosed limitation).
   date_updated: '2026-12-14'
 - claim: 'Supplement: HOTREC sample composition (1,882 individual hotel responses, 831 chain properties)'
   document: Technical Supplement
@@ -401,9 +401,10 @@ items:
 - claim: S-15 NIST SP 800-145 and S-16 NIST API glossary definitions (paraphrased in the Supplement)
   document: Technical Supplement
   source_needed: Saved copies in sources/reports/
-  status: flagged
+  status: verified
   date_added: '2026-12-14'
-  resolution: Read online through a page-text tool, not saved. Paraphrased, not quoted. Save copies to close.
+  resolution: 'Author saved both (sources/reports/NIST_SP_800-145.pdf, NIST_API_Glossary.pdf). Extracted text checked: the SP 800-145 abstract and the glossary definition support the Supplement paraphrases.'
+  date_updated: '2026-12-14'
 - claim: 'Additional Sources: HOTREC release URL'
   document: Additional Sources
   source_needed: hotrec.eu
@@ -428,9 +429,15 @@ items:
   status: removed
   date_added: '2026-12-14'
   resolution: Raised by the second fresh agent. All corrected 2026-12-14; checked by the review session's scripts only, not by a further independent agent.
-- claim: 'Independent pass findings (13), including Supplement ''direct bookings held at 51.3 percent'' when HOTREC says the share fell 6 points'
+- claim: Independent pass findings (13), including Supplement 'direct bookings held at 51.3 percent' when HOTREC says the share fell 6 points
   document: Main Case, Additional Sources, Technical Supplement
   source_needed: See reviews/Independent_Verification_2026-12-14.md
   status: removed
   date_added: '2026-12-14'
   resolution: All 13 corrected; 12 confirmed fixed by the second fresh agent and the 13th completed afterwards.
+- claim: Shortening to whole-document word targets (Main Case 2,850-2,950; Additional Sources 4,800-4,900; Supplement 1,400-1,475); footnotes converted to inline (S-xx) citations so each source is listed once in PDFs
+  document: All three
+  source_needed: None (editorial)
+  status: verified
+  date_added: '2026-12-14'
+  resolution: 'Counts measured on rendered visible text (pandoc plain): 2,942 / 4,888 / 1,451. No new factual claims added; see reviews/Final_Shortening_Check_2026-12-14.md for the fresh-agent check.'
