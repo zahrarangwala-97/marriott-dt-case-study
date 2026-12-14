@@ -314,13 +314,13 @@ items:
   source_needed: 'None in sources/: AI general knowledge'
   status: unverified
   date_added: '2026-12-14'
-  resolution: Labelled 'General explanation' in the text. Needs a textbook or industry reference (e.g., an HTNG or hospitality IS text) before publication, or author acceptance as background.
+  resolution: Labelled 'General explanation' in the text. Needs a textbook or industry reference before publication, or author acceptance as background. Candidate references identified in the final review (2026-12-14), not yet saved or read in full by the author. NIST SP 800-145, The NIST Definition of Cloud Computing (https://csrc.nist.gov/pubs/sp/800/145/final) for cloud; NIST CSRC glossary entry for application programming interface (https://csrc.nist.gov/glossary/term/application_programming_interface) for APIs; Kasavana, Managing Technology in the Hospitality Industry (American Hotel & Lodging Educational Institute) for PMS, CRS, loyalty and system interfaces.
 - claim: 'Supplement: glossary definitions (12 terms)'
   document: Technical Supplement
   source_needed: 'None for most terms: AI general knowledge'
   status: unverified
   date_added: '2026-12-14'
-  resolution: RevPAR, ADR and occupancy definitions match the FY2025 10-K wording in substance (S-06). The other nine are general definitions.
+  resolution: RevPAR, ADR and incentive management fee are now footnoted to the FY2025 10-K (S-06), which defines them (final review, 2026-12-14). The other nine are general definitions; the references listed under the 'General explanation' item cover cloud, API, PMS and CRS.
 - claim: 'Supplement: every quotation (19 spans) matches its source'
   document: Technical Supplement
   source_needed: S-01, S-02, S-06, S-08, S-10, S-11, S-12, S-13
@@ -338,6 +338,7 @@ items:
   source_needed: Industry market-size source (not in sources/)
   status: flagged
   date_added: '2026-12-14'
+  resolution: 'Final review (2026-12-14): the assignment PDF is not in the repository, so whether a global market-size figure is explicitly required could not be confirmed. If it is, IBISWorld Global Hotels & Resorts (industry report 1460, market size page https://www.ibisworld.com/global/market-size/global-hotels-resorts/1460/) is the suggested single source, usually available through a university library. Save the page and cite its revenue figure and year; it is a commercial estimate, so label it as such.'
   resolution: Not included. The author asked for market size 'where available'; no saved source provides it. Acknowledged as a gap in the text.
 - claim: 'Supplement: HOTREC sample composition (1,882 individual hotel responses, 831 chain properties)'
   document: Technical Supplement
@@ -345,3 +346,21 @@ items:
   status: verified
   date_added: '2026-12-14'
   resolution: From HOTREC's Background paragraph; supports the 'Europe only, mostly individual hotels' limitation.
+- claim: 'Final review: Main Case opening heading ''A Third of the Way There'' implied a conversion percentage the text says it will not compute'
+  document: Main Case
+  source_needed: 'S-06, S-13: 3,000 hotels (Nov 1, 2026) and 9,805 properties (Dec 31, 2025) differ in date and scope'
+  status: removed
+  date_added: '2026-12-14'
+  resolution: Heading changed to 'The Harder Hotels Ahead' (final review, separate AI session).
+- claim: 'Final review: Main Case said Marriott ''had reached full scale in converting its simpler hotels'''
+  document: Main Case
+  source_needed: S-13 p.14
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 'Transcript says ''achieved scale for our deployment wave size'' and ''largely finished deployment in a lot of our U.S. select service hotels''. Reworded to match; added that full-service cutovers had started.'
+- claim: 'Final review: Additional Sources D15 described $52,500-79,000 as the current PMS implementation cost'
+  document: Additional Sources
+  source_needed: S-12 Item 11
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 'FDD says the range is for preopening technology planning and installation services for the required property management, reservation and yield management systems, excluding hardware, software and third-party costs. Row corrected.'
