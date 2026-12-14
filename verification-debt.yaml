@@ -247,3 +247,63 @@ items:
   status: verified
   date_added: '2026-12-14'
   resolution: Original article prints 'gong'. Additional Sources renders it as [going] with a note (bracket convention).
+- claim: 'Main Case: every quotation (65 quoted spans) matches its source file'
+  document: Main Case
+  source_needed: Saved sources S-01 to S-13
+  status: verified
+  date_added: '2026-12-14'
+  resolution: 'Script trace of all 65 quoted spans: 64 matched a saved source file. The 65th is the Q3 transcript''s own ''edited for clarity and misstatements'' notice, which the script strips as a page footer; confirmed separately by grep. Speaker attribution checked by hand for the S-13 quotes. Same session drafted and checked, so this is a self-check, not an independent one.'
+- claim: 'Main Case: ''roughly three in ten'' of the 9,805 properties have converted'
+  document: Main Case
+  source_needed: 'Calculation: 3,000 / 9,805 (S-13, S-06)'
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Derived figure, 30.6%. The denominator is year-end 2025; the system has grown since, so the true share is slightly lower. Labelled as a comparison to the year-end 2025 count.
+- claim: 'Main Case: ''roughly two-thirds'' of associates Marriott manages are employed by owners'
+  document: Main Case
+  source_needed: 'Calculation: 266,000 / 414,000 (S-06)'
+  status: verified
+  date_added: '2026-12-14'
+  resolution: 64%, year-end 2025.
+- claim: 'Main Case: 2026 transformation spending of roughly $312.5M to $405M'
+  document: Main Case
+  source_needed: Calculation from S-13 guidance
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: 25-30% x $1.25-1.35B. Guidance, not actual spend; stated as such in the case.
+- claim: 'Main Case: Pinto''s role was ''created in early 2023'''
+  document: Main Case
+  source_needed: S-01 ('14 months into a newly created role' on May 21, 2024)
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Inferred from S-01. Marriott's Feb 24, 2023 release (seen online during setup, not saved in sources/) is consistent.
+- claim: 'Main Case: BTN described the program as costing ''roughly $1 billion'' over three years'
+  document: Main Case
+  source_needed: S-02
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Quoted as the publication's characterization, explicitly not a Marriott disclosure. Author may prefer to drop it.
+- claim: 'Main Case: ''Deployment began in 2026'''
+  document: Main Case
+  source_needed: S-02 ('We moved into deployment phase this year')
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Edited interview. No source says whether any hotel converted in 2025, inside the FDD window.
+- claim: 'Main Case: passages marked Analysis (owner, associate, guest, investor incentives)'
+  document: Main Case
+  source_needed: 'None: author''s analytical interpretation'
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Labelled in the text as inferences, not documented views. No owner, associate, or guest voice exists in the sources.
+- claim: 'Main Case: three strategic alternatives'
+  document: Main Case
+  source_needed: 'None: analytical framing for students'
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Labelled in the text as not drawn from Marriott's internal deliberations.
+- claim: 'Main Case: Hilton is the competitor ''Marriott''s 10-K names first'''
+  document: Main Case
+  source_needed: S-06 competitor list
+  status: verified
+  date_added: '2026-12-14'
+  resolution: 10-K lists 'Hilton, IHG Hotels & Resorts, Hyatt...'.

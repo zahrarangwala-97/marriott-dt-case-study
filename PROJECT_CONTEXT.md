@@ -20,11 +20,11 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 - [x] VS Code + GitHub Copilot — Agent Mode via `.github/copilot-instructions.md`
 - [x] Chat Tools — Starter prompt via `STARTER_PROMPT.md`
 
-**Documents** (template placeholders):
-- [ ] Additional Sources - placeholder
-- [ ] Main Case - placeholder
-- [ ] Supplement - placeholder
-- [ ] Teaching Note - placeholder
+**Documents** (Marriott case, required: Additional Sources, Main Case, Supplement):
+- [x] Additional Sources - drafted 2026-12-14, merged (PR 4)
+- [x] Main Case - drafted 2026-12-14, in review
+- [ ] Supplement - not started
+- [ ] Teaching Note - not required for this course
 
 ## Source Quality
 
