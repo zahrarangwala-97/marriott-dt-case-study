@@ -20,8 +20,10 @@ items:
 - claim: 2026 investment guidance 'rose to $1.25-1.35B' on the Q3 2026 call
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Q3 2026 transcript says 'still expected' and 'has not changed'. Find the Q1 or Q2 2026 call where guidance actually rose
-  status: flagged
+  status: removed
   date_added: '2026-12-14'
+  resolution: 'CORRECTED: Official Q3 2026 transcript (read online) says investment spending ''is still expected to be $1.25 to $1.35 billion''. The rise from $1.0-1.1B happened at an earlier call. Write ''by November 2026, guidance stood at…''.'
+  date_updated: '2026-12-14'
 - claim: Marriott had 'more than 8,500 properties' (HTN)
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Q4 2025 earnings release reports 9,805 properties at year-end 2025
@@ -87,8 +89,10 @@ items:
 - claim: Owner transition costs ~$5,020-$12,205 per hotel plus per-room fees; $7,000-$20,000 missed-milestone fees; cloud migration cost 'not yet known'
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: 2026 Series by Marriott FDD (2026-03-31)
-  status: unverified
+  status: flagged
   date_added: '2026-12-14'
+  resolution: NOT VERIFIED. Saved FDD (S-12) is the 2024 StudioRes FDD, not the 2026 Series by Marriott FDD. It gives no new-system cost and contradicts itself ('will not exceed' vs 'not yet known… may meet or exceed'). Do not use the Perplexity figures.
+  date_updated: '2026-12-14'
 - claim: 'FTC: 3 breaches 2014-2020, >344M customers, 5.25M unencrypted passport numbers; 20-year order'
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: FTC press release and decision/order (2024-10-09)
@@ -111,11 +115,15 @@ items:
   source_needed: Hilton filings or releases; currently marketing blogs
   status: flagged
   date_added: '2026-12-14'
+  resolution: 'Still unverified (marketing blogs). Use Hilton 10-K figures (S-09) instead: 243M Honors members, 9,158 properties.'
+  date_updated: '2026-12-14'
 - claim: OTA commissions are 15-30%
   document: Pre-draft (Perplexity research, AI-1 to AI-6)
   source_needed: Independent industry source; currently a marketing blog
   status: flagged
   date_added: '2026-12-14'
+  resolution: Still unverified. Not in HOTREC release (S-10). Omit.
+  date_updated: '2026-12-14'
 - claim: Capex $332M (2022), $452M (2023), $750M (2024); 2026 capital and other investments ~$1.0-1.1B; 'overwhelming portion' reimbursed
   document: Pre-draft
   source_needed: 10-Ks FY2023-FY2025
@@ -125,15 +133,79 @@ items:
 - claim: Bonvoy members ~271M (YE2025) and ~309M (Q3 2026)
   document: Pre-draft
   source_needed: Q4 2025 earnings release; Q3 2026 call transcript (not in repo; 10-K does not state member count)
-  status: unverified
+  status: flagged
   date_added: '2026-12-14'
+  resolution: '271M: 2025 Annual Report letter (''nearly 271 million''), read online, not saved. 309M: official Q3 2026 transcript, read online, not saved. Save the transcript.'
+  date_updated: '2026-12-14'
 - claim: More than 3,000 hotels migrated (Nov 2026); 'Full waves will continue throughout 2027'
   document: Pre-draft
   source_needed: Q3 2026 earnings call transcript (checked online 2026-12-14 but not saved)
-  status: unverified
+  status: flagged
   date_added: '2026-12-14'
+  resolution: Confirmed in the official Q3 2026 transcript (read online). Not saved in repo; the files named Q3/Q4 are an IR index page. Transcript is 'not a verbatim transcript' (EDITED).
+  date_updated: '2026-12-14'
 - claim: 'Pinto: change management, ''a lot of resistance to change'''
   document: Pre-draft
   source_needed: S-03 (Skift + Publicis Sapient). Sponsored and EDITED; Q&A layout ambiguous. Confirm which question this answers before using
   status: flagged
   date_added: '2026-12-14'
+- claim: Capex ($452M/$750M/$604M) represents transformation spending
+  document: Pre-draft
+  source_needed: Distinguish company-wide capex from transformation-specific cost
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 'CORRECTED: ''Capital and technology expenditures'' is a company-wide line. The 10-K names the transformation as a driver of the 2023 increase but discloses no transformation-specific total.'
+- claim: Q3 2026 earnings call transcript is verbatim
+  document: Pre-draft
+  source_needed: Marriott's official transcript
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: 'CORRECTED: Marriott labels it ''not a verbatim transcript''. Treat as EDITED: indirect speech, or quote with a note.'
+- claim: HOTREC study published 2026-09-18
+  document: Pre-draft
+  source_needed: HOTREC release (S-10)
+  status: removed
+  date_added: '2026-12-14'
+  resolution: 'CORRECTED: HOTREC release dated 2026-09-15 (S-10). 18 Sep was the hotel.report coverage date.'
+- claim: 'HOTREC: 51.3% direct, 29.9% OTA, Booking + Expedia 85.4% of OTA bookings (Europe, 2025)'
+  document: Pre-draft
+  source_needed: HOTREC release (S-10)
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-10. INTERESTED source (lobbies for OTA regulation); Europe only.
+- claim: 'Hilton: 9,158 properties, 243M Honors members, 8,239 franchised/licensed properties (YE2025)'
+  document: Pre-draft
+  source_needed: Hilton FY2025 10-K (S-09)
+  status: verified
+  date_added: '2026-12-14'
+  resolution: Verified against Hilton-hosted copy online (local PDF text layer unreadable).
+- claim: 2026 technology share of investment = 25-30% of $1.25-1.35B (~$312.5-405M)
+  document: Pre-draft
+  source_needed: Official Q3 2026 transcript
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: Read online, not saved. Guidance, not actual; 'technology' not defined as the transformation alone.
+- claim: Franchisees must implement new PMS/reservation systems 'at your expense'; transition mid-late 2025 to year-end 2027
+  document: Pre-draft
+  source_needed: Marriott FDD (S-12)
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-12 (StudioRes FDD, 2024-03-31). One brand only.
+- claim: Owner disagreements over systems initiatives and costs increase when hotel returns are weaker
+  document: Pre-draft
+  source_needed: Marriott FY2025 10-K risk factor (S-06)
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-06. Company's own disclosure; not a franchisee voice.
+- claim: Frontline hospitality workers have limited time to train; only 25% rate leaders as highly capable at change
+  document: Pre-draft
+  source_needed: Deloitte (S-11)
+  status: verified
+  date_added: '2026-12-14'
+  resolution: S-11. Industry-wide, not Marriott-specific; INTERESTED (consultancy).
+- claim: Vendors for Marriott's new systems (Amadeus, Agilisys/Agilysys, Oracle, OPERA Cloud)
+  document: Pre-draft
+  source_needed: Marriott or vendor primary release
+  status: flagged
+  date_added: '2026-12-14'
+  resolution: 'Author instruction: do not name vendors unless documented. Only source is a PhocusWire reporter sentence (S-01). Omit or attribute with caveat.'
