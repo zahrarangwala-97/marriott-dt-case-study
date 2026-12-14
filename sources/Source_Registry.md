@@ -12,17 +12,19 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 0 | Full-text source in `sources/` folder |
+| T1 — Primary | 8 | Full-text source in `sources/` folder (3 SEC filings, 3 PhocusWire articles, 1 FTC release, 1 Skift report) |
 | T2 — Partial | 0 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 30 | Cited but not in repo; unverified (originals to download, listed below) |
-| AI-generated research | 6 | Perplexity outputs in `sources/ai-research/` (one combined file plus five per-question files). **Not evidence**: a finding aid only |
-| **Total in repo** | **6** | All AI-generated. No original source is in the repo yet. |
+| T3 — Referenced | 24 | Cited but not in repo; unverified (originals to download, listed below) |
+| AI-generated research | 6 (+5 duplicate copies) | Perplexity outputs in `sources/ai-research/`. Five duplicate copies (`01_` to `05_`) were also saved in the original-source folders; see warning below. **Not evidence**: a finding aid only |
+| **Total in repo** | **19 files** | 8 originals, 6 AI-generated, 5 duplicates of AI-generated files |
 
-> **Assessment:** see `sources/Source_Assessment_2026-12-14.md`: overall RED (0 citable originals in repo).
+> **Assessment:** see `sources/Source_Assessment_2026-12-14.md` (second run, 5:15 PM ET): overall YELLOW.
+>
+> ⚠ **Perplexity files in original-source folders.** `financial/03_Financial_Analysis.pdf`, `news/05_Risks_and_Challenges.pdf`, `reports/01_Marriott_Transformation.pdf`, `reports/04_Industry_Competition.pdf` and `transcripts/02_Executive_Perspectives.pdf` are **Perplexity outputs**. Their text is identical to AI-4, AI-6, AI-2, AI-5 and AI-3. They are not originals and must not be cited. Recommend deleting them, since the copies in `ai-research/` are already registered.
 >
 > **Spot-checked online on 2026-12-14 (not yet saved, so still T3):** T3-03 Q3 2026 transcript (3,000+ hotels, "full waves… throughout 2027", guidance "still expected" at $1.25–1.35B, about 309M members); T3-05 PhocusWire 2024 (author Linda Fox; mainframe quote present; the original spells the vendor "Agilisys"); T3-09 appointment release; T3-19 IR release.
 >
-> **Status as of 2026-12-14:** The only files in `sources/` are AI-generated Perplexity research outputs. Every fact in it is unverified until its original source is saved here and checked. Nothing may be quoted or cited in the case from the summary itself.
+> **Status as of 2026-12-14, 5:15 PM ET:** 8 original sources are now in the repo (S-01 to S-08). The Perplexity outputs (AI-1 to AI-6) remain finding aids only: nothing may be quoted or cited from them. Any fact they contain is unverified until its original is saved here and checked.
 
 ### Tier Definitions
 
@@ -60,6 +62,9 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
+| S-01 | PhocusWire, "Marriott's revenue and tech chief on travel retail ambition," by Linda Fox | T1 · **EXTRACTED** (browser PDF; ligature errors such as "con\`gured" and "inRexible" must be corrected when quoting) · no editing note | 2024-05-21 | Drew Pinto (interviewed) | INDEPENDENT (trade press) | `sources/transcripts/Drew_Pinto_2024.pdf` | Mainframe loyalty system "many years old… not cloud-based… very inflexible"; "one of the biggest technology transformations ever done in our industry"; board "very involved, supportive"; "We decided to go pretty ambitious here"; GenAI "really hard to execute," cost, "security and privacy piece"; vendors spelled "Amadeus, Agilisys and Oracle" (article text, not a quote from Pinto) |
+| S-02 | PhocusWire republication of Business Travel News Q&A, "Amid $1B tech revamp, Marriott readies next steps in distribution," byline "BTN" | T1 for access · **EDITED**: "This interview has been edited for clarity and brevity." **Cannot support verbatim quotation**; use indirect speech or quote with an explicit note | 2026-07-07 (BTN original 2026-07-01 not saved) | Drew Pinto | INDEPENDENT (trade press) | `sources/transcripts/Drew_Pinto_2026.pdf` | Deployment: 1,700 hotels in U.S. and Canada; goal of all hotels globally "over the next year to 18 months"; PMS "42 years old, so there's some training to do"; attribute-based selling; AI commercial models must be sustainable for "our hotels and our owners"; human-in-the-loop as "the No. 1 governor"; "human-centered, tech-enabled"; front-desk capacity |
+| S-03 | Skift + Publicis Sapient, "Skift Data and AI Summit 2024: 10 Takeaways for the Next Wave of Travel Innovation" (Executive Focus Report) | T1 for access · **EDITED** (condensed summit Q&A in a sponsored report; question/answer layout is ambiguous in places) | Summit June 2024; report c. Feb 2025 (check) | Drew Pinto with Sean O'Neill (Skift); also Nitin Sood (Marriott) | **INTERESTED**: sponsored by Publicis Sapient, a digital consultancy that sells transformation services | `sources/reports/Skift_Data_AI_Summit_2024.pdf` | "Biggest tech transformation in the company's history"; data flowing between "central reservations, property management systems, hotel operations, and revenue management"; **"The other challenge is change management… there's a lot of resistance to change"** |
 
 ---
 
@@ -67,6 +72,9 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
+| S-04 | Marriott International Form 10-K, FY2023 | T1 · EXTRACTED (Safari "Save as PDF" of the SEC page) · VERBATIM filing | FY ending 2023-12-31 | SEC filing | COMPANY | `sources/financial/Marriott_2023_10K.pdf` | Capex $452M (2023) vs $332M (2022), increase "primarily due to higher spending on our worldwide technology systems transformation, the overwhelming portion of which is expected to be" reimbursed |
+| S-05 | Marriott International Form 10-K, FY2024 | T1 · EXTRACTED · VERBATIM filing | FY ending 2024-12-31 | SEC filing | COMPANY | `sources/financial/Marriott_2024_10K.pdf` | "This multi-year transformation of our reservations, property management, and loyalty systems…"; capex $750M, up $298M, including ~$200M Sheraton Grand Chicago and "higher than typical" transformation spending |
+| S-06 | Marriott International Form 10-K, FY2025 | T1 · EXTRACTED · VERBATIM filing | FY ending 2025-12-31 | SEC filing | COMPANY | `sources/financial/Marriott_2025_10K.pdf` | 9,805 properties / 1,779,936 rooms; 7,644 franchised, licensed and other properties; 2,017 company-operated; capex $604M; 2026 capital and other investments guided at ~$1.0–1.1B; reimbursement expectation; **risk factor: deployment "could involve delays, system interruptions, compromises of data security, or other operational impacts"**; 68% global / 75% U.S. room nights booked by Loyalty Program members |
 
 ---
 
@@ -74,6 +82,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
+| S-07 | "Marriott CEO on shifting loyalty from transactional to emotional" (`sources/news/Marriott_CEO_Bonvoy.pdf`) | T1 · EXTRACTED | 2024-09-19 | PhocusWire (reporting Capuano at Skift Global Forum) | Morgan Hines | INDEPENDENT (trade press) | Capuano on moving Bonvoy from "transactional" to an emotional relationship; partnerships; repeats Pinto's mainframe quote from S-01 |
 
 ---
 
@@ -81,6 +90,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
+| S-08 | FTC, "FTC Finalizes Order with Marriott and Starwood Requiring Them to Implement a Robust Data Security Program…" | T1 · EXTRACTED · VERBATIM release | 2024-12-20 | Federal Trade Commission | INDEPENDENT (federal regulator) | `sources/reports/FTC_Marriott_2024.pdf` | Final order: three breaches, "more than 344 million customers"; comprehensive information security program; data retention limits; deletion link for U.S. customers; restore stolen loyalty points. *Does not itself state the 20-year term, the 5.25M passport figure or the $52M state settlement. Those need the October 2024 release, the order text or the AG settlement.* |
+| (see S-03) | Skift + Publicis Sapient summit report | | | | | | Listed under interviews |
 
 ---
 
@@ -106,13 +117,13 @@ These are the originals AI-1 to AI-6 rely on, ranked by how much of the case dep
 
 | # | Source | AI-1 ref | Date | Independence | Save to | Supports | URL |
 |---|--------|----------|------|--------------|---------|----------|-----|
-| T3-01 | Marriott FY2025 Form 10-K | [2] [36] | filed 2026-02-10 | COMPANY (SEC filing) | `sources/financial/` | Transformation description, capex, 2026 guidance, reimbursement expectation, franchise counts, fees, revenue | <https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm> |
-| T3-02 | Marriott FY2024 Form 10-K | [1] | filed 2025-02-11 | COMPANY (SEC filing) | `sources/financial/` | 2023–2024 capex and the "higher than typical" transformation spend | <https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-20241231.htm> |
+| T3-01 | ✅ **Downloaded** → S-06. Marriott FY2025 Form 10-K | [2] [36] | filed 2026-02-10 | COMPANY (SEC filing) | `sources/financial/` | Transformation description, capex, 2026 guidance, reimbursement expectation, franchise counts, fees, revenue | <https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm> |
+| T3-02 | ✅ **Downloaded** → S-05. Marriott FY2024 Form 10-K | [1] | filed 2025-02-11 | COMPANY (SEC filing) | `sources/financial/` | 2023–2024 capex and the "higher than typical" transformation spend | <https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-20241231.htm> |
 | T3-03 | Q3 2026 earnings call transcript | [10] [13] | 2026-11-02 | INTERESTED (third-party transcript publisher: Motley Fool / Benzinga) of a COMPANY event | `sources/transcripts/` | 3,000+ hotels migrated, "full waves… throughout 2027", raised 2026 investment guidance, Bonvoy ~309M | <https://www.fool.com/earnings/call-transcripts/2026/11/02/marriott-mar-q3-2026-earnings-call-transcript/> |
 | T3-04 | Q4 2025 earnings call transcript | [7] | 2026-02-10 | INTERESTED (third-party transcript: stockanalysis.com) of a COMPANY event | `sources/transcripts/` | "Moved from development into deployment"; >1/3 of 2026 spend to tech; Capuano on replatforming three systems | <https://stockanalysis.com/stocks/mar/transcripts/395118-q4-2025/> |
-| T3-05 | PhocusWire interview with Drew Pinto | [4] [27] | 2024-05-21 | INDEPENDENT trade press (confirm author) | `sources/news/` | Pinto quotes: mainframe loyalty system, "one of the biggest technology transformations", vendors Amadeus/Agilisys/Oracle | <https://www.phocuswire.com/marriott-technology-transformation-ai-developments> |
+| T3-05 | ✅ **Downloaded** → S-01. PhocusWire interview with Drew Pinto | [4] [27] | 2024-05-21 | INDEPENDENT trade press (confirm author) | `sources/news/` | Pinto quotes: mainframe loyalty system, "one of the biggest technology transformations", vendors Amadeus/Agilisys/Oracle | <https://www.phocuswire.com/marriott-technology-transformation-ai-developments> |
 | T3-06 | Business Travel News Q&A with Drew Pinto (Julie Sickel) | [30] | 2026-07-01 | INDEPENDENT trade press | `sources/news/` | "Up to 1,700 hotels in the U.S. and Canada"; distribution, Business Access | <https://www.businesstravelnews.com/Interviews/Amid-1B-Tech-Revamp-Marriott-Readies-Next-Steps-in-Distribution> |
-| T3-07 | PhocusWire republication of the BTN Q&A | [31] | 2026-07-07 | INDEPENDENT trade press | `sources/news/` | "Deploy to all hotels globally over the next year to 18 months" (check: may be edited relative to BTN) | <https://www.phocuswire.com/interviews/technology/amid-tech-revamp-marriott-readies-next-steps-distribution> |
+| T3-07 | ✅ **Downloaded** → S-02 (EDITED). PhocusWire republication of the BTN Q&A | [31] | 2026-07-07 | INDEPENDENT trade press | `sources/news/` | "Deploy to all hotels globally over the next year to 18 months" (check: may be edited relative to BTN) | <https://www.phocuswire.com/interviews/technology/amid-tech-revamp-marriott-readies-next-steps-distribution> |
 | T3-08 | Marriott Q4 2025 earnings release (PDF) | [39] [47] | 2026-02 | COMPANY | `sources/financial/` | Bonvoy ~271M; 9,805 properties; 1,779,936 rooms; pipeline | <https://marriott.gcs-web.com/node/36796/pdf> |
 | T3-09 | Marriott press release: organizational structure and executive appointments | (found separately on 2026-12-14) | 2023-02-24 | COMPANY | `sources/news/` | Pinto appointment, title, scope ("sales, revenue management, distribution channels, digital, and information technology") | <https://marriott.gcs-web.com/node/33356> |
 
@@ -146,7 +157,7 @@ These are the originals AI-1 to AI-6 rely on, ranked by how much of the case dep
 | # | Source | AI-6 ref | Date | Independence | Save to | Supports | URL |
 |---|--------|----------|------|--------------|---------|----------|-----|
 | T3-25 | 2026 Series by Marriott Franchise Disclosure Document | [7] | 2026-03-31 | COMPANY (regulatory filing) | `sources/financial/` | Owner costs to transition to the new systems; cloud migration cost "not yet known"; missed-milestone fees. **Key evidence for the franchisee side of the dilemma.** Check that the figures quoted in AI-6 are in this document | <https://www.hotel-development.marriott.com/ResourceFiles/2026-fdd-document/2026-series-by-marriott-fdd-3-31-2026.pdf> |
-| T3-26 | FTC press release: action against Marriott and Starwood over data breaches | [1] | 2024-10-09 | INDEPENDENT (federal regulator) | `sources/reports/` | Three breaches 2014–2020, >344M customers, 5.25M unencrypted passport numbers, 20-year order | <https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches> |
+| T3-26 | FTC press release: action against Marriott and Starwood over data breaches (Oct 2024 announcement; the Dec 2024 *final order* release is saved as S-08) | [1] | 2024-10-09 | INDEPENDENT (federal regulator) | `sources/reports/` | Three breaches 2014–2020, >344M customers, 5.25M unencrypted passport numbers, 20-year order | <https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches> |
 | T3-27 | FTC decision and order (the order text itself; find on ftc.gov) | [2] [3] (secondary coverage) | 2024 | INDEPENDENT (federal regulator) | `sources/reports/` | Security program, biennial assessments, deletion rights, loyalty-point restoration | (find on ftc.gov; AI-6 cites TechTarget and National Law Review) |
 | T3-28 | Multistate attorneys general settlement (49 states + D.C.), $52M | [4] [6] | 2024-10-09 | INDEPENDENT (state regulators) | `sources/reports/` | Integration-of-Starwood language; employee security training; MFA for Bonvoy; acquisition risk assessment. AI-6 cites a Louisiana AG page and ColoradoBiz. **Get the settlement text itself** | <https://aglizmurrill.com/Article/191> |
 | T3-29 | Marriott statement on resolving the AG and FTC investigations | [5] | 2024-10-09 | COMPANY | `sources/news/` | Marriott's own framing; no admission of liability | <https://news.marriott.com/news/2024/10/09/marriott-international-resolves-state-attorneys-general-and-federal-trade-commission-investigations> |
@@ -176,4 +187,4 @@ These are low-rigor or aggregator sources. Use them only to find an original, ne
 
 ---
 
-*Updated by `/add-sources`. Last updated: 2026-12-14 (AI-1 to AI-6 registered; 30 originals listed for download).*
+*Updated by `/add-sources`. Last updated: 2026-12-14, 5:15 PM ET (8 originals registered as S-01 to S-08; 4 download-list items fulfilled; 5 Perplexity duplicates flagged).*
