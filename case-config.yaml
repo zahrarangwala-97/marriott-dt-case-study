@@ -51,13 +51,17 @@ case:
 # -----------------------------------------------------------------------------
 course:
   # Course identifier
-  name: "Course Name"                    # e.g., "ITEC-617"
+  name: "ITEC-617 Information and Technology"
 
   # School or program name
-  institution: "Institution"             # e.g., "Kogod School of Business"
+  institution: "American University, Kogod School of Business"
 
   # When the case will be taught
-  semester: "Semester Year"              # e.g., "Spring 2026"
+  semester: "Fall 2026"
+
+  # Student author and submission date
+  student: "Zahra Rangwala"
+  submission_date: "2026-12-14"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS
