@@ -16,7 +16,7 @@ This file is the evidence base for the Main Case and the Technical Supplement. I
 
 **Quotation conventions.**
 
-- **Verbatim sources:** SEC filings, the franchise disclosure document, the FTC release, HOTREC, Deloitte, and the PhocusWire 2024 article.
+- **Verbatim sources:** SEC filings, the franchise disclosure document, the FTC release, HOTREC, Deloitte, and the two PhocusWire 2024 articles (S-01, S-07).
 - **Edited sources:** three are marked *[edited]* wherever quoted, so treat their wording as an editor's arrangement of the speaker's words.
   - S-02 says it "has been edited for clarity and brevity."
   - S-03 is a condensed Q&A in a sponsored report.
@@ -57,7 +57,7 @@ Remarks by CEO Anthony Capuano and CFO Jen Mason, with analyst Q&A. Used for:
 - Bonvoy membership;
 - the owner-relations discussion.
 
-*Reliability: Medium-High. Official company record, but self-described as edited and not verbatim; forward-looking statements are guidance.*
+*Reliability: Medium. Official company record, but self-described as edited and not verbatim; forward-looking statements are guidance.*
 
 **S-12. MIF, L.L.C. (Marriott), Franchise Disclosure Document, StudioRes™ brand.** Issuance date March 31, 2024. <https://www.hotel-development.marriott.com/resourcefiles/fdd-document/2024-srx-fdd-3-31-2024.pdf>
 A regulatory disclosure to prospective franchisees. Used for the contractual terms of the systems transition: timing, who pays, and Marriott's right to recover capital. *Reliability: High as to its contents. **Scope limit:** historical (2024), and covers one new midscale extended-stay brand only. It is not evidence of terms for other brands or of what any owner actually paid. It also contradicts itself on new-system costs (see Part 5).*
@@ -68,7 +68,7 @@ A regulatory disclosure to prospective franchisees. Used for the contractual ter
 An article built on an interview with Drew Pinto, EVP and Chief Revenue & Technology Officer. It contains his most detailed unedited statements on the scale of the program, the legacy loyalty mainframe, governance, and the decision to "go pretty ambitious." *Reliability: Medium-High. Independent trade press with no editing note. Vendor names in it appear in the reporter's narration, not in Pinto's quotations.*
 
 **S-02. Business Travel News, "Amid $1B tech revamp, Marriott readies next steps in distribution," republished by *PhocusWire*.** July 7, 2026 (BTN original dated July 1, 2026, not saved). <https://www.phocuswire.com/interviews/technology/amid-tech-revamp-marriott-readies-next-steps-distribution>
-A Q&A with Pinto covering deployment status (1,700 hotels), the global target, the age of the old property management system, training, AI governance, and the "human-centered, tech-enabled" philosophy. *Reliability: Medium. Independent press but **edited**. The "$1B" in the headline is the publication's, not a disclosed figure.*
+A Q&A with Pinto covering deployment status (1,700 hotels), the global target, the age of the old property management system, training, AI governance, and the "human-centered, tech-enabled" philosophy. *Reliability: Medium. Independent press but **edited**. The "$1B" in the headline and in BTN's introduction is the publication's characterization, not a Marriott disclosure.*
 
 **S-03. Skift and Publicis Sapient, "Skift Data and AI Summit 2024: 10 Takeaways for the Next Wave of Travel Innovation."** Summit held June 2024; report published around February 2025. <https://static1.squarespace.com/static/6720835143319730ad304f42/t/67bcbeaab52026235b8905d6/1740422845247/Publicis%2BReport%2BSkift%2BData%2BAI%2BOlewitz.pdf>
 A condensed Q&A between Pinto and Skift's Sean O'Neill. Used only for Pinto's remark on change management. *Reliability: Medium. **Sponsored** by Publicis Sapient, a consultancy that sells transformation services. Edited, and the question-to-answer layout is ambiguous in places.*
@@ -87,7 +87,7 @@ Used for the data-security obligations that any new loyalty and reservation plat
 Competitor benchmark for scale, loyalty, franchise mix, and technology. *Reliability: High (company filing). **Processing note:** the saved PDF's text layer is scrambled by its font encoding, so the figures used here were read from the saved copy by optical character recognition on December 14, 2026 (printed pages 3, 7, 9, 19, 20 and 23).*
 
 **S-10. HOTREC, "Booking Holdings and Expedia Group account for 85% of Europe's OTA market, HOTREC study finds."** September 15, 2026. Press release on the *European Hotel Distribution Study 2026*, by HOTREC with Prof. Roland Schegg (HES-SO Valais-Wallis). <https://www.hotrec.eu/en/booking-holdings-and-expedia-group-account-for-85-of-europe-s-ota-market-hotrec-study-fi.html>
-Independent survey data on direct versus OTA booking shares. *Reliability: Medium. Survey of 2,713 hotels, but HOTREC is a trade association campaigning for EU regulation of online platforms. **Europe only**, and largely independent hotels.*
+Survey data on direct versus OTA booking shares. *Reliability: Medium. Survey of 2,713 hotels, but HOTREC is a trade association campaigning for EU regulation of online platforms. **Europe only**, and largely independent hotels.*
 
 **S-11. Deloitte, "Frontline Human Capital Trends in Hospitality."** 2025. <https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/industries/consumer/2025/frontline-human-capital-trends-in-hospitality.pdf>
 Workforce context on technology adoption by frontline hotel staff, drawing on Deloitte's 2025 Global Human Capital Trends survey. *Reliability: Medium. A consultancy publication. **Industry-wide**, with nothing specific to Marriott.*
@@ -288,7 +288,7 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 | D7 | 2026 capital expenditures and other investments, guidance | about $1.0–1.1B | Guidance, Feb. 2026 | S-06 | Company-wide; includes loans and contract acquisition costs |
 | D8 | 2026 investment spending, guidance | $1.25–1.35B | Guidance, Nov. 2, 2026 | S-13 | Company-wide. "Still expected," so the increase from D7 happened at an earlier call not in the repository |
 | D9 | Share of D8 for the digital technology transformation | 25–30% | 2026 guidance | S-13 | The only transformation-specific figure. Equals about $312.5–405M (calculated: 25–30% × $1.25–1.35B). **Guidance, not actual spend.** Expected to "come down a bit" in 2027 |
-| D10 | Total program cost | **Not disclosed** | n/a | n/a | The "$1B" in S-02's headline is not a Marriott disclosure |
+| D10 | Total program cost | **Not disclosed** | n/a | n/a | The "$1B" in S-02's headline and introduction is not a Marriott disclosure |
 | D11 | Hotels moved to new technology | 1,700 (U.S. and Canada) | July 2026 | S-02 | Edited interview |
 | D12 | Hotels moved to new technology | more than 3,000 | As of Nov. 1, 2026 | S-13 | "Full waves will continue throughout 2027" |
 | D13 | Age of the replaced property management system | 42 years | July 2026 | S-02 | Pinto, edited |
@@ -329,7 +329,7 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 | 2024 | Marriott reaches final resolutions with the FTC and the attorneys general of 49 states and D.C. | S-06 |
 | Dec. 20, 2024 | FTC finalizes order requiring an information security program, data retention limits, and customer deletion rights | S-08 |
 | Feb. 11, 2025 | FY2024 10-K: capital spending of $750M, including "higher than typical" transformation spending | S-05 |
-| Feb. 10, 2026 | FY2025 10-K: 2026 investment guidance of about $1.0–1.1B; new risk-factor language on deployment | S-06 |
+| Feb. 10, 2026 | FY2025 10-K: 2026 investment guidance of about $1.0–1.1B; deployment risk factor expanded to cover financial reporting | S-06 |
 | Between Feb. and Nov. 2026 | 2026 investment guidance rises to $1.25–1.35B (**exact call not in repository**) | S-13 ("still expected") |
 | 2026 | Systems move "into deployment phase" | S-02 |
 | July 2026 | 1,700 U.S. and Canada hotels converted; goal of all hotels globally in 12–18 months | S-02 |
@@ -354,7 +354,7 @@ Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
    - The author's earlier assessment treated the share as not specific to the transformation. The Q&A answer supports treating it as transformation spending. It remains guidance.
 4. **The franchise document contradicts itself.**
    - Some passages say new-system cost "will not exceed the cost to implement the current approved systems."
-   - Another says it "is not yet known" and "may meet or exceed" the current cost (S-12).
+   - Two others say it "is not yet known" and "may meet or exceed" the current cost (S-12).
 5. **Property mix categories.** 7,644 franchised plus 2,017 company-operated properties do not sum to the reported 9,805 (S-06).
 6. **Perplexity claims found wrong or unsupported:**
    - **"More than 8,500 properties"** is wrong; the 10-K reports 9,805.
@@ -394,7 +394,7 @@ This package was developed with the Agentic AI Case Study Development Starter Ki
 
 1. **Source collection.** The author chose the topic and protagonist, downloaded the original sources, and saved them in the repository. Perplexity summaries (AI-1 to AI-6) were used only to find those originals.
 2. **AI-assisted analysis and writing.** Claude Code assessed the sources, extracted quotations and figures, and drafted the three documents under the author's instructions, which ruled out invented outcomes, vendors, quotations, and deliberations.
-3. **Checks performed on December 14, 2026.** Quoted passages were traced by script and by hand to text extracted from the saved sources, figures were checked against the filings, the transcript, and the reports, and cross-document consistency was reviewed. A second AI session that did not draft the documents repeated these checks; its corrections were checked by a further fresh session. The results are in `reviews/`.
+3. **Checks performed on December 14, 2026.** Quoted passages were traced by script and by hand to text extracted from the saved sources, figures were checked against the filings, the transcript, and the reports, and cross-document consistency was reviewed. A second AI session that did not draft the documents repeated these checks and corrected what it found. A further AI agent, which neither drafted nor corrected the documents, then checked the whole package and found no errors in quoted words or numbers but 13 findings on wording or characterization. Those were corrected and the corrections re-checked by another fresh agent. Reports are in `reviews/`.
 4. **Verification debt.** Open items are listed in `verification-debt.yaml`. Sources S-14 to S-16 were read online and are not yet saved.
 
 **Limitations.** All sources are public; no Marriott employee, owner, or guest was interviewed. Two key sources are edited transcripts (S-02, S-13) and one is a sponsored, condensed report (S-03). The AI checks show that quoted words appear in the sources; they do not replace the author's own reading. Forward-looking figures reflect guidance as of November 2, 2026.
@@ -405,5 +405,5 @@ This package was developed with the Agentic AI Case Study Development Starter Ki
 - **Author**: Zahra Rangwala
 - **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
 - **AI tools used**: ChatGPT (topic brainstorming); Perplexity (research summaries, used only to locate original sources and never cited); Claude Code (source assessment, drafting, and verification)
-- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is recorded separately in the Verification Pledge.
+- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is to be recorded in the Verification Pledge.
 - **Date completed**: December 14, 2026

@@ -4,7 +4,7 @@
 
 > **AI-Assisted Case Study**: This case study was developed with AI assistance using the Agentic AI Case Study Development methodology (starter kit v4.5.0). All quotations and data points are drawn from publicly available materials listed in the Additional Sources document. This case is intended for classroom discussion and is not intended to serve as an endorsement, source of primary data, or illustration of effective or ineffective management. It does not represent the views of Marriott International or of any individual named in it.
 
-*A note on quotations: two sources quoted below are edited rather than verbatim. Marriott's transcript of its November 2, 2026 earnings call states that it is "Not a verbatim transcript" and was "edited for clarity and misstatements." Drew Pinto's July 2026 interview with Business Travel News was "edited for clarity and brevity." Quotations from these sources reproduce the published text, which is an editor's arrangement of what was said.*
+*A note on quotations: three sources quoted below are edited rather than verbatim. Marriott's transcript of its November 2, 2026 earnings call states that it is "Not a verbatim transcript" and was "edited for clarity and misstatements." Drew Pinto's July 2026 interview with Business Travel News was "edited for clarity and brevity." Skift's 2024 summit report is a condensed account sponsored by Publicis Sapient. Quotations from these sources reproduce the published text, which is an editor's arrangement of what was said.*
 
 ---
 
@@ -34,7 +34,7 @@ The program replaces what *PhocusWire* called Marriott's "three core technologie
 
 Pinto singled out loyalty. "Underneath it all, our loyalty platform runs on a system that's on a mainframe," he said in 2024. "It's many years old, it's not cloud-based, it's very inflexible." Marriott had ideas for a more personalized program, but "We have many more that are on the shelf, and we're running into those limitations of just what an old mainframe can and can't do."[^s01] The property management system in the first converted hotels was, by Pinto's account, "42 years old."[^s02]
 
-The limitation was commercial as well as technical. Guests expected the same digital convenience they found elsewhere, and Pinto acknowledged that Marriott had delivered "not everything and certainly not at speed and at scale that we want."[^s01] Many hotels had rooms that differed in view or layout, but "they've never been able to sell those."[^s02] Pinto's stated ambition was for Marriott to think of itself "as a travel retailer," selling corner rooms, spa appointments, and tee times in one personalized shopping cart.[^s01][^s02]
+The limitation was commercial as well as technical. Guests expected the same digital convenience they found elsewhere, and Pinto acknowledged that Marriott had delivered "not everything and certainly not at speed and at scale that we want."[^s01] Many hotels had rooms that differed in view or layout, but "they've never been able to sell those."[^s02] Pinto's stated ambition was for Marriott to think of itself "as a travel retailer," selling specific rooms, such as corner rooms, and putting non-room products, such as spa appointments and tee times, "all in one shopping cart."[^s01][^s02]
 
 Pinto's own role, created in early 2023, joined sales, revenue management, and pricing with digital and technology. "We've never had this role before, at least for the 20 years that I've been here," he said.[^s01]
 
@@ -68,7 +68,7 @@ The sources document each group's position only partially. Passages marked *Anal
 
 **Hotel owners.** No owner or owner association speaks in this case's sources. Marriott's annual report acknowledges that its relationships produce "disagreements with such parties, including over new product, service, or systems initiatives and their associated costs," and that these increase "during periods when hotel returns are weaker."[^s06] On the November call, Capuano described regular discussions with owners, conducted "normally quite proactively, in the case of a subset of the owners, in a reactive way," and listed steps to improve hotel economics, none of which he tied to the technology rollout.[^s13] *Analysis:* owners bear much of the cost and the operational risk of each cutover while the benefits accrue partly to the system as a whole, which gives them reason to prefer predictable timing and evidence of payback.
 
-**Associates.** Pinto reported "some training to do" but said staff "do love the new system. It's more intuitive."[^s02] *Analysis:* each cutover asks front-desk and back-office staff to learn new tools while serving guests, and roughly two-thirds of the associates Marriott manages are employed by owners rather than Marriott.
+**Associates.** Pinto reported "some training to do" but said "they do love the new system. It's more intuitive."[^s02] *Analysis:* each cutover asks front-desk and back-office staff to learn new tools while serving guests, and roughly two-thirds of the associates Marriott manages are employed by owners rather than Marriott.
 
 **Guests.** The promised gains are personalization, room choice, and smoother service requests.[^s02] *Analysis:* guests notice disruption immediately and new features gradually.
 
@@ -78,7 +78,7 @@ The sources document each group's position only partially. Passages marked *Anal
 
 Hilton, which Marriott's 10-K names first among its competitors, reported 9,158 properties and 1,351,351 rooms at year-end 2025, with 243 million Hilton Honors members and a heavily franchised portfolio.[^s09]
 
-The larger threat is to the direct relationship with guests. Marriott's 10-K warns that "Bookings through these intermediaries are more costly to hotels in our system than bookings through our direct digital channels," and that AI tools introduced by intermediaries "may change the way guests plan, book, and pay for travel."[^s06] Survey data from European hotels, mostly independents, show the stakes: online travel agencies' share of bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, and two groups, Booking Holdings and Expedia, handled 85.4 percent of those bookings.[^s10] How far these European figures apply to Marriott, whose scale and loyalty program differ sharply from an independent hotel's, is not something the sources establish.
+The larger threat is to the direct relationship with guests. Marriott's 10-K warns that "Bookings through these intermediaries are more costly to hotels in our system than bookings through our direct digital channels," and that AI tools introduced by intermediaries "may change the way guests plan, book, and pay for travel."[^s06] Survey data from European hotels, drawn mostly from individual hotel responses, show the stakes: online travel agencies' share of bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, and two groups, Booking Holdings and Expedia, handled 85.4 percent of those bookings.[^s10] How far these European figures apply to Marriott, whose scale and loyalty program differ sharply from an independent hotel's, is not something the sources establish.
 
 Pinto has said that "Some of these features and capabilities we're only going to be able to execute in our direct channels."[^s02] Capuano has described a goal of moving Bonvoy from "a more transactional relationship to a more emotional relationship" with members.[^s07] Pinto tied that ambition directly to the new platforms: "That's one of the things we've been investing in with this big transformation we're doing: to have much better data."[^s02]
 
@@ -88,7 +88,7 @@ Marriott's own disclosure lists the risks: "The development and deployment of ou
 
 Security carries particular weight for Marriott. In November 2018 the company disclosed unauthorized access to the Starwood reservations database.[^s06] The Federal Trade Commission later alleged that Marriott and Starwood "failed to implement reasonable data security, which led to three large data breaches affecting more than 344 million customers worldwide," and in December 2024 finalized an order requiring the companies to maintain a data security program, limit how long they keep personal data, and let customers request deletion.[^s08] For a company under that order, every new platform that holds guest data is also a compliance question.
 
-People are the other constraint. "We're asking people to work differently, and there's a lot of resistance to change when you're used to doing things one way," Pinto said at a 2024 industry event, in a condensed and sponsored report.[^s03] Deloitte's industry research notes that frontline hospitality staff have limited "time to train or space to practice," and that changes not "perceived as a benefit to the frontline" often stall.[^s11]
+People are the other constraint. "We're asking people to work differently, and there's a lot of resistance to change when you're used to doing things one way," Pinto said at a 2024 industry event, answering a question about new technology, including AI, in a legacy environment; the account is condensed and sponsored.[^s03] Deloitte's industry research notes that frontline hospitality staff have limited "time to train or space to practice," and that changes not "perceived as a benefit to the frontline" often stall.[^s11]
 
 Pinto has described the philosophy as "human-centered, tech-enabled."[^s02] Capuano put the challenge as using new technology "without losing the human-centric approach that's guided us for nearly a century."[^s13]
 
@@ -106,8 +106,8 @@ Capuano had said the company was "quite pleased" with the pace. Whether that pac
 
 ## Discussion Questions
 
-1. The first 3,000 conversions were deliberately the simplest hotels. What does that early success tell Marriott about the remaining portfolio, and what does it not tell it?
-2. Marriott has disclosed only a share of 2026 guidance as transformation spending, and expects most technology spending to be reimbursed. How should Marriott's leaders, hotel owners, and investors each judge whether the program is worth its cost?
+1. Marriott deliberately began with simpler hotels, and many of the first 3,000 conversions were U.S. select-service properties. What does that early success tell Marriott about the remaining portfolio, and what does it not tell it?
+2. Marriott has disclosed only a share of 2026 guidance as transformation spending, and expects most of its transformation spending to be reimbursed. How should Marriott's leaders, hotel owners, and investors each judge whether the program is worth its cost?
 3. In a system where Marriott owns less than one percent of its hotels, how much leverage does it have over the pace of adoption, and how should it use it?
 4. What readiness and performance measures would you require before cutting over a large full-service or luxury hotel, and who should be accountable for meeting them?
 5. Which alternative would you choose, and how would your choice change if a high-profile cutover caused a service failure or a security incident?
@@ -120,7 +120,7 @@ Capuano had said the company was "quite pleased" with the pace. Whether that pac
 - **Author**: Zahra Rangwala
 - **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
 - **AI tools used**: ChatGPT (topic brainstorming); Perplexity (research summaries, used only to locate original sources and never cited); Claude Code (source assessment, drafting, and verification)
-- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is recorded separately in the Verification Pledge.
+- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is to be recorded in the Verification Pledge.
 - **Date completed**: December 14, 2026
 
 ## Sources

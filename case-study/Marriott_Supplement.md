@@ -12,7 +12,7 @@
 
 ## 1. Industry Structure and Economics
 
-Large hotel companies increasingly operate as brand and service businesses rather than property owners. Marriott is an extreme case: it owns or leases less than one percent of its system and earns fees under three kinds of contract.[^s06]
+Large hotel companies increasingly operate as brand and service businesses rather than property owners. Marriott is an extreme case: it owns or leases less than one percent of its system and earns fees through two kinds of contract, plus reimbursement for centralized services.[^s06]
 
 - **Franchise agreements.** The owner operates the hotel under a Marriott brand and pays an application fee plus continuing royalty fees, which Marriott says "typically range from four to seven percent of room revenues."[^s06]
 - **Management agreements.** Marriott runs the hotel for the owner and earns a base fee, "a percentage of the revenues of the hotel," and an incentive fee "based on the profits of the hotel," often only after the owner earns a specified return.[^s06]
@@ -22,7 +22,7 @@ This structure explains why technology cost is contentious. A new reservation or
 
 **Distribution costs.** A hotel can sell a room through its own website and app (direct), through an online travel agency (OTA), or through other intermediaries. Marriott's 10-K states that OTA bookings "are more costly to hotels in our system than bookings through our direct digital channels."[^s06] Loyalty programs are the main tool for keeping guests direct: Bonvoy members booked about 68 percent of Marriott's global room nights in 2025.[^s06]
 
-**Industry trends.** The best independent evidence in the sources is HOTREC's 2026 study, which found that OTAs' share of hotel bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, while direct bookings held at 51.3 percent.[^s10] **Geographic limitation:** the study covers European hotels only, drawn mostly from individual hotel responses (1,882) plus aggregated data for 831 chain properties. It does not describe the U.S. market or Marriott.
+**Industry trends.** The broadest survey evidence in the sources is HOTREC's 2026 study; HOTREC is a trade association that campaigns on OTA regulation. It found that OTAs' share of hotel bookings rose from 19.7 percent in 2013 to 29.9 percent in 2025, while direct bookings fell by 6 percentage points to 51.3 percent.[^s10] **Geographic limitation:** the study covers European hotels only, drawn mostly from individual hotel responses (1,882) plus aggregated data for 831 chain properties. It does not describe the U.S. market or Marriott.
 
 **Market size.** Skift Research estimated that the global accommodation market generated $1.2 trillion in revenue in 2024 and projected $1.3 trillion by 2026, with the Americas accounting for 37 percent of 2024 revenue.[^s14] The figure covers all accommodation, not hotels alone, and is a research firm's estimate taken from the public summary of a paid report.
 
@@ -52,7 +52,7 @@ The OTA side is highly concentrated. In Europe, Booking Holdings and Expedia Gro
 
 These systems must exchange data; Marriott's franchise disclosure notes that its reservation and yield systems "interface with your hotel's property management system."[^s12] A booking made on an OTA enters the CRS, reaches the PMS when the guest arrives, and earns points in the loyalty platform at checkout (general explanation). Modern systems typically connect through **application programming interfaces (APIs)**, defined access points through which one program obtains functions or data from another.[^s16] Many are moving to the **cloud**, which NIST defines as on-demand network access to a shared pool of computing resources that can be provisioned and released quickly.[^s15] Hilton's 10-K reports migrating "portions of our operations to cloud-based providers."[^s09] The alternative is a **mainframe**, a large central computer suited to high-volume transactions but costly to change (general explanation).
 
-**Marriott-specific facts.** Marriott is replacing all three core systems at once.[^s01][^s06] Pinto described the old loyalty platform as running on "a mainframe," and said "it's not cloud-based, it's very inflexible."[^s01] He reported that the property management system in the first converted hotels was "42 years old."[^s02] In 2024 he said the target was platforms that are "modern, scalable, cloud-based."[^s01] Marriott has not confirmed which vendors supply which systems.
+**Marriott-specific facts.** Marriott is replacing all three core systems at once.[^s01][^s06] Pinto described the old loyalty platform as running on "a mainframe," and said "it's not cloud-based, it's very inflexible."[^s01] He reported that the property management system in the first converted hotels was "42 years old."[^s02] PhocusWire's 2024 article described the goal as platforms "up to a standard that's modern, scalable, cloud-based."[^s01] Marriott has not confirmed which vendors supply which systems.
 
 **Potential capabilities (not demonstrated outcomes).** Pinto has described what the new platforms are meant to allow: guests choosing specific rooms, better handling of requests such as cribs, booking of non-room products "all in one shopping cart," and personalization based on past stays.[^s02] He tied AI readiness to the same work, since "it's all about data, data quality and data access."[^s02] Marriott also described an in-app upgrade list for elite members, in beta in November 2026 and "developed in-house on our proprietary technology platform," though it did not say whether that is the new system.[^s13] Marriott has published no measured results; Capuano called the on-property evidence "anecdotal."[^s13]
 
@@ -93,7 +93,7 @@ These systems must exchange data; Marriott's franchise disclosure notes that its
 
 **PMS (property management system):** the software a hotel uses for front-office and back-of-house operations.[^s12]
 
-**RevPAR (revenue per available room):** room revenue divided by rooms available; equivalently, occupancy multiplied by ADR.[^s06]
+**RevPAR (revenue per available room):** room revenue divided by rooms available; occupancy and ADR are its components.[^s06]
 
 ---
 
@@ -103,7 +103,7 @@ These systems must exchange data; Marriott's franchise disclosure notes that its
 - **Author**: Zahra Rangwala
 - **Development methodology**: Agentic AI Case Study Development Starter Kit v4.5.0
 - **AI tools used**: ChatGPT (topic brainstorming); Perplexity (research summaries, used only to locate original sources and never cited); Claude Code (source assessment, drafting, and verification)
-- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is recorded separately in the Verification Pledge.
+- **Source verification**: Quotations and figures were traced to the dated sources in the Additional Sources document by AI sessions, including a review session that did not draft the documents. The author's own verification is to be recorded in the Verification Pledge.
 - **Date completed**: December 14, 2026
 
 ## Sources
