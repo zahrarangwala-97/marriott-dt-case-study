@@ -2,7 +2,7 @@
 
 ## Additional Sources
 
-*Draft for author review, December 14, 2026. Prepared with AI assistance (Claude) from sources saved in the case repository. Every quotation and figure below was checked against the saved source file named beside it.*
+*Draft for author review, December 14, 2026. Prepared with AI assistance (Claude) from sources saved in the case repository. Quotations and figures were traced to the saved source files by the drafting session and traced again by a separate AI review session on December 14, 2026. Hilton figures (S-09) were checked against Hilton's hosted copy because the saved PDF's text cannot be read. Neither check replaces the author's own verification.*
 
 ---
 
@@ -10,7 +10,7 @@
 
 This file is the evidence base for the Main Case and the Technical Supplement. It covers Marriott International's multi-year replacement of its reservation, property management, and loyalty systems, and the question the case poses: **how aggressively should Marriott roll out the new platforms across its global portfolio, balancing investment costs, hotel owner adoption, operational disruption, employee readiness, and uncertain returns?**
 
-**Original evidence vs. AI-generated research.** Only the twelve original sources in Part 1 (S-01 to S-13) are cited. During research, the author also used Perplexity to produce six AI-generated summaries (AI-1 to AI-6, kept in `sources/ai-research/` as a record of the research process). Those summaries pointed toward several of the originals below, but **nothing in this document is cited to them**, and several of their claims were found to be wrong or unsupported (see Part 5).
+**Original evidence vs. AI-generated research.** Only the thirteen original sources in Part 1 (S-01 to S-13) are cited. During research, the author also used Perplexity to produce six AI-generated summaries (AI-1 to AI-6, kept in `sources/ai-research/` as a record of the research process). Those summaries pointed toward several of the originals below, but **nothing in this document is cited to them**, and several of their claims were found to be wrong or unsupported (see Part 5).
 
 **Quotation conventions.**
 
@@ -76,7 +76,7 @@ Reports Capuano's remarks at Skift Global Forum on the direction of Marriott Bon
 
 ### C. Regulator
 
-**S-08. U.S. Federal Trade Commission, "FTC Finalizes Order with Marriott and Starwood Requiring Them to Implement a Robust Data Security Program to Address Security Failures."** December 20, 2024. ftc.gov press release (the saved copy truncates the URL after `https://www.ftc.gov/news-events/news/press-releases/2024/1…`).
+**S-08. U.S. Federal Trade Commission, "FTC Finalizes Order with Marriott and Starwood Requiring Them to Implement a Robust Data Security Program to Address Security Failures."** December 20, 2024. <https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-finalizes-order-marriott-starwood-requiring-them-implement-robust-data-security-program-address> (the saved copy truncates the URL; the full address was confirmed on ftc.gov on December 14, 2026).
 Used for the data-security obligations that any new loyalty and reservation platform must meet. *Reliability: High (independent regulator; describes allegations settled by order).*
 
 ### D. Industry, competitor, and workforce context
@@ -102,161 +102,161 @@ Workforce context on technology adoption by frontline hotel staff, drawing on De
 
 > "We have many things that we're doing at the same time, and we realized that this is one of the biggest technology transformations ever done in our industry, certainly in the history of our company."
 
-— Drew Pinto, *PhocusWire*, May 21, 2024 (S-01)
+Source: Drew Pinto, *PhocusWire*, May 21, 2024 (S-01)
 
 > "We decided to go pretty ambitious here and I'm okay with that because we can see what it's [going] to unlock for our company and for our customers. We've just got to manage the complexity."
 
-— Drew Pinto, S-01. *The article prints "gong"; bracket marks the correction.*
+Source: Drew Pinto, S-01. *The article prints "gong"; bracket marks the correction.*
 
 > "The board of directors is very involved, supportive. It's just a big undertaking."
 
-— Drew Pinto, S-01
+Source: Drew Pinto, S-01
 
 > "This multi-year transformation of our reservations, property management, and loyalty systems is focused on introducing new technology that delivers more choices for guests, new capabilities for associates, and new revenue opportunities for hotels in our system."
 
-— Marriott FY2025 Form 10-K (S-06). *The FY2024 10-K (S-05) uses the same sentence with "customers" in place of "guests."*
+Source: Marriott FY2025 Form 10-K (S-06). *The FY2024 10-K (S-05) uses the same sentence with "customers" in place of "guests."*
 
 ### Theme 2: Legacy constraints
 
 > "Underneath it all, our loyalty platform runs on a system that's on a mainframe. It's many years old, it's not cloud-based, it's very inflexible."
 
-— Drew Pinto, S-01
+Source: Drew Pinto, S-01
 
 > "We have many more that are on the shelf, and we're running into those limitations of just what an old mainframe can and can't do."
 
-— Drew Pinto, on personalization ideas, S-01
+Source: Drew Pinto, on personalization ideas, S-01
 
 > "Our property management system in these hotels is 42 years old, so there's some training to do, but they do love the new system. It's more intuitive."
 
-— Drew Pinto, *BTN/PhocusWire*, July 2026 (S-02) *[edited]*
+Source: Drew Pinto, *BTN/PhocusWire*, July 2026 (S-02) *[edited]*
 
 ### Theme 3: Pace and sequencing of the rollout
 
 > "This transition is expected to occur between mid to late 2025 and year-end 2027."
 
-— StudioRes Franchise Disclosure Document, March 31, 2024 (S-12)
+Source: StudioRes Franchise Disclosure Document, March 31, 2024 (S-12)
 
 > "We moved into deployment phase this year, and we're up to 1,700 hotels in the U.S. and Canada. Our goal is to deploy to all hotels globally over the next year to 18 months."
 
-— Drew Pinto, S-02 *[edited]*
+Source: Drew Pinto, S-02 *[edited]*
 
 > "As of yesterday, we had successfully moved more than 3,000 of our hotels to the new technology ecosystem."
 
-— Anthony Capuano, CEO, Q3 2026 earnings call, November 2, 2026 (S-13) *[edited]*
+Source: Anthony Capuano, CEO, Q3 2026 earnings call, November 2, 2026 (S-13) *[edited]*
 
 > "We have successfully achieved scale for our deployment wave size. Full waves will continue throughout 2027."
 
-— Anthony Capuano, S-13 *[edited]*
+Source: Anthony Capuano, S-13 *[edited]*
 
 > "We were quite deliberate in starting with some of the, I say this in quotes, simpler hotels, so that we could learn along the way. Now, as we move into full service and luxury, there will be some additional layers of complexity, but our teams are well-prepared to do that."
 
-— Anthony Capuano, S-13 *[edited]*
+Source: Anthony Capuano, S-13 *[edited]*
 
 ### Theme 4: Investment and who pays
 
 > "Investment spending is still expected to be $1.25 to $1.35 billion, with key money anticipated to be 40 to 45 percent of the total amount; spending on technology is expected to be another 25 to 30 percent…"
 
-— Jen Mason, CFO, prepared remarks, S-13 *[edited]*
+Source: Jen Mason, CFO, prepared remarks, S-13 *[edited]*
 
 > "…25 percent to 30 percent of that is for the digital technology transformation…"
 
-— Jen Mason, answering an analyst, S-13 *[edited]*
+Source: Jen Mason, answering an analyst, S-13 *[edited]*
 
 > "While DTT and technology spend is expected to come down a bit, we will continue to invest heavily in technology."
 
-— Jen Mason, on 2027, S-13 *[edited]* ("DTT" = digital technology transformation)
+Source: Jen Mason, on 2027, S-13 *[edited]* ("DTT" = digital technology transformation)
 
 > "Our anticipated capital and technology expenditures include higher than typical spending on our worldwide technology systems transformation, the overwhelming portion of which we expect to be reimbursed over time…"
 
-— Marriott FY2025 Form 10-K (S-06)
+Source: Marriott FY2025 Form 10-K (S-06)
 
 > "You must implement the new systems when we designate, at your expense."
 
-— StudioRes Franchise Disclosure Document (S-12)
+Source: StudioRes Franchise Disclosure Document (S-12)
 
 > "If we provide capital for a project to change or develop new systems related to the operation of the hotel, we will be entitled to recover the capital invested as well as costs incurred by us to finance such invested capital."
 
-— StudioRes Franchise Disclosure Document (S-12)
+Source: StudioRes Franchise Disclosure Document (S-12)
 
 ### Theme 5: Hotel owners
 
 > "From time to time this gives rise to disagreements with such parties, including over new product, service, or systems initiatives and their associated costs, the timing and amount of capital investments, and reimbursement for operating costs, system costs, or other amounts. We have seen, and may in the future see, an increase in such disagreements during periods when hotel returns are weaker."
 
-— Marriott FY2025 Form 10-K, risk factors (S-06)
+Source: Marriott FY2025 Form 10-K, risk factors (S-06)
 
 > "Our owners, associates and guests are also expected to benefit from our significant multiyear technology transformation, which is well underway."
 
-— Anthony Capuano, S-13 *[edited]*
+Source: Anthony Capuano, S-13 *[edited]*
 
 > "These steps include lowering loyalty charge-out rates, enhancing reimbursement for Bonvoy redemption stays on high-demand nights, rolling out flexible renovation scopes and streamlined brand standards, and introducing an intent to recommend incentive in the U.S. and Canada."
 
-— Anthony Capuano, on improving hotel-level economics, S-13 *[edited]*. *None of these steps is described as related to the technology rollout.*
+Source: Anthony Capuano, on improving hotel-level economics, S-13 *[edited]*. *None of these steps is described as related to the technology rollout.*
 
 > "I think it's that longstanding recognition that leads to the sort of regular constructive discussions we have on a wide range of issues, normally quite proactively, in the case of a subset of the owners, in a reactive way."
 
-— Anthony Capuano, answering a question on owner relations, S-13 *[edited]*. *The analyst's question concerned owner feedback generally, not technology.*
+Source: Anthony Capuano, answering a question on owner relations, S-13 *[edited]*. *The analyst's question concerned owner feedback generally, not technology.*
 
 ### Theme 6: Operational disruption and uncertain returns
 
 > "The development and deployment of our new systems could involve delays, system interruptions, compromises of data security, or other operational impacts, including impacts on our financial reporting or internal control environment."
 
-— Marriott FY2025 Form 10-K, risk factors (S-06)
+Source: Marriott FY2025 Form 10-K, risk factors (S-06)
 
 > "We also may not achieve the benefits that we anticipate from any new or upgraded technology or system, and a failure to do so could result in higher than anticipated costs or lower guest satisfaction or could impair our operating results."
 
-— Marriott FY2025 Form 10-K, risk factors (S-06)
+Source: Marriott FY2025 Form 10-K, risk factors (S-06)
 
 > "I think we are quite pleased both with the pace at which we are moving, the speed with which the integration is improving with every wave. Again, it is anecdotal as opposed to particularly statistically valid, but really encouraging about the on-property impact that we are seeing from the cutover."
 
-— Anthony Capuano, S-13 *[edited]*
+Source: Anthony Capuano, S-13 *[edited]*
 
 ### Theme 7: Employees and human service
 
 > "The other challenge is change management. We're asking people to work differently, and there's a lot of resistance to change when you're used to doing things one way."
 
-— Drew Pinto, Skift Data and AI Summit report (S-03) *[edited; sponsored]*. *The report's layout makes it unclear which printed question this answers.*
+Source: Drew Pinto, Skift Data and AI Summit report (S-03) *[edited; sponsored]*. *The report's layout makes it unclear which printed question this answers.*
 
 > "I think we're going to be very cautious about doing anything where a human's not in the loop—I think that's the No. 1 governor on this."
 
-— Drew Pinto, on AI automation, S-02 *[edited]*
+Source: Drew Pinto, on AI automation, S-02 *[edited]*
 
 > "But I would say, overall, our philosophy is we're human-centered, tech-enabled."
 
-— Drew Pinto, S-02 *[edited]*
+Source: Drew Pinto, S-02 *[edited]*
 
 > "It may be giving our associates at the front desk more capacity to engage with you more or giving them a chance to find your preferences and customize your experience a little bit better."
 
-— Drew Pinto, S-02 *[edited]*
+Source: Drew Pinto, S-02 *[edited]*
 
 > "For frontline workers in hospitality, it is particularly challenging to adopt new technology and processes, as many roles consistently engage with guests or are in the field, limiting time to train or space to practice and understand new processes."
 
-— Deloitte, 2025 (S-11). *Industry-wide; not about Marriott.*
+Source: Deloitte, 2025 (S-11). *Industry-wide; not about Marriott.*
 
 > "Changes that aren't perceived as a benefit to the frontline (e.g., easier processes, improved experience) are often a roadblock to adoption."
 
-— Deloitte (S-11)
+Source: Deloitte (S-11)
 
 ### Theme 8: Data, loyalty, and trust
 
 > "This whole AI revolution, underneath it all, it's all about data, data quality and data access, because all the models have to be trained on that data."
 
-— Drew Pinto, S-02 *[edited]*
+Source: Drew Pinto, S-02 *[edited]*
 
 > "GenAI is very exciting, and I think it unlocks a lot, but it's also really hard to execute."
 
-— Drew Pinto, S-01
+Source: Drew Pinto, S-01
 
 > Capuano wants Marriott to move from "a more transactional relationship to a more emotional relationship" with Bonvoy members.
 
-— *PhocusWire* paraphrase with quoted words, September 19, 2024 (S-07)
+Source: *PhocusWire* paraphrase with quoted words, September 19, 2024 (S-07)
 
 > The companies "failed to implement reasonable data security, which led to three large data breaches affecting more than 344 million customers worldwide."
 
-— FTC, December 20, 2024 (S-08), describing its charges
+Source: FTC, December 20, 2024 (S-08), describing its charges
 
 > "Hotels need digital platforms, but they also need genuine choice."
 
-— Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
+Source: Alexandros Vassilikos, President, HOTREC, September 15, 2026 (S-10)
 
 ---
 
@@ -273,12 +273,12 @@ Workforce context on technology adoption by frontline hotel staff, drawing on De
 | D7 | 2026 capital expenditures and other investments, guidance | about $1.0–1.1B | Guidance, Feb. 2026 | S-06 | Company-wide; includes loans and contract acquisition costs |
 | D8 | 2026 investment spending, guidance | $1.25–1.35B | Guidance, Nov. 2, 2026 | S-13 | Company-wide. "Still expected," so the increase from D7 happened at an earlier call not in the repository |
 | D9 | Share of D8 for the digital technology transformation | 25–30% | 2026 guidance | S-13 | The only transformation-specific figure. Equals about $312.5–405M (calculated: 25–30% × $1.25–1.35B). **Guidance, not actual spend.** Expected to "come down a bit" in 2027 |
-| D10 | Total program cost | **Not disclosed** | — | — | The "$1B" in S-02's headline is not a Marriott disclosure |
+| D10 | Total program cost | **Not disclosed** | n/a | n/a | The "$1B" in S-02's headline is not a Marriott disclosure |
 | D11 | Hotels moved to new technology | 1,700 (U.S. and Canada) | July 2026 | S-02 | Edited interview |
 | D12 | Hotels moved to new technology | more than 3,000 | As of Nov. 1, 2026 | S-13 | "Full waves will continue throughout 2027" |
 | D13 | Age of the replaced property management system | 42 years | July 2026 | S-02 | Pinto, edited |
 | D14 | Franchisee transition window | Mid/late 2025 to year-end 2027 | As disclosed Mar. 31, 2024 | S-12 | StudioRes brand only |
-| D15 | Current PMS implementation cost, StudioRes hotel | about $52,500–$79,000 | As disclosed 2024 | S-12 | Cost of the **old** system. No figure is given for the new systems |
+| D15 | Preopening technology planning and installation services for the currently required property management, reservation, and yield management systems, StudioRes hotel | about $52,500–$79,000 | As disclosed 2024 | S-12 | Excludes hardware, software, and third-party costs. Applies to the **current** systems; no figure is given for the new systems |
 | D16 | Room nights booked by loyalty members | over 60% global | 2023 | S-04 | |
 | D17 | Room nights booked by loyalty members | 65% global, 72% U.S. | 2024 | S-05 | |
 | D18 | Room nights booked by loyalty members | 68% global, 75% U.S. | 2025 | S-06 | Not the same as direct bookings |
@@ -287,7 +287,7 @@ Workforce context on technology adoption by frontline hotel staff, drawing on De
 | D21 | Total revenues | $23,713M / $25,100M / $26,186M | FY2023 / 2024 / 2025 | S-06 | Includes cost reimbursement revenue of $17,413M / $18,482M / $19,204M |
 | D22 | Operating income | $3,864M / $3,767M / $4,141M | FY2023 / 2024 / 2025 | S-06 | No part attributed to the transformation |
 | D23 | Q3 2026 RevPAR growth | +6.5% global; +7.4% U.S. and Canada | Q3 2026 | S-13 | Includes World Cup effect (+6.2% without it) |
-| D24 | Measured outcomes of the transformation | **None published** | — | S-13, S-06 | Capuano calls on-property impact "anecdotal" |
+| D24 | Measured outcomes of the transformation | **None published** | n/a | S-13, S-06 | Capuano calls on-property impact "anecdotal" |
 | D25 | Hilton properties / rooms | 9,158 / 1,351,351 | Dec. 31, 2025 | S-09 | Checked against Hilton's hosted copy |
 | D26 | Hilton Honors members | 243 million | Dec. 31, 2025 | S-09 | |
 | D27 | Hilton franchised or licensed vs. managed | 8,239 properties (1,071,304 rooms) vs. 873 managed (264,760 rooms) | Dec. 31, 2025 | S-09 | |

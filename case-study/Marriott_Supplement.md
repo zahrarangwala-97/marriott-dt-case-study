@@ -30,7 +30,7 @@ This structure explains why technology cost is contentious. A new reservation or
 | Franchised or licensed properties | 7,644 (category includes timeshare) | 8,239 |
 | Managed or company-operated properties | 2,017 | 873 |
 
-*Sources: S-06, S-09,[^s09] S-13. The two companies' categories are defined differently, so the rows show reported counts rather than a like-for-like ratio. Marriott's loyalty figure is from November 2026; Hilton's is from year-end 2025. Financial comparisons are omitted because the saved Hilton filing cannot be read reliably.*
+*Sources: S-06, S-09, S-13.[^s09] The two companies' categories are defined differently, so the rows show reported counts rather than a like-for-like ratio. Marriott's loyalty figure is from November 2026; Hilton's is from year-end 2025. Financial comparisons are omitted because the saved Hilton filing cannot be read reliably.*
 
 Both companies run the same asset-light model, depend on loyalty to drive direct bookings, and compete for the same hotel owners. Marriott's 10-K names Hilton first in its list of lodging competitors and separately names Expedia.com, Booking.com, and other OTAs, along with search engines, as competitors to its direct channels.[^s06]
 
@@ -65,7 +65,7 @@ These must exchange data constantly. A booking made on an OTA enters the CRS, re
 
 ## 5. Glossary
 
-**ADR (average daily rate):** room revenue divided by rooms sold.
+**ADR (average daily rate):** room revenue divided by rooms sold.[^s06]
 
 **API:** a standard connection that lets one software system exchange data with another.
 
@@ -79,7 +79,7 @@ These must exchange data constantly. A booking made on an OTA enters the CRS, re
 
 **Direct booking:** a reservation made through the hotel company's own website, app, or call center.
 
-**Incentive management fee:** a fee based on a managed hotel's profit.
+**Incentive management fee:** a fee based on a managed hotel's profit.[^s06]
 
 **Mainframe:** a large central computer, typically older, used for high-volume transaction processing.
 
@@ -87,7 +87,7 @@ These must exchange data constantly. A booking made on an OTA enters the CRS, re
 
 **PMS (property management system):** the software a hotel uses to run daily operations, from check-in to billing.
 
-**RevPAR (revenue per available room):** room revenue divided by rooms available; equivalently, occupancy multiplied by ADR.
+**RevPAR (revenue per available room):** room revenue divided by rooms available; equivalently, occupancy multiplied by ADR.[^s06]
 
 ---
 

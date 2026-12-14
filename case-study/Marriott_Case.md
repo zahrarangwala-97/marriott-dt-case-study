@@ -6,11 +6,11 @@
 
 ---
 
-## A Third of the Way There
+## The Harder Hotels Ahead
 
 On the morning of November 2, 2026, Marriott International's President and Chief Executive Officer, Anthony Capuano, joined the company's third quarter earnings call from the JW Marriott Grosvenor House in London. The quarter had been strong. Global revenue per available room (RevPAR) was up 6.5 percent, and Marriott raised its full-year outlook again.[^s13] Late in the call, Ari Klein of BMO Capital Markets asked about something less visible to guests: "Curious about the PMS rollout, where that stands, and what kind of impact you've seen so far."
 
-Capuano answered with a milestone. "As of yesterday, we had successfully moved more than 3,000 of our hotels to the new technology ecosystem," he said. "Full waves will continue throughout 2027." Marriott had begun with what he called "simpler hotels," and had largely finished many U.S. select-service properties. "Now, as we move into full service and luxury, there will be some additional layers of complexity, but our teams are well-prepared to do that." On results, he was careful. The on-property impact was encouraging, he said, but "it is anecdotal as opposed to particularly statistically valid."[^s13]
+Capuano answered with a milestone. "As of yesterday, we had successfully moved more than 3,000 of our hotels to the new technology ecosystem," he said. "Full waves will continue throughout 2027." Marriott had begun with what he called "simpler hotels," had largely finished deployment in a lot of its U.S. select-service hotels, and had started cutting over some full-service hotels. "Now, as we move into full service and luxury, there will be some additional layers of complexity, but our teams are well-prepared to do that." On results, he was careful. The on-property impact was encouraging, he said, but "it is anecdotal as opposed to particularly statistically valid."[^s13]
 
 Capuano did not say what share of the system that represented. Marriott's most recent full count, 9,805 properties at year-end 2025, is from a different date and includes timeshare and other lodging, so this case does not convert the 3,000 into a percentage.[^s06] The hotels still waiting included, by Capuano's own description, the harder ones: full-service and luxury properties, nearly all of them, like the rest of the system, owned by someone other than Marriott.
 
@@ -42,7 +42,7 @@ Marriott describes the program as a "multi-year transformation of our reservatio
 
 The rollout logic is visible in the record. Marriott's 2024 franchise disclosure for its StudioRes brand told prospective franchisees that the transition to new systems was "expected to occur between mid to late 2025 and year-end 2027."[^s12] Deployment began in 2026. By early July, Pinto reported "1,700 hotels in the U.S. and Canada," with a goal "to deploy to all hotels globally over the next year to 18 months."[^s02] Four months later the count stood at more than 3,000.[^s13]
 
-Marriott sequenced deliberately. "We were quite deliberate in starting with some of the, I say this in quotes, simpler hotels, so that we could learn along the way," Capuano explained.[^s13] The hardest cutovers had been saved for later.
+Marriott sequenced deliberately. "We were quite deliberate in starting with some of the, I say this in quotes, simpler hotels, so that we could learn along the way," Capuano explained.[^s13] That sequencing left the more complex cutovers for later.
 
 Pinto has presented the cutover as a foundation rather than a finish line: "Not everything will be completely rolled out on day one, but the platforms have been built for us to add all these things."[^s02]
 
@@ -92,7 +92,7 @@ Pinto has described the philosophy as "human-centered, tech-enabled."[^s02] Capu
 
 ## The Decision Ahead
 
-As 2026 closed, Marriott said it had reached full scale in converting its simpler hotels. What remained was the more complex portion of the portfolio, a transition window that Marriott's 2024 franchise disclosure for one brand set to close at year-end 2027, technology spending that was expected to ease, and no published evidence yet of financial returns. The three paths below are analytical alternatives for classroom discussion. They are not options documented in Marriott's internal deliberations, which are not public.
+As 2026 closed, Marriott said its deployment waves had reached full size. What remained was the more complex portion of the portfolio, a transition window that Marriott's 2024 franchise disclosure for one brand set to close at year-end 2027, technology spending that was expected to ease, and no published evidence yet of financial returns. The three paths below are analytical alternatives for classroom discussion. They are not options documented in Marriott's internal deliberations, which are not public.
 
 **Accelerate the rollout.** Marriott could enlarge its waves and push full-service, luxury, and international hotels onto the new platforms as quickly as possible. This would shorten the period of running old and new systems side by side and bring new features to the whole system sooner. It would also concentrate operational risk in the most complex hotels, strain training capacity, and ask owners to absorb change before benefits are measured.
 
